@@ -1,0 +1,79 @@
+{
+ "name": "Replit",
+ "slug": "replit-agent",
+ "url": "https://replit.com/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Replit is a browser-based platform where Replit Agent builds and deploys web apps from natural language prompts. In October 2026 Replit's CEO said OpenAI is now its preferred partner powering Agent, and that users can still choose Anthropic and other supported models (VENDOR CLAIM). On Core and Pro plans you can pick the model in Power or Max Mode; Free Mode always uses automatic model routing.",
+ "pros": [
+  "Imports projects from GitHub, Bitbucket or a .zip file, and from GitHub repositories exported from Bolt, Lovable or Base44, then keeps building with Agent (VENDOR CLAIM: docs.replit.com/build/import-from-providers).",
+  "Figma frames can be imported into Replit Design and built into an interactive app (VENDOR CLAIM: docs.replit.com/design/import-figma-designs-into-replit-design).",
+  "The built-in database stores tables queried with SQL and works with PostgreSQL-compatible clients and ORMs; App Storage holds images, video and documents (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/storage-and-databases).",
+  "Agent sets up sign-in with no separate dashboard: Replit Auth, where users sign in with a Replit account, or Clerk Auth, where users create accounts in your app's own Clerk tenant with your own OAuth credentials (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/auth).",
+  "Several people can work in the same project at once, each starting their own Agent threads, with everyone's tasks on a shared board (VENDOR CLAIM: docs.replit.com/build/invite-teammates).",
+  "Checkpoints in the Agent History panel show what changed and let you roll back (VENDOR CLAIM: docs.replit.com/learn/build-with-agent).",
+  "Agent can build native iOS and Android apps, and the preview can simulate iOS, Android or web (VENDOR CLAIM: docs.replit.com/build/mobile-first-app).",
+  "Publishing offers Autoscale, Static, Reserved VM and Scheduled deployments on Replit's cloud (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/replit-deployments)."
+ ],
+ "cons": [
+  "Replit decides which models power Agent: its CEO said in October 2026 that OpenAI is now the preferred partner powering Agent (VENDOR CLAIM, CEO on X), and TechCrunch reported that OpenAI is now the default over Anthropic (PRESS).",
+  "Free Mode always uses automatic model routing; choosing a model yourself needs a Core or Pro plan, and model selection is still rolling out.",
+  "Higher Effort can add cost of up to about 2x on the hardest tasks.",
+  "Compare models runs a separate agent per model, so a 4-model comparison costs about as much as four runs.",
+  "Apps are built and deployed inside Replit's cloud platform.",
+  "With Replit Auth, your app's users sign in with a Replit account on a Replit-branded page that uses Replit's shared OAuth apps; choose Clerk Auth if you want your own branding and OAuth credentials (docs.replit.com/learn/projects-and-artifacts/auth)."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/replit",
+ "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_Replit_Logo.svg/32px-New_Replit_Logo.svg.png?20221110063937",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "yes"
+ },
+ "exit_notes": "Code can be exported to GitHub and the built-in Postgres dumped, but deployments and the workspace live on Replit. Lovable can import a Replit app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records separately from Replit first.",
+ "sources": [],
+ "checked": "2026-10-31",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 3,
+   "summary": "Frontend and logic can be reused; the Replit-hosted database and runtime must be replaced.",
+   "do": [
+    "Dump the Replit database and import it into the new backend",
+    "Port routes into the new project structure one at a time",
+    "Recreate secrets and scheduled jobs explicitly"
+   ],
+   "dont": [
+    "Do not migrate a long-running server process — rework it as functions",
+    "Do not keep two live databases in sync by hand"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 2,
+   "summary": "The code is yours; the Replit runtime, database and secrets are the sticky parts.",
+   "do": [
+    "Push the Repl to GitHub, then clone it locally",
+    "Dump the Replit Postgres and restore it to a database you control",
+    "Recreate secrets in a local .env and in your deploy target"
+   ],
+   "dont": [
+    "Do not depend on Replit-specific paths, ports or the nix environment",
+    "Do not leave the old Repl running against the same database"
+   ]
+  }
+ ],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Your AI key",
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/replit-agent/"
+}

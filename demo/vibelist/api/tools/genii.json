@@ -1,0 +1,38 @@
+{
+ "name": "Genii",
+ "slug": "genii",
+ "url": "https://genii.ii.inc/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "Intelligent Internet's personal assistant that lives in iMessage, launched 29 Jul 2026. You enter your phone number and a Genii contact appears. It remembers context, messages you first, connects Gmail, Calendar, Slack, GitHub and Drive, and works on its own cloud computer. It asks for consent before it sends, buys or posts anything. The local-first core is open source (Apache-2.0) and built on OpenClaw.",
+ "pros": [
+  "No app to install: it appears as an iMessage contact; Open-source (Apache-2.0) local-first core you can self-host with your own OpenAI key; Asks for consent before it sends, buys or posts"
+ ],
+ "cons": [
+  "Hosted pricing not announced yet; iMessage/iPhone first; other surfaces still coming; Self-hosting needs paid E2B sandbox and OpenAI usage"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/Intelligent-Internet/genii",
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "The hosted product runs in II's cloud. The open-source core (Apache-2.0, v0.1, BYO OpenAI key, E2B sandbox) is for local development only and is not yet a production self-host.",
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "messaging",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Messaging apps"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genii/"
+}

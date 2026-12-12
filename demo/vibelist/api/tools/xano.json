@@ -1,0 +1,36 @@
+{
+ "name": "Xano",
+ "slug": "xano",
+ "url": "https://www.xano.com",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "No-code backend on Postgres",
+ "pros": [
+  "Scalable"
+ ],
+ "cons": [
+  "Closed source"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "n/a"
+ },
+ "exit_notes": "Backend logic is not portable, but the Postgres data can be dumped.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/xano/"
+}

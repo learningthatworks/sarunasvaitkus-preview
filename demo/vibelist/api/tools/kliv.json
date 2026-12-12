@@ -1,0 +1,53 @@
+{
+ "name": "Kliv",
+ "slug": "kliv",
+ "url": "https://kliv.dev/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Chat-based AI builder from Rational Ventures, Inc. that turns a description into a hosted web app with a database, sign-in, payments, AI agents, analytics and hosting built in; apps are React projects. Free includes up to 25 apps and free hosting; Pro is $19/month ($0 for 14 days, card needed) with custom domains and more builder usage; Max 5x is $49/month.",
+ "pros": [
+  "Free plan includes database, auth, edge functions, commerce and hosting for up to 25 apps",
+  "GitHub connection commits every AI change and syncs both ways",
+  "Export the whole project as a standard React app",
+  "Table data exports to CSV or JSON from the admin interface"
+ ],
+ "cons": [
+  "The backend (database and server functions) runs on Kliv Cloud; no self-hosted backend is documented",
+  "No SQL dump or direct database connection is documented",
+  "Free sites show a \"Made with Kliv\" badge and use kliv.site subdomains",
+  "Pro trial needs a card"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Connect GitHub to keep the full source in your own repo (every AI change is committed, with two-way sync), or export the project as a standard React app. Export each table to CSV or JSON from the database admin. The backend runs on Kliv Cloud, so plan to rebuild the database and server functions elsewhere.",
+ "sources": [
+  "https://docs.kliv.dev/cloud/database",
+  "https://docs.kliv.dev/help/faq",
+  "https://kliv.dev/en/pricing",
+  "https://kliv.dev/en/terms"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "github",
+  "hosting-included",
+  "mcp",
+  "native-mobile",
+  "payments"
+ ],
+ "labels": [
+  "Native mobile",
+  "Git",
+  "MCP"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kliv/"
+}

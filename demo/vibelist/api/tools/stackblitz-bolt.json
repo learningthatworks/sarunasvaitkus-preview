@@ -1,0 +1,76 @@
+{
+ "name": "Bolt",
+ "slug": "stackblitz-bolt",
+ "url": "https://bolt.new/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Bolt is an AI-powered app and website builder that allows users to create stunning applications and prototypes through conversational interactions with AI. It also supports importing designs from Figma, making it accessible for both developers and designers.",
+ "pros": [
+  "AI-driven interface simplifies the app creation process",
+  "Allows importing from Figma, enhancing design workflow",
+  "User-friendly with minimal coding required",
+  "Supports the creation of both websites and mobile apps",
+  "Freemium pricing model offers flexibility for users"
+ ],
+ "cons": [
+  "Limited information about advanced features or integrations",
+  "May require additional tools for complete backend functionality",
+  "Dependence on AI might limit customization for advanced users",
+  "No clear details on enterprise features",
+  "Lack of comprehensive documentation or user guides"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://bolt.new/static/social_preview_index.jpg",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Projects can be pushed to GitHub and deployed to Netlify or elsewhere; connected Supabase data is dumpable. Model choice stays with the vendor. Lovable can import a Bolt app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records separately from Bolt or its connected Supabase first.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 2,
+   "summary": "A repo import with backend re-wiring; both are React/Vite generators.",
+   "do": [
+    "Export the Bolt project to GitHub and import that repo",
+    "Recreate environment variables and any API keys",
+    "Re-attach a database and re-add row level security rules"
+   ],
+   "dont": [
+    "Do not assume Bolt's inline database prototypes carry over",
+    "Do not import a half-finished branch — import from a clean commit"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 1,
+   "summary": "Straightforward: it is your repo, you just work on it locally.",
+   "do": [
+    "Push to GitHub and clone locally",
+    "Install dependencies and confirm the dev server runs outside WebContainers",
+    "Recreate env vars from Bolt's settings"
+   ],
+   "dont": [
+    "Do not rely on browser-only APIs that worked in Bolt's sandbox",
+    "Do not skip a local production build check"
+   ]
+  }
+ ],
+ "tags": [
+  "figma",
+  "free-tier",
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/stackblitz-bolt/"
+}

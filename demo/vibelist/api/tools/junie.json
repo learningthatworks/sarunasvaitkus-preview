@@ -1,0 +1,46 @@
+{
+ "name": "Junie",
+ "slug": "junie",
+ "url": "https://junie.jetbrains.com/",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "JetBrains' coding agent, available as Junie CLI in the terminal and inside JetBrains IDEs, built on the IntelliJ engine. It works with 10+ models through your own keys at provider rates, plus Junie Lite, a free model in every JetBrains account. Paid usage comes with JetBrains AI plans: AI Pro is $100 and AI Ultimate $300 per user per year.",
+ "pros": [
+  "Free to start: Junie Lite and bring-your-own-key at provider rates, no card",
+  "Uses IntelliJ code intelligence, a good fit for Java/Kotlin and JetBrains users",
+  "Plan mode writes an editable plan to .junie/plans before changing code",
+  "Runs from GitHub issues and pull requests or GitLab CI/CD"
+ ],
+ "cons": [
+  "Monthly prices are not shown on the Junie page; JetBrains AI plans are listed per year",
+  "Best experience assumes JetBrains IDEs",
+  "Included AI credits on paid plans are limited (10 or 35 a month)"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works on local projects; nothing to export. Plans in .junie/plans are plain files you can commit. Keys are yours.",
+ "sources": [
+  "https://junie.jetbrains.com/",
+  "https://www.jetbrains.com/ai-ides/buy/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli"
+ ],
+ "labels": [
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/junie/"
+}

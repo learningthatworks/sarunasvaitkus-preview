@@ -1,0 +1,38 @@
+{
+ "name": "Zo Computer",
+ "slug": "zo-computer",
+ "url": "https://www.zo.computer/",
+ "group": "agents",
+ "sub": "computer",
+ "pitch": "A personal cloud computer with built-in AI: an always-on Linux workspace with files, a terminal, browser automation, app integrations, scheduled agents, and hosting for sites, APIs and services. Includes 100GB of storage. There is a 14-day free trial, and paid plans cost $18, $64 or $200 a month with AI credits included.",
+ "pros": [
+  "Always-on Linux cloud computer with files, terminal and browser automation; Scheduled agents plus hosting for sites, APIs and services; Choose Anthropic, Google or OpenAI models, or bring your own key"
+ ],
+ "cons": [
+  "Paid plans only after the 14-day trial ($18, $64 or $200 a month); More setup than a chat-only assistant; Your workspace and data live on Zo's cloud"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "cloud-computer",
+  "hosting-included",
+  "workflows"
+ ],
+ "labels": [
+  "Own computer"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zo-computer/"
+}

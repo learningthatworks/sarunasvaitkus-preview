@@ -1,0 +1,57 @@
+{
+ "name": "Cloudflare Workers",
+ "slug": "cloudflare",
+ "url": "https://workers.cloudflare.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Cloudflare's developer platform: Workers run your code across its global network, with Pages for sites and D1, KV and Durable Objects for data.",
+ "pros": [
+  "Free plan with 100,000 Worker requests a day; static asset requests are free and unlimited",
+  "The Workers runtime, workerd, is open source (Apache 2.0) and can self-host Workers apps",
+  "D1 databases export to a standard .sql file"
+ ],
+ "cons": [
+  "Free plan limits CPU time to 10 ms per request",
+  "A running D1 export blocks other database requests"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/cloudflare/workerd",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Code stays yours, and workerd can run Workers apps on your own server. D1 exports to SQL with wrangler d1 export. The Workers hosting service adds security layers and services that are not part of workerd, so a move is more than copying files.",
+ "sources": [
+  "https://developers.cloudflare.com/workers/platform/pricing/",
+  "https://blog.cloudflare.com/workerd-open-source-workers-runtime",
+  "https://developers.cloudflare.com/d1/best-practices/import-export-data/"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Self-host",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://developers.cloudflare.com/workers/platform/pricing/",
+  "Self-host": "https://blog.cloudflare.com/workerd-open-source-workers-runtime"
+ },
+ "trap": {
+  "title": "The platform-services trap",
+  "points": [
+   "Plain Workers code is portable: Cloudflare builds Workers on standard web APIs, and workerd runs it on your own server.",
+   "Apps that lean on Cloudflare's own services (KV, Durable Objects, Queues) need a replacement for each one before they can run anywhere else. (Our reading: the docs do not list what workerd leaves out.)",
+   "D1 is the easy one: it exports to a standard SQL file."
+  ],
+  "avoid": "Keep data in D1 or an outside Postgres, and wrap any other Cloudflare service behind your own small interface so it can be swapped.",
+  "route_level": null,
+  "via": null
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cloudflare/"
+}

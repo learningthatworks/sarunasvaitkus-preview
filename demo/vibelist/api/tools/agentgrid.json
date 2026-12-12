@@ -1,0 +1,38 @@
+{
+ "name": "AgentGrid",
+ "slug": "agentgrid",
+ "url": "https://agentgrid.sh/",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "Cross-platform infinite canvas where role-based coding agents (builder, QA, reviewer, devops) run with a Coordinator. Works with Claude Code, Codex, Cursor, OpenCode, Antigravity, and more using your existing subscriptions. Persistent layout across restarts; free during early access. Actively shipping (Sep 2026 releases).",
+ "pros": [
+  "Visual multi-agent workspace with orchestrator + role workers — fills a clear catalog hole; BYO subscriptions (Claude/Codex/Cursor/etc.); no forced model tax; Workspace persistence + harness switching mid-conversation (Sep 2026); Source-control diffs beside agent panes; macOS/Windows/Linux"
+ ],
+ "cons": [
+  "Early-access product; pricing after EA unclear; Not an app builder — orchestration layer over existing coding agents; Overlap with Baton / 49 IDE / Cursor 3 for multi-agent UX; Depends on third-party agent CLIs remaining available"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local infinite-canvas desktop app; agents are your own CLIs (Claude Code, Codex, Cursor, OpenCode, …); code stays in project folders/worktrees. Canvas layout is AgentGrid-specific but code is not locked.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "multi-agent"
+ ],
+ "labels": [
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/agentgrid/"
+}

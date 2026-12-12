@@ -1,0 +1,43 @@
+{
+ "name": "Railway",
+ "slug": "railway",
+ "url": "https://railway.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Usage-priced cloud for apps, databases and sandboxes, billed by the second.",
+ "pros": [
+  "Free plan with a small monthly credit and no credit card",
+  "New accounts get a 30-day trial with a one-time $5 grant",
+  "Hobby plan for always-on services at $5 a month with $5 of usage included"
+ ],
+ "cons": [
+  "Free plan services sleep when idle and stop when the monthly credit runs out",
+  "Custom domains and choosing a region need the Hobby plan"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Services run your own code, so the app can be hosted elsewhere. Exporting Railway databases was not checked in this pass.",
+ "sources": [
+  "https://docs.railway.com/pricing/plans",
+  "https://docs.railway.com/pricing/free-plan"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://docs.railway.com/pricing/free-plan"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/railway/"
+}

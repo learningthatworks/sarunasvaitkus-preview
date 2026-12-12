@@ -1,0 +1,53 @@
+{
+ "name": "Layerwise",
+ "slug": "layerwise",
+ "url": "https://layerwise.app/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Desktop AI app builder (macOS, Windows, Linux) from Qing Wang, founder of Quotion, introduced on 10 November 2026. You chat with an agent that edits real files in a local workspace, preview the app on your computer, then publish it with a built-in database (SQLite on Cloudflare D1), email sign-in, file storage, email and analytics. Free is $0 with $5 in credits a month and can use your ChatGPT or Claude plan; Pro is $15/month; Business is $30/month.",
+ "pros": [
+  "Source code lives in a local folder you can open in any editor",
+  "Export the workspace as a ZIP or connect a GitHub repository",
+  "Build with your own ChatGPT (Codex) or Claude (Claude Code) plan instead of Layerwise credits",
+  "One credit balance covers AI, hosting, database and email"
+ ],
+ "cons": [
+  "Published apps run on Layerwise hosting; no self-hosting path is documented",
+  "Database export is per table, to CSV or JSON",
+  "10 GB database limit per project on paid plans (Cloudflare's per-database limit)",
+  "New product, introduced in November 2026"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "yes"
+ },
+ "exit_notes": "The source stays in a local workspace you can export as a ZIP or push to a connected GitHub repo. Export each database table to CSV or JSON from the database browser. The app uses a Cloudflare D1 (SQLite) binding and moving off Layerwise hosting is not documented, so plan to re-host and migrate data yourself.",
+ "sources": [
+  "https://layerwise.app/docs/build-your-app/code-and-github",
+  "https://layerwise.app/docs/deploy/database",
+  "https://layerwise.app/pricing",
+  "https://quotion.co/layerwise"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "byok",
+  "desktop",
+  "github",
+  "hosting-included",
+  "self-host"
+ ],
+ "labels": [
+  "Self-host",
+  "Your AI key",
+  "Git"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/layerwise/"
+}

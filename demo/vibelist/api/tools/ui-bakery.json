@@ -1,0 +1,41 @@
+{
+ "name": "UI Bakery",
+ "slug": "ui-bakery",
+ "url": "https://uibakery.io/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "UI Bakery is a low-code platform designed for building internal tools, admin panels, and business applications using a drag-and-drop interface and AI-powered application generation.",
+ "pros": [
+  "AI agent generates apps in ~2 minutes",
+  "No vendor lock-in with React export",
+  "45+ native integrations"
+ ],
+ "cons": [
+  "Focused on internal tools vs public apps",
+  "Learning curve for advanced features",
+  "Pricing transparency limited"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/uibakery",
+ "logo": "https://cdn.prod.website-files.com/653a8b0e56e4a44a90d64931/690b4a978ae9e26e5325d09e_logo-transparent-p-500.png",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Apps stay in UI Bakery's format; self-hosting and your own database are supported.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "self-host"
+ ],
+ "labels": [
+  "Self-host",
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/ui-bakery/"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Plasmic",
+ "slug": "plasmic",
+ "url": "https://www.plasmic.app",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Visual → code bridge; data connectors",
+ "pros": [
+  "Flexible; framework-agnostic"
+ ],
+ "cons": [
+  "Needs glue code"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/plasmicapp/plasmic",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Generates code into your repo and works with your own backend and hosting.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/plasmic/"
+}

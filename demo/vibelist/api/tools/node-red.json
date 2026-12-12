@@ -1,0 +1,39 @@
+{
+ "name": "Node-RED",
+ "slug": "node-red",
+ "url": "https://nodered.org",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Flow-based integrations/apps",
+ "pros": [
+  "Great for IoT"
+ ],
+ "cons": [
+  "UI limited"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open source, runs anywhere, flows are JSON files you keep.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres",
+  "workflows"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/node-red/"
+}

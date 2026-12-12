@@ -1,0 +1,36 @@
+{
+ "name": "CosineAI",
+ "slug": "cosineai",
+ "url": "https://cosine.sh/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Cosine is an AI lab that trains its own models and specialised coding agents for organisations that need frontier capability inside secure environments. Its agents run in the cloud, desktop and CLI, take multiple tasks in parallel, open pull requests on GitHub and reach external tools via MCP.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Agents work on your own repository; the orchestration service is vendor-run.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "cli",
+  "github",
+  "mcp",
+  "multi-agent"
+ ],
+ "labels": [
+  "Git",
+  "MCP"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cosineai/"
+}

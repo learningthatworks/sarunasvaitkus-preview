@@ -1,0 +1,46 @@
+{
+ "name": "Macaly",
+ "slug": "macaly",
+ "url": "https://www.macaly.com/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Builds websites and web apps from a prompt, with hosting, auth and a database included. Free keeps one app live on a macaly.app address; Starter is $10/month for one app on your own domain; Pro is $25/month with unlimited custom domains, GitHub and Macaly MCP access. ChatGPT, Claude or other agents can edit projects through Macaly Cloud.",
+ "pros": [
+  "Code access and download listed in the plan comparison; GitHub on Pro",
+  "Free plan includes auth, a database and hosting",
+  "Build from screenshots, links, documents or YouTube videos",
+  "AI agents such as ChatGPT and Claude can work on projects through Macaly Cloud"
+ ],
+ "cons": [
+  "Free and Starter keep only one app live at a time",
+  "Monthly credits expire at the end of each billing period except on Agency",
+  "If you cancel, a site on a custom domain goes offline at period end",
+  "Database is Macaly-hosted; no data export path is documented on the pricing page"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Download the code or push it to GitHub (Pro), then host it elsewhere; the Macaly database and auth would need replacing. Confirm a database export path with Macaly before relying on it.",
+ "sources": [
+  "https://www.macaly.com/",
+  "https://www.macaly.com/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "hosting-included",
+  "mcp"
+ ],
+ "labels": [
+  "MCP"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/macaly/"
+}

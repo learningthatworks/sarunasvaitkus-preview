@@ -1,0 +1,32 @@
+{
+ "name": "Momen",
+ "slug": "momen",
+ "url": "https://momen.app/ai",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": null,
+ "pros": [],
+ "cons": [],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://momen.app/favicon.ico",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Apps and hosting stay with Momen; data comes out as tabular exports.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "workflows"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/momen/"
+}

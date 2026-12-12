@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replit: lock-in check · Vibelist</title>
+<meta name="description" content="Can you leave Replit? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<link rel="canonical" href="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/replit-agent/">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Replit: lock-in check · Vibelist">
+<meta property="og:description" content="Can you leave Replit? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<meta property="og:url" content="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/replit-agent/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/sarunasvaitkus-preview/demo/vibelist/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sarunasvaitkus-preview/demo/vibelist/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Replit", "url": "https://replit.com/", "applicationCategory": "DeveloperApplication", "description": "Replit is a browser-based platform where Replit Agent builds and deploys web apps from natural language prompts. In October 2026 Replit's CEO said OpenAI is now its preferred partner powering Agent, and that users can still choose Anthropic and other supported models (VENDOR CLAIM). On Core and Pro plans you can pick the model in Power or Max Mode; Free Mode always uses automatic model routing.", "dateModified": "2026-10-31"}</script>
+<script>window.VIBELIST={gaHost:"vibelist.metability.dev",gtm:"GTM-PCRGTBGS"};</script>
+<script src="/sarunasvaitkus-preview/demo/vibelist/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="/sarunasvaitkus-preview/demo/vibelist/">vibelist<span>/</span></a>
+<nav aria-label="Main"><a href="/sarunasvaitkus-preview/demo/vibelist/">All 164 tools</a><a href="/sarunasvaitkus-preview/demo/vibelist/how-it-works/">How the check works</a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap tool-hero">
+<div>
+<p class="eyebrow">Builders · Apps · free tier</p>
+<h1>Replit</h1>
+<p class="lede">Replit is a browser-based platform where Replit Agent builds and deploys web apps from natural language prompts. In October 2026 Replit&#x27;s CEO said OpenAI is now its preferred partner powering Agent, and that users can still choose Anthropic and other supported models (VENDOR CLAIM). On Core and Pro plans you can pick the model in Power or Max Mode; Free Mode always uses automatic model routing.</p>
+<p><a class="btn" href="https://replit.com/" rel="noopener" target="_blank">Visit replit.com ↗</a> <a href="/sarunasvaitkus-preview/demo/vibelist/#builders/apps/replit-agent">See it in the explorer</a></p>
+</div>
+<aside class="lock">
+<p class="eyebrow">Lock-in</p>
+<p class="big">Level 2 <small>of 5</small></p>
+<span class="bars" aria-hidden="true"><span class="on"></span><span class="on"></span><span class=""></span><span class=""></span><span class=""></span></span>
+<p>1 exit closed: Hosting.</p>
+<p class="mono muted">Checked 31 Oct 2026</p>
+</aside>
+</section>
+
+<section class="wrap">
+<h2>What comes with you</h2>
+<div class="exits"><div class="exit-row"><span class="ex-name">Code</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can you get the full source code out?</span></div><div class="exit-row"><span class="ex-name">Data</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can you get your app's data out in a usable form?</span></div><div class="exit-row"><span class="ex-name">Hosting</span><span class="ex-cell"><span class="ex closed">Closed</span></span><span class="ex-q">Can the app run somewhere other than the vendor's hosting?</span></div><div class="exit-row"><span class="ex-name">AI</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Does AI built into your app run on a provider or key you choose?</span></div></div>
+<h3>How leaving works</h3><p class="notes">Code can be exported to GitHub and the built-in Postgres dumped, but deployments and the workspace live on Replit. Lovable can import a Replit app (code plus database and users) into a Lovable project.</p><details class="more"><summary>Read the full notes</summary><p class="notes">Passwords and sessions don&#x27;t carry over, so your users must reset their passwords. Export your database records separately from Replit first.</p></details>
+<p class="muted">Sources for this card are being added in the next monthly check.</p>
+</section>
+
+<section class="wrap">
+<h2>Where you could move</h2>
+<div class="moves"><details class="move"><summary><a href="/sarunasvaitkus-preview/demo/vibelist/p/lovable/">Lovable</a><span class="mono">Difficulty 3 of 5</span><span class="sum">Frontend and logic can be reused; the Replit-hosted database and runtime must be replaced.</span></summary><div class="dodont"><div><h4>Do</h4><ul><li>Dump the Replit database and import it into the new backend</li><li>Port routes into the new project structure one at a time</li><li>Recreate secrets and scheduled jobs explicitly</li></ul></div><div><h4>Don't</h4><ul><li>Do not migrate a long-running server process — rework it as functions</li><li>Do not keep two live databases in sync by hand</li></ul></div></div></details></div>
+</section>
+<section class="wrap two">
+<div><h2>Good to know</h2><ul><li>Imports projects from GitHub, Bitbucket or a .zip file, and from GitHub repositories exported from Bolt, Lovable or Base44, then keeps building with Agent (VENDOR CLAIM: docs.replit.com/build/import-from-providers).</li><li>Figma frames can be imported into Replit Design and built into an interactive app (VENDOR CLAIM: docs.replit.com/design/import-figma-designs-into-replit-design).</li><li>The built-in database stores tables queried with SQL and works with PostgreSQL-compatible clients and ORMs; App Storage holds images, video and documents (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/storage-and-databases).</li><li>Agent sets up sign-in with no separate dashboard: Replit Auth, where users sign in with a Replit account, or Clerk Auth, where users create accounts in your app&#x27;s own Clerk tenant with your own OAuth credentials (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/auth).</li><li>Several people can work in the same project at once, each starting their own Agent threads, with everyone&#x27;s tasks on a shared board (VENDOR CLAIM: docs.replit.com/build/invite-teammates).</li><li>Checkpoints in the Agent History panel show what changed and let you roll back (VENDOR CLAIM: docs.replit.com/learn/build-with-agent).</li><li>Agent can build native iOS and Android apps, and the preview can simulate iOS, Android or web (VENDOR CLAIM: docs.replit.com/build/mobile-first-app).</li><li>Publishing offers Autoscale, Static, Reserved VM and Scheduled deployments on Replit&#x27;s cloud (VENDOR CLAIM: docs.replit.com/learn/projects-and-artifacts/replit-deployments).</li></ul></div>
+<div><h2>Watch out for</h2><ul><li>Replit decides which models power Agent: its CEO said in October 2026 that OpenAI is now the preferred partner powering Agent (VENDOR CLAIM, CEO on X), and TechCrunch reported that OpenAI is now the default over Anthropic (PRESS).</li><li>Free Mode always uses automatic model routing; choosing a model yourself needs a Core or Pro plan, and model selection is still rolling out.</li><li>Higher Effort can add cost of up to about 2x on the hardest tasks.</li><li>Compare models runs a separate agent per model, so a 4-model comparison costs about as much as four runs.</li><li>Apps are built and deployed inside Replit&#x27;s cloud platform.</li><li>With Replit Auth, your app&#x27;s users sign in with a Replit account on a Replit-branded page that uses Replit&#x27;s shared OAuth apps; choose Clerk Auth if you want your own branding and OAuth credentials (docs.replit.com/learn/projects-and-artifacts/auth).</li></ul></div>
+</section>
+<p class="wrap"><a href="/sarunasvaitkus-preview/demo/vibelist/">Back to all tools</a></p>
+
+</main>
+<footer class="foot wrap">
+<p>Vibelist checks AI app builders and coding tools for lock-in, every month. Built and maintained by <a href="https://sarunasvaitkus.com/">Šarūnas Vaitkus</a>. Data as JSON: <a href="/sarunasvaitkus-preview/demo/vibelist/api/tools.json">api/tools.json</a>.</p>
+</footer>
+</body>
+</html>

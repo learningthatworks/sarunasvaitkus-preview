@@ -1,0 +1,36 @@
+{
+ "name": "Jet Admin",
+ "slug": "jet-admin",
+ "url": "https://jetadmin.io",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Admin panels quickly",
+ "pros": [
+  "Polished UX"
+ ],
+ "cons": [
+  "Cost"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/jet-admin/jet-bridge",
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Panels stay in Jet's format; self-hosting and your own database are supported.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/jet-admin/"
+}

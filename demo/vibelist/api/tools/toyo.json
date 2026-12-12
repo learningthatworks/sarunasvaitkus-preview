@@ -1,0 +1,41 @@
+{
+ "name": "Toyo",
+ "slug": "toyo",
+ "url": "https://toyo.ai/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "AI executive assistant for founders and small teams. It works through messages and voice calls and connects to your email, calendar, Slack and other tools you authorize. It handles inbox triage, scheduling, meeting prep, follow-ups, research and recurring work as a managed service, so there is no agent infrastructure for you to run.",
+ "pros": [
+  "Executive-assistant skills: inbox triage, scheduling, meeting prep and follow-ups; Works over messages and voice calls; All connectors (Gmail, Calendar, Drive, Slack) on every plan, plus MCP"
+ ],
+ "cons": [
+  "Paid only: Solo $29, Pro $79 a month, no free trial; Usage-based agent-compute fees on top of the subscription; Hosted only"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [
+  "https://toyo.ai/personal-agent"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "voice"
+ ],
+ "labels": [
+  "MCP"
+ ],
+ "label_sources": {
+  "MCP": "https://toyo.ai/personal-agent"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/toyo/"
+}

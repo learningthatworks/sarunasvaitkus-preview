@@ -1,0 +1,48 @@
+{
+ "name": "Neon",
+ "slug": "neon",
+ "url": "https://neon.com",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Serverless Postgres that scales to zero, with instant branching; open source under Apache 2.0.",
+ "pros": [
+  "Standard Postgres: apps that run on Postgres run on Neon",
+  "Open source (Apache 2.0)",
+  "Free plan with up to 100 projects and 1 GB of storage each"
+ ],
+ "cons": [
+  "Free plan projects pause when idle",
+  "The open-source code is the storage engine; running the full managed service yourself is not practical"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/neondatabase/neon",
+ "logo": null,
+ "ways_out": {
+  "code": "n/a",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Neon is Postgres, so data leaves with standard Postgres tools and the database can move to any Postgres host.",
+ "sources": [
+  "https://neon.com/docs/introduction/about",
+  "https://neon.com/docs/changelog/2026-10-02"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Postgres": "https://neon.com/docs/introduction/about",
+  "Free tier": "https://neon.com/docs/changelog/2026-10-02"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/neon/"
+}

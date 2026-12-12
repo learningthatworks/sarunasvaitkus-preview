@@ -1,0 +1,67 @@
+{
+ "name": "Grok Bot",
+ "slug": "grok-bot",
+ "url": "https://grok.com/product/bot",
+ "group": "agents",
+ "sub": "computer",
+ "pitch": "SpaceXAI's (xAI) always-on AI teammates in their own app. Use them as personal bots or as agents for tasks: each Bot has its own cloud computer, signs into your tools and works across apps and inboxes 24/7, asking for approval before consequential actions. Run several Bots in parallel, message them from desktop or iOS, and teach them routines by showing them once. Cursor's cloud agents are now Grok Bots, so they also take on coding tasks for Grok Build. Integrated with the X platform. Available on SuperGrok and paid Grok Build plans with weekly Bot usage included, and generally available for Enterprise.",
+ "pros": [
+  "Each Bot has its own cloud computer and works across apps 24/7",
+  "Asks for approval before consequential actions",
+  "Run several Bots in parallel and teach routines by showing once",
+  "Takes on coding tasks for Grok Build (formerly Cursor's cloud agents)",
+  "Integrated with the X platform"
+ ],
+ "cons": [
+  "Requires SuperGrok, a paid Grok Build plan or Enterprise",
+  "Weekly usage caps on included Bot time",
+  "Hosted only, tied to the vendor's cloud",
+  "Its integrations with Grok Build and X tie it further into one vendor"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Grok Bot runs in SpaceXAI's cloud on a dedicated hosted computer per user. As Cursor's former cloud agents, Bots also build and host apps for Grok Build; those apps' database and sign-in have no documented export. Routines and connections set up in Grok Bot stay with the vendor.",
+ "sources": [
+  "https://docs.x.ai/grok-bot/how-grok-bot-works",
+  "https://docs.x.ai/grok-bot/teams-and-enterprises"
+ ],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "cloud-computer",
+  "multi-agent"
+ ],
+ "labels": [
+  "Own computer"
+ ],
+ "integrations": [
+  {
+   "with": "grok-build",
+   "what": "Cursor's former cloud agents; takes on coding tasks for Grok Build"
+  },
+  {
+   "with": "X",
+   "what": "Integrated with the X platform"
+  }
+ ],
+ "trap": {
+  "title": "The hosted-app trap",
+  "points": [
+   "Grok Bots are Cursor's former cloud agents. When they build and host an app for Grok Build, the app runs on SpaceXAI's managed database, sign-in and hosting.",
+   "Grok Build itself is level 1, but that score covers only code in your own repository. An app hosted by Grok Bots has no documented export."
+  ],
+  "avoid": "Let Grok Bots write code into your own repository, and deploy it yourself.",
+  "route_level": 4,
+  "via": "grok-build"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-bot/"
+}

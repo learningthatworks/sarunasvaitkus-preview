@@ -1,0 +1,40 @@
+{
+ "name": "Tidewave",
+ "slug": "tidewave",
+ "url": "https://tidewave.ai/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "Embedded coding agent for Phoenix & Rails",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Runs inside your own Phoenix/Rails app and repo, with a choice of models.",
+ "sources": [
+  "https://hexdocs.pm/tidewave/",
+  "https://tidewave.ai/pricing"
+ ],
+ "checked": "2026-10-20",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "MCP": "https://hexdocs.pm/tidewave/",
+  "Git": "https://tidewave.ai/pricing",
+  "Free tier": "https://tidewave.ai/pricing"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tidewave/"
+}

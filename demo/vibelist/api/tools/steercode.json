@@ -1,0 +1,37 @@
+{
+ "name": "Steercode",
+ "slug": "steercode",
+ "url": "https://steercode.com",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Mobile app that builds mobile apps from text or voice prompts. Handles full stack with Expo sharing for instant deployment.",
+ "pros": [
+  "Build from your phone, voice/text prompts, instant sharing via Expo, beginner-friendly"
+ ],
+ "cons": [
+  "Mobile-only development environment, limited to simpler apps, requires Expo knowledge for advanced features"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Expo project download is claimed; hosting and data stay with the vendor.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/steercode/"
+}

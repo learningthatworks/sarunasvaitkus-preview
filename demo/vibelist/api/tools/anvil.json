@@ -1,0 +1,37 @@
+{
+ "name": "Anvil",
+ "slug": "anvil",
+ "url": "https://anvil.works",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Python full-stack builder",
+ "pros": [
+  "One-stack simplicity"
+ ],
+ "cons": [
+  "Vendor hosting"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "App source can be downloaded and run on a self-hosted Anvil server with your own Postgres.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres",
+  "python"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anvil/"
+}

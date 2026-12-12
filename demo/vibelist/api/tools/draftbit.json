@@ -1,0 +1,38 @@
+{
+ "name": "Draftbit",
+ "slug": "draftbit",
+ "url": "https://draftbit.com",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "React-Native builder",
+ "pros": [
+  "RN ecosystem"
+ ],
+ "cons": [
+  "Mobile focus only"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/draftbit",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "React Native source export is available and you can bring your own backend.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile",
+  "supabase"
+ ],
+ "labels": [
+  "Native mobile",
+  "Supabase"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/draftbit/"
+}

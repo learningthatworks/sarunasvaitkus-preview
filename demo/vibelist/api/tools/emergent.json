@@ -1,0 +1,45 @@
+{
+ "name": "Emergent",
+ "slug": "emergent",
+ "url": "https://app.emergent.sh",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Emergent is an AI-powered platform that builds full-stack web and mobile applications from plain English prompts, generating production-ready code in minutes without traditional coding.",
+ "pros": [
+  "Extreme Speed to Market",
+  "No Coding Required",
+  "Full-Stack Generation",
+  "Production-Ready Code",
+  "Accessibility for Non-Developers"
+ ],
+ "cons": [
+  "AI Generation Limitations",
+  "Limited Customization Control",
+  "Vendor Lock-in Risk",
+  "Learning Curve for Prompting",
+  "Uncertain Code Quality"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Generated full-stack code can be pushed to GitHub and hosted elsewhere; models are vendor-selected.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/emergent/"
+}

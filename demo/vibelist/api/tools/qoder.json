@@ -1,0 +1,38 @@
+{
+ "name": "Qoder",
+ "slug": "qoder",
+ "url": "https://qoder.com/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "Handles large codebases, builds docs",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": "https://github.com/qoderAI",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works on your local repo; only the model service is vendor-run.",
+ "sources": [
+  "https://docs.qoder.com/",
+  "https://qoder.com/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "MCP": "https://docs.qoder.com/",
+  "Free tier": "https://qoder.com/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/qoder/"
+}

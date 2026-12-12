@@ -1,0 +1,38 @@
+{
+ "name": "Kiro",
+ "slug": "kiro",
+ "url": "https://kiro.dev/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "VS Code fork with AI hooks",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local VS Code fork on your own repo; only the models are vendor-supplied.",
+ "sources": [
+  "https://kiro.dev/docs/mcp/",
+  "https://kiro.dev/pricing/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "MCP": "https://kiro.dev/docs/mcp/",
+  "Free tier": "https://kiro.dev/pricing/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kiro/"
+}

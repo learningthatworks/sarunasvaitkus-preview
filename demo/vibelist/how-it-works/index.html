@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Vibelist lock-in check works</title>
+<meta name="description" content="Four exits per tool, counted into a lock-in level from 1 to 5. No weights, sourced monthly.">
+<link rel="canonical" href="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/how-it-works/">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="How the Vibelist lock-in check works">
+<meta property="og:description" content="Four exits per tool, counted into a lock-in level from 1 to 5. No weights, sourced monthly.">
+<meta property="og:url" content="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/how-it-works/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/sarunasvaitkus-preview/demo/vibelist/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sarunasvaitkus-preview/demo/vibelist/assets/site.css">
+
+<script>window.VIBELIST={gaHost:"vibelist.metability.dev",gtm:"GTM-PCRGTBGS"};</script>
+<script src="/sarunasvaitkus-preview/demo/vibelist/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="/sarunasvaitkus-preview/demo/vibelist/">vibelist<span>/</span></a>
+<nav aria-label="Main"><a href="/sarunasvaitkus-preview/demo/vibelist/">All 164 tools</a><a href="/sarunasvaitkus-preview/demo/vibelist/how-it-works/">How the check works</a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap"><div><p class="eyebrow">Method</p><h1>How the check works</h1></div></section>
+<section class="wrap prose">
+<p>Every tool gets the same four questions. Each answer is Open, Closed, Doesn't apply or Not checked, and comes from the vendor's own documentation, pricing or changelog.</p>
+<div class="exits"><div class="exit-row"><span class="ex-name">Code</span><span class="ex-q">Can you get the full source code out?</span></div><div class="exit-row"><span class="ex-name">Data</span><span class="ex-q">Can you get your app's data out in a usable form?</span></div><div class="exit-row"><span class="ex-name">Hosting</span><span class="ex-q">Can the app run somewhere other than the vendor's hosting?</span></div><div class="exit-row"><span class="ex-name">AI</span><span class="ex-q">Does AI built into your app run on a provider or key you choose?</span></div></div>
+<h2>Lock-in level</h2>
+<p>One plus the number of closed exits. Level 1 means everything comes with you. Level 5 means nothing does. There are no weights and no hidden scoring: you can count it yourself from the four answers.</p>
+<p>AI counts as much as code. An app that calls the builder's own AI service has to have every AI call rewritten before it can leave, which is one of the hardest parts of a move.</p>
+<p>"Doesn't apply" is used where a question cannot apply: coding assistants and hosting put no AI into your project, and coding assistants work on files you already hold. "Not checked" means we have not confirmed the answer yet. Neither ever counts as closed. A tool with two or more unchecked exits is shown as not rated.</p>
+<h2>Every month</h2>
+<p>Each tool's links and sources are checked. Dead or renamed tools are fixed, changes in pricing or ownership are updated, and new tools are added. The date on each card is the last time it was checked against its sources.</p>
+<h2>Data</h2>
+<p>The full catalog is open as JSON at <a href="/sarunasvaitkus-preview/demo/vibelist/api/tools.json">api/tools.json</a>, one file per tool under <span class="mono">api/tools/</span>, and the moving guides at <a href="/sarunasvaitkus-preview/demo/vibelist/api/moves.json">api/moves.json</a>.</p>
+</section>
+
+</main>
+<footer class="foot wrap">
+<p>Vibelist checks AI app builders and coding tools for lock-in, every month. Built and maintained by <a href="https://sarunasvaitkus.com/">Šarūnas Vaitkus</a>. Data as JSON: <a href="/sarunasvaitkus-preview/demo/vibelist/api/tools.json">api/tools.json</a>.</p>
+</footer>
+</body>
+</html>

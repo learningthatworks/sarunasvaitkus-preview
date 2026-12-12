@@ -1,0 +1,44 @@
+{
+ "name": "GitHub Copilot",
+ "slug": "github-copilot",
+ "url": "https://github.com/features/copilot",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "GitHub's coding assistant for editors, the CLI and github.com: completions, chat, agent mode, code review and a cloud agent that turns assigned work into pull requests. Free includes 2,000 completions a month and limited chat and agent use; Pro is $10, Pro+ $39 and Max $100 per user per month. Chat, agents, CLI and code review draw on monthly GitHub AI Credits.",
+ "pros": [
+  "Works in VS Code, Visual Studio, JetBrains IDEs, Xcode, Neovim, Eclipse and Zed",
+  "Assign work to Copilot and it opens a pull request (Pro and up)",
+  "Pro adds access to third-party agents (Claude Code and Codex) and model selection",
+  "Unlimited completions and next-edit suggestions on paid plans"
+ ],
+ "cons": [
+  "Chat, agent mode, CLI, code review and the cloud agent all use AI Credits, so heavy agent use can cost more than the plan price",
+  "Free plan has 2,000 completions a month and limited chat and agent use",
+  "The deepest features assume your code is hosted on GitHub"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your code stays in plain Git, on GitHub or locally; switching assistants means uninstalling an extension. Move custom instructions (instructions.md / AGENTS.md) to the next tool.",
+ "sources": [
+  "https://github.com/features/copilot/plans"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "cli",
+  "github"
+ ],
+ "labels": [
+  "Git"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/github-copilot/"
+}

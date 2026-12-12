@@ -1,0 +1,66 @@
+{
+ "name": "Base44",
+ "slug": "base44",
+ "url": "https://base44.com",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Wix-owned all-in-one vibe coding platform that turns a plain-language prompt into a hosted app or website with built-in backend, auth, payments, analytics, Superagents, and (as of Sep 2026) in-chat Google Ads. Free tier; paid from ~$16/mo annual.",
+ "pros": [
+  "Full stack in one chat: UI, DB, auth, payments, hosting, custom domain — no separate BaaS wiring; Shows up in every 2026 Lovable/Bolt/Replit comparison; Wix distribution + marketing tools (SEO/GEO, social, Google Ads PMax as of 2026-09-09); Branches (Aug 2026) for parallel experiments without touching live; GitHub + in-app code edits on paid plans; Superagents that act on Gmail/Slack/CRM alongside the app"
+ ],
+ "cons": [
+  "More closed than Lovable/Bolt; exit/export story weaker than Git-first builders; Credit metering; complex iteration burns monthly allowance; Design polish often ranked behind Lovable; Wix Builder plan needed for some advanced/Wix-data features; Vendor-cloud lock-in for hosting and the built-in database"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Code can be downloaded, but hosting, database and models are all Base44's own stack. Lovable can import a Base44 app (code plus database and users) into a Lovable project, but Base44's code export needs the Builder plan or higher. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records and app users separately from Base44 first.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 4,
+   "summary": "Base44 keeps app logic in its own runtime, so expect a partial rebuild with reusable content.",
+   "do": [
+    "Export whatever code and data Base44 offers before you start",
+    "Re-model the database schema explicitly in the new project",
+    "Rebuild auth and permissions rather than porting them",
+    "Copy content and copywriting first — it is the cheapest thing to move"
+   ],
+   "dont": [
+    "Do not assume built-in integrations have an equivalent",
+    "Do not cancel the Base44 plan before the export is verified"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 5,
+   "summary": "The hardest kind of exit: little portable code, so this is largely a rebuild you then own.",
+   "do": [
+    "Export data first (CSV or whatever the platform provides)",
+    "Scaffold a fresh React app and rebuild screen by screen from the live app",
+    "Import the data into a Postgres you control"
+   ],
+   "dont": [
+    "Do not expect a working codebase to fall out of the export",
+    "Do not rebuild everything at once — start with the highest-value flow"
+   ]
+  }
+ ],
+ "tags": [
+  "payments"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/base44/"
+}

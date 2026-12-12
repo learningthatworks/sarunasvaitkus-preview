@@ -1,0 +1,71 @@
+{
+ "name": "v0 by Vercel",
+ "slug": "vercel-v0",
+ "url": "https://v0.app/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "v0 is an AI-powered full-stack web app builder that converts natural language prompts and designs into production-ready React/Next.js + Tailwind code, along with backend wiring and one-click deployment on Vercel.",
+ "pros": [
+  "High-quality React + Tailwind output with real-time preview; Prompt-to-UI and prompt-to-app generation is fast and reasonably structured; Supports full-stack flows: connect backends and deploy with one click; Agent-like assistance: error fixing, diagnostics, and iteration; Good for non-engineers and mixed teams (designers, PMs); Template and UI block library accelerates common patterns; Platform API for custom AI builders and automation."
+ ],
+ "cons": [
+  "Limited customization options for advanced developers; Potential dependency on Vercel's infrastructure; Some users report issues with the AI's understanding of complex prompts; Performance may vary with larger applications; Initial learning curve for non-technical users; Limited offline capabilities; Some features may require additional credits or subscriptions."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/vercel",
+ "logo": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Generated code pushes to GitHub and runs on any host. App data lives in a database you connect through the Vercel Marketplace: Neon or Supabase Postgres, or Upstash and Vercel Blob. Adding one sets up an account on that provider for you and adds the connection details to your project, so your data sits in standard Postgres you can export with the provider's tools. In the Vercel dashboard, owners can also run SQL on Neon and Supabase databases and copy the results as CSV or JSON. v0 uses its own models by default. ChatGPT Plus and Pro subscribers can bill eligible responses from three supported OpenAI models to their ChatGPT plan, but a v0 credit balance is still required (v0.app/docs/chatgpt), and Enterprise teams can add other models from AI Gateway to the model picker. Lovable can import a v0 app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your tables from the connected database provider first.",
+ "sources": [
+  "https://docs.lovable.dev/features/projects/import-project",
+  "https://v0.app/docs/chatgpt",
+  "https://v0.app/docs/databases",
+  "https://v0.app/docs/full-stack-apps",
+  "https://v0.app/docs/model-picker",
+  "https://vercel.com/changelog/query-and-manage-marketplace-databases-from-the-dashboard",
+  "https://vercel.com/docs/marketplace-storage"
+ ],
+ "checked": "2026-11-01",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 3,
+   "summary": "You gain a backend, but you must build the data layer that v0 never had.",
+   "do": [
+    "Bring over the components and styling first, screen by screen",
+    "Create the database schema and auth in the new project deliberately",
+    "Re-check responsive behaviour after the Tailwind config merge"
+   ],
+   "dont": [
+    "Do not paste server actions expecting the same runtime",
+    "Do not treat generated mock data as a schema"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 1,
+   "summary": "v0 output is normal Next.js code, so moving into a local editor is low risk.",
+   "do": [
+    "Push the generated project to GitHub and clone it",
+    "Keep the Next.js version pinned so shadcn components keep working",
+    "Set up your own deployment (Vercel still works, just from your repo)"
+   ],
+   "dont": [
+    "Do not re-generate components you already customised",
+    "Do not lose the v0 registry component versions — commit them"
+   ]
+  }
+ ],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel-v0/"
+}

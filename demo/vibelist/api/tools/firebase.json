@@ -1,0 +1,57 @@
+{
+ "name": "Firebase",
+ "slug": "firebase",
+ "url": "https://firebase.google.com",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Google's app backend: Firestore database, Authentication, Cloud Functions, Hosting and Storage, on a no-cost Spark plan or pay-as-you-go Blaze plan.",
+ "pros": [
+  "No-cost Spark plan needs no payment details",
+  "Wide product range for web and mobile apps",
+  "User accounts export to JSON or CSV"
+ ],
+ "cons": [
+  "Firestore's database is proprietary; exports only go back into Firestore or into BigQuery",
+  "Exporting Firestore needs billing enabled on the Google Cloud project",
+  "On Spark, going over a no-cost quota shuts that product off for the rest of the month"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your app code is yours, but the backend runs only on Google: there is no self-hosted Firestore or Authentication. Data can be exported, in formats built for Google's own tools.",
+ "sources": [
+  "https://firebase.google.com/docs/projects/billing/firebase-pricing-plans",
+  "https://firebase.google.com/docs/firestore/manage-data/export-import",
+  "https://docs.cloud.google.com/datastore/docs/export-import-entities",
+  "https://firebase.google.com/docs/auth/import-export-users-cli"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://firebase.google.com/docs/projects/billing/firebase-pricing-plans"
+ },
+ "trap": {
+  "title": "The proprietary database trap",
+  "points": [
+   "Firestore stores data in Google's own document format. Its managed export writes files in the LevelDB log format to Cloud Storage, and those files can only be imported into Firestore or loaded into BigQuery.",
+   "Exporting needs billing switched on, so a project on the free Spark plan has to upgrade first.",
+   "Users export to JSON or CSV with password hashes in Firebase's own modified scrypt, so the new sign-in service has to support that hash or users must reset passwords."
+  ],
+  "avoid": "If you may ever leave, keep app data in Postgres (Supabase or Neon) from the start, and check that your next sign-in service can import Firebase scrypt hashes.",
+  "route_level": null,
+  "via": null
+ },
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/firebase/"
+}

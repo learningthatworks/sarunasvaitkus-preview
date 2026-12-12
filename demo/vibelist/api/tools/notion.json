@@ -1,0 +1,38 @@
+{
+ "name": "Notion",
+ "slug": "notion",
+ "url": "https://www.notion.com/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Internal tool builder with vibe coding",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Pages and databases export as files, but anything built here stays here.",
+ "sources": [
+  "https://www.notion.com/pricing",
+  "https://developers.notion.com/docs/mcp"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://www.notion.com/pricing",
+  "MCP": "https://developers.notion.com/docs/mcp"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/notion/"
+}

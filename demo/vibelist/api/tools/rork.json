@@ -1,0 +1,41 @@
+{
+ "name": "Rork",
+ "slug": "rork",
+ "url": "https://rork.com/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Rork is an AI-powered platform that allows users to create mobile apps in minutes by simply providing a description. It leverages Expo and React Native to build production-ready applications quickly and efficiently.",
+ "pros": [
+  "AI-driven app creation simplifies the development process for non-technical users.",
+  "Production-ready apps can be generated quickly, reducing time to market.",
+  "Utilizes popular frameworks like Expo and React Native, ensuring compatibility and performance."
+ ],
+ "cons": [
+  "Limited information available on specific features and integrations.",
+  "May require some level of understanding of mobile app development concepts.",
+  "Freemium model might limit access to advanced features without a paid plan."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/rorkai",
+ "logo": "https://rork.com/og-image.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Produces a React Native/Expo project you can push to GitHub and build yourself; no vendor data layer to rescue.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rork/"
+}

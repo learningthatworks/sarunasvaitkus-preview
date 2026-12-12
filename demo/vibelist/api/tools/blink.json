@@ -1,0 +1,37 @@
+{
+ "name": "Blink",
+ "slug": "blink",
+ "url": "https://blink.new/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Blink is an AI app builder that generates and hosts full-stack web and mobile apps from prompts, including database, auth, backend and deployment.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Code download is offered, but hosting and data stay on the platform.",
+ "sources": [
+  "https://blink.new/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://blink.new/pricing",
+  "Git": "https://blink.new/pricing"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/blink/"
+}

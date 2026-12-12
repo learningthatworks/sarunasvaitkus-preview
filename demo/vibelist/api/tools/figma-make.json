@@ -1,0 +1,35 @@
+{
+ "name": "Figma Make",
+ "slug": "figma-make",
+ "url": "https://www.figma.com/make/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Prompt-to-prototype for UI-first MVPs",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Prototypes live inside Figma with no dependable production code export.",
+ "sources": [
+  "https://www.figma.com/make/"
+ ],
+ "checked": "2026-09-21",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP"
+ ],
+ "label_sources": {
+  "MCP": "https://www.figma.com/make/"
+ },
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/figma-make/"
+}

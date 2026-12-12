@@ -1,0 +1,133 @@
+{
+ "name": "DigitalOcean",
+ "slug": "digitalocean",
+ "url": "https://www.digitalocean.com/",
+ "group": "hosting",
+ "sub": "servers",
+ "pitch": "Developer cloud with Droplet VMs from $4/month, managed databases, Kubernetes and app hosting. Droplets run standard Linux, so leaving is mostly a server-to-server copy. Snapshots cost $0.06/GB/month and every plan includes outbound transfer from 500 GiB.",
+ "pros": [],
+ "cons": [],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Root access on standard Linux: move with rsync or a DB dump to any other VPS.",
+ "sources": [
+  "https://www.digitalocean.com/pricing/droplets"
+ ],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "netcup",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: VPS 500 G12.5: 2 vCore/4 GB/64 GB SSD, €8.26/mo excl. VAT on a 12-month term.",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "vultr",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: Cloud Compute from $5/mo (official product page).",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "ovhcloud-vps",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: VPS-1: 2 vCore/4 GB/40 GB NVMe, from $4.54/mo (en page shows USD).",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "aws-lightsail",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: $5/mo: 2 vCPU/0.5 GB/20 GB SSD/1 TB transfer (IPv4 bundle).",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "oracle-cloud-free-tier",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: Always Free: Ampere A1 2 OCPU/12 GB total + 2 AMD micro VMs (1 GB), 200 GB block storage; $300/30-day trial.",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "upcloud",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: Starter plan 1 GB/1 vCPU/10 GB, €3/mo excl. tax.",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  },
+  {
+   "to": "kamatera",
+   "difficulty": 2,
+   "summary": "Same Linux servers, different host: move with images or rsync. Entry: 1 vCPU/1 GB/20 GB NVMe/5 TB traffic, $4/mo.",
+   "do": [
+    "Snapshot the Droplet and note OS, packages and open ports",
+    "Recreate the server from a standard image and copy data with rsync or a database dump",
+    "Lower DNS TTL first, then switch DNS once the new server is tested"
+   ],
+   "dont": [
+    "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+    "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+   ]
+  }
+ ],
+ "tags": [
+  "eu"
+ ],
+ "labels": [
+  "EU"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/digitalocean/"
+}

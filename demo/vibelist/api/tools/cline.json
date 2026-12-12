@@ -1,0 +1,36 @@
+{
+ "name": "Cline",
+ "slug": "cline",
+ "url": "https://github.com/cline/cline",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "VS Code plugin AI agent that works with large codebases. Supports any LLM and has runtime awareness for intelligent code assistance.",
+ "pros": [
+  "Open source, model-agnostic, excellent for large projects, runtime-aware coding assistance"
+ ],
+ "cons": [
+  "Requires VS Code, developer-focused, steeper learning curve for non-coders"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/cline/cline",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source coding agent in your editor with your own model keys and repo.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cline/"
+}

@@ -1,0 +1,175 @@
+# Vibelist
+
+> Lock-in check for 164 AI app builders and coding tools: can you take your code, data, hosting and AI with you? Checked monthly.
+
+- Method: https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/how-it-works/
+- Full catalog as JSON: https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/api/tools.json
+- Moving guides as JSON: https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/api/moves.json
+- Full text: https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/llms-full.txt
+
+## Tools
+
+- [49 Agents IDE](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/49-agents-ide/): lock-in level 1
+- [8base](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/8base/): lock-in level 3
+- [a0.dev](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/a0-dev/): lock-in level 4
+- [Aether](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/aether/): lock-in level 1
+- [AgentGrid](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/agentgrid/): lock-in level 1
+- [Airtable](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/airtable/): lock-in level 4
+- [Amp](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/amp/): lock-in level 1
+- [Anima](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anima/): lock-in level 3
+- [Anvil](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anvil/): lock-in level 2
+- [Anything](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anything/): lock-in level 3
+- [Appsmith](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/appsmith/): lock-in level 1
+- [Atoms (formerly MGX)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/mgx/): lock-in level 3
+- [AWS Lightsail](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/aws-lightsail/): lock-in level 1
+- [Backendless](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/backendless/): lock-in level 2
+- [Base44](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/base44/): lock-in level 3
+- [BaseDash](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/basedash/): lock-in level 4
+- [Blink](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/blink/): lock-in level 4
+- [Bloom](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/createwithbloom/): lock-in level 4
+- [Bolt](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/stackblitz-bolt/): lock-in level 2
+- [Bravo Studio](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bravo-studio/): lock-in level 5
+- [Bubble](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bubble/): lock-in level 4
+- [Budibase](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/budibase/): lock-in level 1
+- [Builder.io](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/builder-io/): lock-in level 1
+- [Buildful](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/buildful/): lock-in level 1
+- [Buzz (Block)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/block-buzz/): lock-in level 1
+- [Canva Code](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/canva-code/): lock-in level 5
+- [Capacity](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/capacity/): lock-in level 4
+- [CatDoes](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/catdoes/): lock-in level 4
+- [Claude Code](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-code/): lock-in level 1
+- [Claude Cowork](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-cowork/): lock-in level 4
+- [Cline](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cline/): lock-in level 1
+- [Cloudflare Workers](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cloudflare/): lock-in level 1
+- [Codemender](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/codemender/): lock-in level 1
+- [CodeRabbit](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coderabbit/): lock-in level 1
+- [Conductor](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/conductor/): lock-in level 1
+- [Coolify](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coolify/): lock-in level 1
+- [CosineAI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cosineai/): lock-in level 1
+- [Devin and Devin Desktop (formerly Windsurf)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/devinai/): lock-in level 2
+- [Dify](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dify/): lock-in level 1
+- [DigitalOcean](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/digitalocean/): lock-in level 1
+- [Directus](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/directus/): lock-in level 1
+- [Draftbit](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/draftbit/): lock-in level 2
+- [DronaHQ](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dronahq/): lock-in level 3
+- [Emergent](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/emergent/): lock-in level 2
+- [Encore.dev](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/encore/): lock-in level 1
+- [FactoryAI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/factoryai/): lock-in level 1
+- [Figma Make](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/figma-make/): lock-in level 5
+- [Firebase](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/firebase/): lock-in level 2
+- [Floot](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/floot/): lock-in level 5
+- [FlutterFlow](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/flutterflow/): lock-in level 2
+- [Fluxscape (Noodl fork)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/noodl/): lock-in level 2
+- [Fly.io](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/fly-io/): lock-in level 1
+- [Forest (formerly Forest Admin)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/forest-admin/): lock-in level 2
+- [Framer](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/framer/): lock-in level 4
+- [Genii](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genii/): lock-in level 4
+- [Genspark AI Workspace](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genspark-ai/): lock-in level 3
+- [GitHub Copilot](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/github-copilot/): lock-in level 1
+- [Glide](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/glide/): lock-in level 4
+- [Google Antigravity](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/antigravity/): lock-in level 1
+- [Google Stitch](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/google-stitch/): lock-in level 4
+- [Grok Bot](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-bot/): lock-in level 4
+- [Grok Build (formerly Cursor)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-build/): lock-in level 1
+- [Hasura Cloud](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hasura/): lock-in level 1
+- [Hello Haven](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hello-haven/): lock-in level 4
+- [Hermes Agent](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hermes-agent/): lock-in level 1
+- [Heroku](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heroku/): lock-in level 1
+- [HeyBossAI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heybossai/): lock-in level 3
+- [Hostinger AI Builder (formerly Horizons)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/horizons/): lock-in level 3
+- [Hugging Face Spaces](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hf-spaces/): lock-in level 1
+- [ILLA Builder](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/illa/): lock-in level 1
+- [Imbue Sculptor](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/imbue-sculptor/): lock-in level 1
+- [Indie Kit](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/indie-kit/): lock-in level 1
+- [Jet Admin](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/jet-admin/): lock-in level 3
+- [Junie](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/junie/): lock-in level 1
+- [Kamatera](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kamatera/): lock-in level 1
+- [Kilo Code](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kilo-code/): lock-in level 1
+- [Kiro](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kiro/): lock-in level 1
+- [Kliv](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kliv/): lock-in level 3
+- [Komla](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/baton/): lock-in level 1
+- [Langflow](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/langflow/): lock-in level 1
+- [Layerwise](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/layerwise/): lock-in level 2
+- [Lindy](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lindy/): lock-in level 4
+- [LlamaIndex Deploy](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/llamaindex-deploy/): lock-in level 1
+- [Lovable](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lovable/): lock-in level 2
+- [Lowdefy](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lowdefy/): lock-in level 1
+- [Macaly](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/macaly/): lock-in level 4
+- [Manus](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/manus/): lock-in level 3
+- [MarsX](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/marsx/): lock-in level 5
+- [Meta Muse](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/meta-muse/): lock-in level 4
+- [Momen](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/momen/): lock-in level 4
+- [Neon](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/neon/): lock-in level 1
+- [netcup](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netcup/): lock-in level 1
+- [Netlify](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netlify/): lock-in level 1
+- [Nhost](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nhost/): lock-in level 1
+- [NocoBase](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nocobase/): lock-in level 1
+- [Node-RED](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/node-red/): lock-in level 1
+- [Notion](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/notion/): lock-in level 4
+- [Observable Framework](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/observable/): lock-in level 2
+- [Onlook](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/onlook/): lock-in level 1
+- [Open WebUI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/open-webui/): lock-in level 1
+- [OpenAI Codex](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-codex/): lock-in level 1
+- [OpenAI Dots](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-dots/): lock-in level 4
+- [OpenClaw](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openclaw/): lock-in level 1
+- [OpenCode](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/opencode/): lock-in level 1
+- [OpenHands (All Hands AI)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/allhands-ai/): lock-in level 1
+- [Oracle Cloud Free Tier](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/oracle-cloud-free-tier/): lock-in level 1
+- [OVHcloud VPS](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/ovhcloud-vps/): lock-in level 1
+- [Panel (HoloViz)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/panel/): lock-in level 1
+- [PearAI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pearai/): lock-in level 1
+- [Perplexity Computer](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/perplexity-computer/): lock-in level 4
+- [Pi](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pi-coding-agent/): lock-in level 1
+- [Plasmic](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/plasmic/): lock-in level 2
+- [Poke](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/poke/): lock-in level 4
+- [Polymet](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/polymet/): lock-in level 4
+- [Pory](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pory/): lock-in level 4
+- [Qoder](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/qoder/): lock-in level 1
+- [Railway](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/railway/): lock-in level 1
+- [Readdy](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/readdy/): lock-in level 3
+- [Reason](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reason-machines/): lock-in level 1
+- [Reflex (Pynecone)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reflex/): lock-in level 2
+- [Remy](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/remy/): lock-in level 1
+- [Render](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/render/): lock-in level 1
+- [Replit](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/replit-agent/): lock-in level 2
+- [Retool](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/retool/): lock-in level 2
+- [Rey](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rey/): lock-in level 5
+- [Rocket.new](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rocket-new/): lock-in level 3
+- [Rork](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rork/): lock-in level 3
+- [Rosebud AI](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rosebud-ai/): lock-in level 5
+- [Sai (Simular)](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/simular-sai/): lock-in level 4
+- [Saltcorn](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/saltcorn/): lock-in level 1
+- [Shinyapps.io](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/shinyapps/): lock-in level 1
+- [Softr](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/softr/): lock-in level 4
+- [Solid](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/solid/): lock-in level 3
+- [Spacefast](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/spacefast/): lock-in level 1
+- [Steercode](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/steercode/): lock-in level 4
+- [Streamlit Cloud](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/streamlit/): lock-in level 1
+- [Subframe](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/subframe/): lock-in level 1
+- [Supabase](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/supabase/): lock-in level 1
+- [Superblocks](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/superblocks/): lock-in level 3
+- [T3 Code](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/t3-code/): lock-in level 1
+- [TeleportHQ](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/teleporthq/): lock-in level 3
+- [Tempo](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tempo/): lock-in level 2
+- [Tidewave](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tidewave/): lock-in level 1
+- [ToolJet](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tooljet/): lock-in level 1
+- [Toyo](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/toyo/): lock-in level 4
+- [TRAE](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/trae/): lock-in level 1
+- [UI Bakery](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/ui-bakery/): lock-in level 3
+- [UpCloud](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/upcloud/): lock-in level 1
+- [v0 by Vercel](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel-v0/): lock-in level 2
+- [Vellum](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vellum/): lock-in level 1
+- [Vercel](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel/): lock-in level 1
+- [Vibe Studio](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vibe-studio/): lock-in level 2
+- [VibeCode](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vibecodeapp/): lock-in level 4
+- [Vultr](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vultr/): lock-in level 1
+- [Wappler](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wappler/): lock-in level 2
+- [Warp](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/warp/): lock-in level 1
+- [Webstudio](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/webstudio/): lock-in level 2
+- [WeWeb](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/weweb/): lock-in level 2
+- [Windmill](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/windmill/): lock-in level 1
+- [Wized](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wized-webflow/): lock-in level 5
+- [Xano](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/xano/): lock-in level 3
+- [YouWare](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/youware/): lock-in level 5
+- [Zed](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zed/): lock-in level 1
+- [Zo Computer](https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zo-computer/): lock-in level 4

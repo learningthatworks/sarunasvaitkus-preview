@@ -1,0 +1,35 @@
+{
+ "name": "a0.dev",
+ "slug": "a0-dev",
+ "url": "https://a0.dev",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Mobile-first builder using Claude",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Expo project download is advertised, but data and hosting stay vendor-side.",
+ "sources": [
+  "https://a0.dev"
+ ],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Supabase"
+ ],
+ "label_sources": {
+  "Supabase": "https://a0.dev"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/a0-dev/"
+}

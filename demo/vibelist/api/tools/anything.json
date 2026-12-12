@@ -1,0 +1,57 @@
+{
+ "name": "Anything",
+ "slug": "anything",
+ "url": "https://www.anything.com/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Anything (formerly Create.xyz) is an AI agent that builds and publishes full-stack web and mobile apps from a prompt, with free .created.app hosting and custom domains.",
+ "pros": [
+  "Utilizes AI to convert natural language descriptions into functional apps.",
+  "Supports GPT-5 for advanced AI capabilities.",
+  "Offers over 40 integrations, enhancing functionality.",
+  "Accessible for users with minimal coding experience.",
+  "Freemium model allows users to start building without initial investment."
+ ],
+ "cons": [
+  "Limited details on specific integrations and features on the website.",
+  "Potential learning curve for users unfamiliar with AI tools.",
+  "May require some coding knowledge for advanced customizations.",
+  "Uncertainty about the extent of the freemium tier limitations.",
+  "Lack of detailed documentation or examples provided on the site."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.createanything.com/opengraph-image-ontcvn.png?ad4f87502cada048",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Export is limited to a code download; hosting, data and models stay on the vendor's platform.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 4,
+   "summary": "Limited export means a partial rebuild, with data carried across manually.",
+   "do": [
+    "Export all data before starting",
+    "Rebuild the schema properly in the new backend",
+    "Recreate screens from the live app"
+   ],
+   "dont": [
+    "Do not assume the exported code runs as-is",
+    "Do not migrate users without a reset flow"
+   ]
+  }
+ ],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anything/"
+}

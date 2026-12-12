@@ -1,0 +1,36 @@
+{
+ "name": "DronaHQ",
+ "slug": "dronahq",
+ "url": "https://www.dronahq.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Internal apps & connectors",
+ "pros": [
+  "Many integrations"
+ ],
+ "cons": [
+  "Pricing"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Apps stay in DronaHQ's format, but self-hosting and your own database are supported.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dronahq/"
+}

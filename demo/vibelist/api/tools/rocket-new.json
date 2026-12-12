@@ -1,0 +1,55 @@
+{
+ "name": "Rocket.new",
+ "slug": "rocket-new",
+ "url": "https://www.rocket.new",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "India-based 'vibe solutioning' builder: research (Solve) → production Next.js/Flutter app (Build) → competitor intel. First-class Supabase Postgres/auth/storage, Stripe, GitHub 2-way sync, Netlify staging+production. Raised $15M (Salesforce Ventures, Accel) Aug 2026; ~400k users / $4.5M ARR claimed since Jun beta.",
+ "pros": [
+  "Production Next.js (web) or Flutter (mobile) with real Postgres via Supabase, RLS, auth, storage, edge functions; Staging vs production from day one (Netlify); custom domain + GitHub two-way sync; Solve pillar (PRD/market research) plus competitive monitoring — unique vs Lovable/Bolt; Hot 2026 launch with named VCs and large user claims; SOC2/ISO/GDPR listed"
+ ],
+ "cons": [
+  "Framework locked at project create (Next.js or Flutter); cannot switch later; Marketing numbers (1.5M tried / 400k users) are vendor-claimed; iOS IPA download still limited vs Android APK / web share links; Credit-heavy workflow; paid zip export"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Source download is offered, yet the runtime, data and AI remain on Rocket's platform.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 4,
+   "summary": "Exports are limited, so plan for a guided rebuild with your data carried across.",
+   "do": [
+    "Pull every data export the platform allows",
+    "Rebuild the schema in the new backend, then import the data",
+    "Recreate screens from the live app as the spec"
+   ],
+   "dont": [
+    "Do not trust partial code exports as a runnable app",
+    "Do not shut the old app down before the new one handles sign-ins"
+   ]
+  }
+ ],
+ "tags": [
+  "native-mobile",
+  "nextjs",
+  "supabase"
+ ],
+ "labels": [
+  "Native mobile",
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rocket-new/"
+}

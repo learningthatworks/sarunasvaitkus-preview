@@ -1,0 +1,41 @@
+{
+ "name": "Heroku",
+ "slug": "heroku",
+ "url": "https://www.heroku.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Salesforce's long-running platform-as-a-service: push code, it runs on dynos, with Heroku Postgres and Key-Value Store as add-ons.",
+ "pros": [
+  "Mature platform with Postgres, Key-Value Store and Kafka add-ons",
+  "Eco dynos cost $5 for 1,000 hours a month and sleep when idle",
+  "Free credits for students (GitHub Student Developer Pack) and qualifying open-source projects"
+ ],
+ "cons": [
+  "No free plan since 28 November 2022",
+  "Eco dynos sleep when idle, so the first visit after a quiet spell is slow",
+  "Eco dynos are for personal apps only, not teams"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your code is pushed from your own repository, so it can run elsewhere; Render, for one, publishes a migration guide from Heroku. Exporting Heroku Postgres was not checked in this pass.",
+ "sources": [
+  "https://devcenter.heroku.com/articles/eco-dyno-hours",
+  "https://help.heroku.com/RSBRUH58/removal-of-heroku-free-product-plans-faq",
+  "https://www.heroku.com/blog/heroku-2022-roundup/"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [],
+ "label_sources": {},
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heroku/"
+}

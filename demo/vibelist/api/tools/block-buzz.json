@@ -1,0 +1,42 @@
+{
+ "name": "Buzz (Block)",
+ "slug": "block-buzz",
+ "url": "https://buzz.xyz/",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Block's open-source (Apache-2.0) workspace where people and AI agents share channels, threads, DMs, voice and Git repos. It is built on Nostr, so every person and agent has its own cryptographic identity and permissions. It works with any model or agent harness (Claude Code, Codex, goose). Hosting at buzz.xyz is free, or you can self-host. Still pre-1.0.",
+ "pros": [
+  "Open source (Apache-2.0), free hosting at buzz.xyz or self-host; People and agents share channels, threads, DMs, voice and Git repos; Works with any model or agent harness (Claude Code, Codex, goose)"
+ ],
+ "cons": [
+  "Still pre-1.0, so expect breaking changes; Built on Nostr, which is unfamiliar to most teams; You bring and pay for your own agents and models"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/block/buzz",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Apache-2.0 and self-hostable, so you can run your own relay. Identities are Nostr keypairs that you hold, and agents are whatever LLM or harness you bring. Early and pre-1.0.",
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "acp",
+  "messaging",
+  "multi-agent",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Messaging apps"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/block-buzz/"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "TeleportHQ",
+ "slug": "teleporthq",
+ "url": "https://teleporthq.io/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Design→code exporter",
+ "pros": [
+  "Frontend strong"
+ ],
+ "cons": [
+  "Backend wiring"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/teleporthq",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Exports static/React code you can host anywhere; no backend to migrate.",
+ "sources": [
+  "https://teleporthq.io/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git"
+ ],
+ "label_sources": {
+  "Git": "https://teleporthq.io/"
+ },
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/teleporthq/"
+}

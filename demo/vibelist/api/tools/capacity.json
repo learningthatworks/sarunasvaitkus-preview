@@ -1,0 +1,44 @@
+{
+ "name": "Capacity",
+ "slug": "capacity",
+ "url": "https://capacity.so/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Capacity enables users to generate production-ready Next.js applications using AI, Tailwind CSS, TypeScript, and tRPC/REST APIs quickly and efficiently. It targets individuals and teams looking to build full-stack web applications without prior coding knowledge, and deploy them instantly to platforms like Vercel or AWS.",
+ "pros": [
+  "Utilizes AI for quick generation of web apps, reducing development time significantly.",
+  "Supports Next.js and modern technologies such as Tailwind CSS and TypeScript.",
+  "No coding required, making it accessible for non-developers.",
+  "Offers instant deployment options to Vercel or AWS.",
+  "Includes features for multi-file refactoring and error correction."
+ ],
+ "cons": [
+  "Free trial is temporarily suspended due to high demand.",
+  "May have limitations on customization and specific project requirements.",
+  "Potential for generic output that may not suit every project's unique style.",
+  "Limited to single-file focus for certain functionalities.",
+  "Some features may require additional iterations to achieve desired outcomes."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://cpcty.xyz/capacity-og.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Generates Next.js code you can download; hosting and data remain vendor-managed.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "nextjs"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/capacity/"
+}

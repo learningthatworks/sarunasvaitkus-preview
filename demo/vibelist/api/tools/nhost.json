@@ -1,0 +1,39 @@
+{
+ "name": "Nhost",
+ "slug": "nhost",
+ "url": "https://nhost.io",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Hasura+Auth+Storage managed",
+ "pros": [
+  "Fast backend"
+ ],
+ "cons": [
+  "Opinionated"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/nhost/nhost",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Backend stack is open source and self-hostable with a standard Postgres you can dump.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nhost/"
+}

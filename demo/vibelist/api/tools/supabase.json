@@ -1,0 +1,49 @@
+{
+ "name": "Supabase",
+ "slug": "supabase",
+ "url": "https://supabase.com",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Open-source backend on Postgres: database, sign-in, auto-generated APIs, realtime, storage and edge functions, hosted or self-hosted.",
+ "pros": [
+  "Open source; self-host with Docker",
+  "Standard Postgres underneath",
+  "Documented path from the hosted platform to self-hosted",
+  "Free plan not checked in this pass"
+ ],
+ "cons": [
+  "Self-hosted Supabase lacks some platform features: branching, managed backups and point-in-time recovery among them",
+  "A raw pg_dump includes Supabase internals and causes permission errors on restore; use supabase db dump instead"
+ ],
+ "pricing": "unknown",
+ "open_source": true,
+ "github": "https://github.com/supabase/supabase",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "The database is standard Postgres. Supabase documents moving a platform project to self-hosted with supabase db dump (roles, schema and data). Its guide does not cover moving storage objects or redeploying edge functions.",
+ "sources": [
+  "https://supabase.com/docs/guides/self-hosting",
+  "https://supabase.com/docs/guides/self-hosting/restore-from-platform"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Postgres"
+ ],
+ "label_sources": {
+  "Self-host": "https://supabase.com/docs/guides/self-hosting",
+  "Postgres": "https://supabase.com/docs/guides/self-hosting/restore-from-platform"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/supabase/"
+}

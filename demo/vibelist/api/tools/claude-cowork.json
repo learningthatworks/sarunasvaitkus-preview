@@ -1,0 +1,42 @@
+{
+ "name": "Claude Cowork",
+ "slug": "claude-cowork",
+ "url": "https://claude.com/product/cowork",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Anthropic's knowledge-work agent in the Claude app. You give it a goal, and it works through multi-step tasks in the folders, browser and connected apps (Slack, Google Drive and others) that you allow. It supports subagents and scheduled tasks, using the same agentic architecture as Claude Code. Runs on desktop, with web and mobile cloud runs in beta, on paid plans. Being merged into a single Claude experience from Sep 2026.",
+ "pros": [
+  "Same agentic architecture as Claude Code, aimed at knowledge work; Works in folders, browser and connected apps you allow (Slack, Drive and more, via MCP); Subagents and scheduled tasks"
+ ],
+ "cons": [
+  "Paid Claude plans only; Desktop-first; web and mobile cloud runs still in beta; Product is being merged into a single Claude experience, so features may shift"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [
+  "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+ ],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "desktop",
+  "workflows"
+ ],
+ "labels": [
+  "MCP"
+ ],
+ "label_sources": {
+  "MCP": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-cowork/"
+}

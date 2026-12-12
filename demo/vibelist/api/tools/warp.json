@@ -1,0 +1,40 @@
+{
+ "name": "Warp",
+ "slug": "warp",
+ "url": "https://www.warp.dev/",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "Terminal agent with slash commands",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": true,
+ "github": "https://github.com/warpdotdev/warp",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "A local terminal working on your own machine, with switchable models.",
+ "sources": [
+  "https://github.com/warpdotdev/warp",
+  "https://www.warp.dev/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Open source",
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Open source": "https://github.com/warpdotdev/warp",
+  "Free tier": "https://www.warp.dev/pricing",
+  "MCP": "https://www.warp.dev/pricing"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/warp/"
+}

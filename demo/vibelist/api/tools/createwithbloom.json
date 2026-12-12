@@ -1,0 +1,34 @@
+{
+ "name": "Bloom",
+ "slug": "createwithbloom",
+ "url": "https://bloom.diy/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Bloom is an AI builder for native iOS, Android and web apps: it generates an Expo frontend with a Convex backend (database, auth, APIs) and lets you test on your phone via QR code.",
+ "pros": [
+  "Native mobile and web from one prompt; real Expo + Convex code you can browse; built-in auth, logs and backend dashboard"
+ ],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "No-code mobile builder with no source export; fully vendor-hosted.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/createwithbloom/"
+}

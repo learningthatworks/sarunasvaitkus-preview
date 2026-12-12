@@ -1,0 +1,52 @@
+{
+ "name": "Remy",
+ "slug": "remy",
+ "url": "https://www.corepass.com/remy",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "AI coding agent from Corepass, Inc. (Menlo Park, California) for desktop (macOS, Windows, Linux), the CLI and the cloud. It writes the change, runs the relevant tests, type checks or build, and reports what it did not verify; cloud tasks keep running with your laptop closed and deliver pull requests. Choose a model or let Dynamic pick one. Free is $0; Pro is $15/month with 10x more usage and cloud agents; Max is $99/month.",
+ "pros": [
+  "Runs checks after each change and says what it did not verify",
+  "Models from OpenAI and Anthropic plus the Kimi, GLM, DeepSeek, Grok and Qwen families, or automatic routing",
+  "No separate model-provider account or API key needed",
+  "Local tasks can move to the cloud and continue with the laptop closed"
+ ],
+ "cons": [
+  "Models come through your Remy account; the standard workflow has no bring-your-own API key",
+  "Cloud agents need Pro or Max",
+  "Usage refreshes every five hours and weekly",
+  "Mobile apps are listed as coming soon"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local tasks work in your own project directory and cloud tasks deliver pull requests to your GitHub repo, so the code stays yours; leaving means uninstalling.",
+ "sources": [
+  "https://www.corepass.com/docs/faq",
+  "https://www.corepass.com/news/remy-opens-to-teams-in-waves",
+  "https://www.corepass.com/pricing"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli",
+  "cloud-computer",
+  "desktop",
+  "github"
+ ],
+ "labels": [
+  "Your AI key",
+  "Git",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/remy/"
+}

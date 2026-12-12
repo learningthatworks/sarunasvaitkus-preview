@@ -1,0 +1,36 @@
+{
+ "name": "Bravo Studio",
+ "slug": "bravo-studio",
+ "url": "https://www.bravostudio.app/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Bravo Studio is a no-code platform that transforms Figma or Adobe XD designs into fully functional native iOS and Android mobile apps, enabling rapid app development without coding. It connects designs to backends like APIs and databases, making it suitable for designers and non-technical users.",
+ "pros": [
+  "Seamless Figma/Adobe XD import with automatic syncing; One-click native mobile features like push notifications and in-app purchases; Built-in no-code backend connections with Airtable and Firebase; Real-time testing via Bravo Vision app; Generates fully native apps in Swift and Kotlin; Visual tagging system for intuitive app logic; Dual-platform publishing for iOS and Android."
+ ],
+ "cons": [
+  "No custom code support limits advanced logic; Steep learning curve for backend setup with APIs; Limited to 100 screens on mid-tier plans; No built-in real-time chat or advanced analytics on base plans; Relies on external AI for advanced embeds; Potential performance issues with heavy data; Branding on free/low tiers restricts professional use."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://cdn.prod.website-files.com/5d1329454b05c80580fc0fb7/64ccfc866f8d33c79cbc77a9_figma-prototyping.webp",
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Design-to-app pipeline with no source export; apps depend on Bravo's runtime.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "figma"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bravo-studio/"
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Spacefast",
+ "slug": "spacefast",
+ "url": "https://spacefast.com/",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Hosting from Automattic Inc. (the company behind WordPress.com) for what your AI makes: ask Claude, ChatGPT, Cursor or any MCP client to publish a page, site or app, or use the CLI or drag-and-drop, and get a live link. Each Space gets versions with rollback, private sharing, comments, a MySQL database, file uploads and stats; supported projects are Next.js, TanStack Start, Astro and PHP. Personal is $0 with $1 of usage a month; Go is $5/month; Pro is $15/month.",
+ "pros": [
+  "Not tied to one AI: publish from any agent or MCP client, the CLI or drag-and-drop",
+  "Every changed publish is an immutable version you can restore",
+  "Spaces are private by default, with share links and passwords",
+  "All declared database tables export to one JSON file with a CLI command"
+ ],
+ "cons": [
+  "The database has no external connection string; only your app code and a single-use SQL console reach it",
+  "Apps on the Zero runtime declare tables in a Spacefast capsule, so that code needs porting",
+  "Unclaimed anonymous Spaces expire, normally about 33 hours after the last change",
+  "Usage beyond the included amount is metered"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "You publish your own files and code, so the source stays with you; Next.js, TanStack Start, Astro and PHP projects can be hosted elsewhere, while code written for the Zero runtime needs porting. Export every declared table with `sf db export` (one JSON file) or use the dashboard's single-use SQL console. Sign-in uses WordPress.com accounts.",
+ "sources": [
+  "https://spacefast.com/",
+  "https://spacefast.com/docs/database/",
+  "https://spacefast.com/llms.txt",
+  "https://spacefast.com/pricing/"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "cli",
+  "hosting-included",
+  "mcp"
+ ],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/spacefast/"
+}

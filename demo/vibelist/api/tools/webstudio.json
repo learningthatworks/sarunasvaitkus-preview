@@ -1,0 +1,37 @@
+{
+ "name": "Webstudio",
+ "slug": "webstudio",
+ "url": "https://webstudio.is/",
+ "group": "builders",
+ "sub": "sites",
+ "pitch": "Modern visual builder with data",
+ "pros": [
+  "Great DX"
+ ],
+ "cons": [
+  "Newer ecosystem"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/webstudio-is/webstudio",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Open-source builder: sites can be exported and self-hosted.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "supabase"
+ ],
+ "labels": [
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/webstudio/"
+}

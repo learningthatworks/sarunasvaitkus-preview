@@ -1,0 +1,36 @@
+{
+ "name": "Backendless",
+ "slug": "backendless",
+ "url": "https://backendless.com",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "No/low-code BaaS",
+ "pros": [
+  "Many features"
+ ],
+ "cons": [
+  "Connector work"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/Backendless",
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Visual backend logic is not portable, but data exports and a self-hosted edition exist.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/backendless/"
+}

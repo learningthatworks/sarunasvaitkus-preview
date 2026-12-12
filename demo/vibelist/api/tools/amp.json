@@ -1,0 +1,47 @@
+{
+ "name": "Amp",
+ "slug": "amp",
+ "url": "https://ampcode.com/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Coding agent where each thread can run on its own remote machine, called an orb, so work continues after you close your laptop. Hobby is free with pay-as-you-go orbs or your own runners at no charge. Individual starts at $20/month with 45,000 orb minutes. You can use your own API keys or ChatGPT and Claude subscriptions with no Amp token fees.",
+ "pros": [
+  "Each thread gets its own orb, so no worktrees or port conflicts",
+  "Bring your own keys or subscriptions with no Amp token fees",
+  "Free Hobby plan with your own runners",
+  "Teams plan at no extra charge; members can be on different tiers"
+ ],
+ "cons": [
+  "Orbs run on Amp's cloud, so code and session data sit with Amp while you use them",
+  "Amp-hosted repositories and portals add lock-in if you start projects there",
+  "Orb minutes are metered; check what happens when they run out"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Keep your repo on GitHub, or clone Amp-hosted repos out with git. Portals and Amp-hosted repos need moving if you used them. Keys and subscriptions are yours.",
+ "sources": [
+  "https://ampcode.com/",
+  "https://ampcode.com/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli",
+  "cloud-computer"
+ ],
+ "labels": [
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/amp/"
+}

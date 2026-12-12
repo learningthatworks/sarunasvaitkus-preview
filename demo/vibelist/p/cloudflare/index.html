@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare Workers: lock-in check · Vibelist</title>
+<meta name="description" content="Can you leave Cloudflare Workers? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<link rel="canonical" href="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cloudflare/">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Cloudflare Workers: lock-in check · Vibelist">
+<meta property="og:description" content="Can you leave Cloudflare Workers? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<meta property="og:url" content="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cloudflare/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/sarunasvaitkus-preview/demo/vibelist/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sarunasvaitkus-preview/demo/vibelist/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cloudflare Workers", "url": "https://workers.cloudflare.com", "applicationCategory": "DeveloperApplication", "description": "Cloudflare's developer platform: Workers run your code across its global network, with Pages for sites and D1, KV and Durable Objects for data.", "dateModified": "2026-12-11"}</script>
+<script>window.VIBELIST={gaHost:"vibelist.metability.dev",gtm:"GTM-PCRGTBGS"};</script>
+<script src="/sarunasvaitkus-preview/demo/vibelist/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="/sarunasvaitkus-preview/demo/vibelist/">vibelist<span>/</span></a>
+<nav aria-label="Main"><a href="/sarunasvaitkus-preview/demo/vibelist/">All 164 tools</a><a href="/sarunasvaitkus-preview/demo/vibelist/how-it-works/">How the check works</a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap tool-hero">
+<div>
+<p class="eyebrow">Hosting · Platforms · free tier</p>
+<h1>Cloudflare Workers</h1>
+<p class="lede">Cloudflare&#x27;s developer platform: Workers run your code across its global network, with Pages for sites and D1, KV and Durable Objects for data.</p>
+<p><a class="btn" href="https://workers.cloudflare.com" rel="noopener" target="_blank">Visit workers.cloudflare.com ↗</a> <a href="/sarunasvaitkus-preview/demo/vibelist/#hosting/platform/cloudflare">See it in the explorer</a></p>
+</div>
+<aside class="lock">
+<p class="eyebrow">Lock-in</p>
+<p class="big">Level 1 <small>of 5</small></p>
+<span class="bars" aria-hidden="true"><span class="on"></span><span class=""></span><span class=""></span><span class=""></span><span class=""></span></span>
+<p>Every exit is open: your project can leave with you.</p>
+<p class="mono muted">Checked 11 Dec 2026</p>
+</aside>
+</section>
+<section class="wrap"><div class="trap" role="note"><p class="eyebrow">Lock-in trap</p><h2>The platform-services trap</h2>
+<ul><li>Plain Workers code is portable: Cloudflare builds Workers on standard web APIs, and workerd runs it on your own server.</li><li>Apps that lean on Cloudflare&#x27;s own services (KV, Durable Objects, Queues) need a replacement for each one before they can run anywhere else. (Our reading: the docs do not list what workerd leaves out.)</li><li>D1 is the easy one: it exports to a standard SQL file.</li></ul><p><b>How to avoid it:</b> Keep data in D1 or an outside Postgres, and wrap any other Cloudflare service behind your own small interface so it can be swapped.</p></div></section>
+<section class="wrap">
+<h2>What comes with you</h2>
+<div class="exits"><div class="exit-row"><span class="ex-name">Code</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can you get the full source code out?</span></div><div class="exit-row"><span class="ex-name">Data</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can you get your app's data out in a usable form?</span></div><div class="exit-row"><span class="ex-name">Hosting</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can the app run somewhere other than the vendor's hosting?</span></div><div class="exit-row"><span class="ex-name">AI</span><span class="ex-cell"><span class="ex na">Doesn't apply</span></span><span class="ex-q">Does AI built into your app run on a provider or key you choose?</span></div></div>
+<h3>How leaving works</h3><p class="notes">Code stays yours, and workerd can run Workers apps on your own server. D1 exports to SQL with wrangler d1 export.</p><details class="more"><summary>Read the full notes</summary><p class="notes">The Workers hosting service adds security layers and services that are not part of workerd, so a move is more than copying files.</p></details>
+<h3>Sources</h3><ul class="sources"><li><a href="https://developers.cloudflare.com/workers/platform/pricing/" rel="nofollow noopener">developers.cloudflare.com/workers/platform/pricing/</a></li><li><a href="https://blog.cloudflare.com/workerd-open-source-workers-runtime" rel="nofollow noopener">blog.cloudflare.com/workerd-open-source-workers-runtime</a></li><li><a href="https://developers.cloudflare.com/d1/best-practices/import-export-data/" rel="nofollow noopener">developers.cloudflare.com/d1/best-practices/import-export-data/</a></li></ul>
+</section>
+
+<section class="wrap">
+<h2>Where you could move</h2>
+<div class="moves"><p class="muted">No moving guide yet. It is on the list for a monthly check.</p></div>
+</section>
+<section class="wrap two">
+<div><h2>Good to know</h2><ul><li>Free plan with 100,000 Worker requests a day; static asset requests are free and unlimited</li><li>The Workers runtime, workerd, is open source (Apache 2.0) and can self-host Workers apps</li><li>D1 databases export to a standard .sql file</li></ul></div>
+<div><h2>Watch out for</h2><ul><li>Free plan limits CPU time to 10 ms per request</li><li>A running D1 export blocks other database requests</li></ul></div>
+</section>
+<p class="wrap"><a href="/sarunasvaitkus-preview/demo/vibelist/">Back to all tools</a></p>
+
+</main>
+<footer class="foot wrap">
+<p>Vibelist checks AI app builders and coding tools for lock-in, every month. Built and maintained by <a href="https://sarunasvaitkus.com/">Šarūnas Vaitkus</a>. Data as JSON: <a href="/sarunasvaitkus-preview/demo/vibelist/api/tools.json">api/tools.json</a>.</p>
+</footer>
+</body>
+</html>

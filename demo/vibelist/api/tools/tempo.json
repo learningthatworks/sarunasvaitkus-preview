@@ -1,0 +1,64 @@
+{
+ "name": "Tempo",
+ "slug": "tempo",
+ "url": "https://www.tempo.new/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Tempo is a desktop AI IDE for whole product teams: designers, PMs and engineers work on the real codebase while agents turn feedback, issues and specs into reviewed pull requests. Runs on macOS, Windows and Linux.",
+ "pros": [
+  "Visual drag-and-drop editor simplifies React code editing for designers.",
+  "Supports importing components from Storybook for quick library generation.",
+  "Offers AI assistance for coding, error fixes, and design revisions.",
+  "Flexible pricing plans with a free tier and options for increased credits.",
+  "Integration with GitHub for version control and deployment."
+ ],
+ "cons": [
+  "Free tier has limited credits (30 credits/month) and daily usage limits.",
+  "Higher-tier pricing can be expensive, particularly the Agent+ plan at $4,500/month.",
+  "Focus primarily on React apps may limit usefulness for developers using other frameworks.",
+  "Some features, like AI agents, are only available in paid plans.",
+  "Potential learning curve for users unfamiliar with React or AI coding tools."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/trytempo",
+ "logo": "https://www.tempo.new/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "React code syncs to GitHub and deploys anywhere; Supabase-backed data is dumpable. Models are chosen for you.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "cursor",
+   "difficulty": 1,
+   "summary": "Tempo syncs generated React code to your GitHub repo, so this is a clean handover.",
+   "do": [
+    "Clone the synced GitHub repo",
+    "Confirm the build runs locally",
+    "Set up your own hosting"
+   ],
+   "dont": [
+    "Do not keep editing in Tempo after you branch locally",
+    "Do not skip re-adding env vars"
+   ]
+  }
+ ],
+ "tags": [
+  "desktop",
+  "figma",
+  "github",
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Git",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tempo/"
+}

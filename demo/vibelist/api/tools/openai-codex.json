@@ -1,0 +1,54 @@
+{
+ "name": "OpenAI Codex",
+ "slug": "openai-codex",
+ "url": "https://openai.com/codex/",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "OpenAI's agentic coding agent across ChatGPT, IDE extension, CLI, and a macOS Codex app. Cloud sandboxes, parallel worktrees, Skills, scheduled automations, and PR review. Bundled with ChatGPT Plus/Pro/Business/Enterprise/Edu; not a visual app builder.",
+ "pros": [
+  "Same agent in ChatGPT, editor, CLI, and macOS app — the missing peer to Claude Code / Cursor in this catalog; Cloud environments + parallel worktrees for long-running features, refactors, migrations, PR review; Skills + scheduled automations (triage, CI, alerts) for team workflows; Usage included in ChatGPT subscriptions (credits on top)"
+ ],
+ "cons": [
+  "Not a prompt-to-deploy app builder; you already own the repo; OpenAI-centered models/governance vs multi-provider tools (Kilo, Cline); macOS app first; Windows app still rolling out per OpenAI; Cloud sandbox + repo access may be a non-starter for locked-down enterprises without their controls"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/openai",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works on your own repository and infrastructure, but is tied to OpenAI models.",
+ "sources": [],
+ "checked": "2026-09-26",
+ "moves": [
+  {
+   "to": "claude-code",
+   "difficulty": 1,
+   "summary": "Same repo, different agent; the code never leaves your control.",
+   "do": [
+    "Port your instructions file and repo conventions",
+    "Re-add any tool/MCP integrations you rely on",
+    "Keep CI as the safety net"
+   ],
+   "dont": [
+    "Do not migrate half-finished agent branches",
+    "Do not assume identical sandbox permissions"
+   ]
+  }
+ ],
+ "tags": [
+  "cli",
+  "cloud-computer",
+  "github"
+ ],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-codex/"
+}

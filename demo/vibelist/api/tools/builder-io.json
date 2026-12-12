@@ -1,0 +1,52 @@
+{
+ "name": "Builder.io",
+ "slug": "builder-io",
+ "url": "https://www.builder.io/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Builder.io, Inc.'s collaborative AI platform with two products: Code, a visual IDE where designers, PMs and engineers build on your real repo and design system and ship changes as pull requests, and Content, a visual headless CMS. Code plans: Free $0 (60 credits a month, 15 a day max); Pro $30 per user a month billed monthly ($24 billed annually) with 500 monthly credits; Team $50 per user a month billed monthly ($40 billed annually); Enterprise custom. Builder announced a $67M raise with Builder 2.0 on 8 April 2026.",
+ "pros": [
+  "Connects to GitHub, GitLab and Bitbucket on every plan, and changes arrive as standard pull requests",
+  "Code stays in your own repository",
+  "Choose between Claude, Codex, Gemini and other models",
+  "Figma plugin and VS Code extension on the Free plan"
+ ],
+ "cons": [
+  "AI work spends credits; extra credits are $25 per 500 on Pro and Team",
+  "AI training is on for Free and Pro; opt-out starts on Team",
+  "Bitbucket Enterprise, GitLab Enterprise, Azure DevOps and SSO are Enterprise-only",
+  "Free plan is capped at 15 credits a day and 60 a month"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Scored for Builder Code (the visual IDE). Builder works on your connected repository and delivers changes as pull requests, so the code stays in your repo and runs anywhere; leaving means disconnecting the repo.",
+ "sources": [
+  "https://www.builder.io/blog/builder-2-0",
+  "https://www.builder.io/c/docs/builder-code-projects-overview",
+  "https://www.builder.io/llms.txt",
+  "https://www.builder.io/pricing"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "design-system",
+  "figma",
+  "github",
+  "mcp"
+ ],
+ "labels": [
+  "Your AI key",
+  "Git",
+  "MCP"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/builder-io/"
+}

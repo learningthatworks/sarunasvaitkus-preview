@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble: lock-in check · Vibelist</title>
+<meta name="description" content="Can you leave Bubble? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<link rel="canonical" href="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bubble/">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Bubble: lock-in check · Vibelist">
+<meta property="og:description" content="Can you leave Bubble? Code, data, hosting and AI exits, lock-in level and where you could move instead.">
+<meta property="og:url" content="https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bubble/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/sarunasvaitkus-preview/demo/vibelist/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sarunasvaitkus-preview/demo/vibelist/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Bubble", "url": "https://bubble.io", "applicationCategory": "DeveloperApplication", "description": "Bubble is a no-code visual development platform that allows users to build full web and mobile applications using an integrated AI app generation feature. It enables non-developers to create dynamic, database-driven applications with complex logic without writing code.", "dateModified": "2026-10-18"}</script>
+<script>window.VIBELIST={gaHost:"vibelist.metability.dev",gtm:"GTM-PCRGTBGS"};</script>
+<script src="/sarunasvaitkus-preview/demo/vibelist/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="/sarunasvaitkus-preview/demo/vibelist/">vibelist<span>/</span></a>
+<nav aria-label="Main"><a href="/sarunasvaitkus-preview/demo/vibelist/">All 164 tools</a><a href="/sarunasvaitkus-preview/demo/vibelist/how-it-works/">How the check works</a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap tool-hero">
+<div>
+<p class="eyebrow">Builders · Apps · free tier</p>
+<h1>Bubble</h1>
+<p class="lede">Bubble is a no-code visual development platform that allows users to build full web and mobile applications using an integrated AI app generation feature. It enables non-developers to create dynamic, database-driven applications with complex logic without writing code.</p>
+<p><a class="btn" href="https://bubble.io" rel="noopener" target="_blank">Visit bubble.io ↗</a> <a href="/sarunasvaitkus-preview/demo/vibelist/#builders/apps/bubble">See it in the explorer</a></p>
+</div>
+<aside class="lock">
+<p class="eyebrow">Lock-in</p>
+<p class="big">Level 4 <small>of 5</small></p>
+<span class="bars" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></span>
+<p>3 exits closed: Code, Hosting, AI.</p>
+<p class="mono muted">Checked 18 Oct 2026</p>
+</aside>
+</section>
+
+<section class="wrap">
+<h2>What comes with you</h2>
+<div class="exits"><div class="exit-row"><span class="ex-name">Code</span><span class="ex-cell"><span class="ex closed">Closed</span></span><span class="ex-q">Can you get the full source code out?</span></div><div class="exit-row"><span class="ex-name">Data</span><span class="ex-cell"><span class="ex open">Open</span></span><span class="ex-q">Can you get your app's data out in a usable form?</span></div><div class="exit-row"><span class="ex-name">Hosting</span><span class="ex-cell"><span class="ex closed">Closed</span></span><span class="ex-q">Can the app run somewhere other than the vendor's hosting?</span></div><div class="exit-row"><span class="ex-name">AI</span><span class="ex-cell"><span class="ex closed">Closed</span></span><span class="ex-q">Does AI built into your app run on a provider or key you choose?</span></div></div>
+<h3>How leaving works</h3><p class="notes">No source export at all; only CSV data extracts. Rebuilding elsewhere means rebuilding from scratch.</p>
+<p class="muted">Sources for this card are being added in the next monthly check.</p>
+</section>
+
+<section class="wrap">
+<h2>Where you could move</h2>
+<div class="moves"><details class="move"><summary><a href="/sarunasvaitkus-preview/demo/vibelist/p/weweb/">WeWeb</a><span class="mono">Difficulty 4 of 5</span><span class="sum">WeWeb gives you a real backend of your own, but the Bubble logic still has to be rebuilt.</span></summary><div class="dodont"><div><h4>Do</h4><ul><li>Move data to a Postgres (Supabase or your own) first</li><li>Rebuild the UI in WeWeb against that database</li><li>Re-implement workflows as backend endpoints</li></ul></div><div><h4>Don't</h4><ul><li>Do not keep Bubble as the database behind WeWeb long term</li><li>Do not skip auth mapping — user IDs must stay stable</li></ul></div></div></details><details class="move"><summary><a href="/sarunasvaitkus-preview/demo/vibelist/p/retool/">Retool</a><span class="mono">Difficulty 4 of 5</span><span class="sum">A good fit only if the app is really an internal tool.</span></summary><div class="dodont"><div><h4>Do</h4><ul><li>Export Bubble data into a Postgres that Retool can query</li><li>Rebuild admin screens as Retool apps against that database</li><li>Move access control to your database and Retool permissions</li></ul></div><div><h4>Don't</h4><ul><li>Do not port customer-facing pages to Retool</li><li>Do not leave writes going to two systems</li></ul></div></div></details><details class="move"><summary><a href="/sarunasvaitkus-preview/demo/vibelist/p/lovable/">Lovable</a><span class="mono">Difficulty 5 of 5</span><span class="sum">Bubble logic is not exportable code, so this is a rebuild with a data migration attached.</span></summary><div class="dodont"><div><h4>Do</h4><ul><li>Export all Bubble data types to CSV</li><li>Design a proper relational schema — Bubble things map poorly one-to-one</li><li>Rebuild workflows as backend functions, one critical flow at a time</li><li>Plan a password reset cycle: user passwords cannot be migrated</li></ul></div><div><h4>Don't</h4><ul><li>Do not attempt a big-bang cutover for a live app</li><li>Do not recreate Bubble&#x27;s data structure verbatim</li><li>Do not forget scheduled workflows and API connectors</li></ul></div></div></details></div>
+</section>
+<section class="wrap two">
+<div><h2>Good to know</h2><ul><li>End-to-end full-stack no-code solution; strong workflow engine with conditional logic; AI-powered app generation and in-editor AI agent; native mobile support for iOS and Android; scalability and security tools for production workloads; extensive community support; robust plugin ecosystem.</li></ul></div>
+<div><h2>Watch out for</h2><ul><li>Limited to the capabilities of the no-code environment; can become complex for advanced customizations; performance may vary based on app complexity; reliance on Bubble&#x27;s infrastructure for hosting; potential learning curve for advanced features; some users may find the AI suggestions not fully aligned with their vision; pricing structure may lead to hidden costs for advanced features.</li></ul></div>
+</section>
+<p class="wrap"><a href="/sarunasvaitkus-preview/demo/vibelist/">Back to all tools</a></p>
+
+</main>
+<footer class="foot wrap">
+<p>Vibelist checks AI app builders and coding tools for lock-in, every month. Built and maintained by <a href="https://sarunasvaitkus.com/">Šarūnas Vaitkus</a>. Data as JSON: <a href="/sarunasvaitkus-preview/demo/vibelist/api/tools.json">api/tools.json</a>.</p>
+</footer>
+</body>
+</html>

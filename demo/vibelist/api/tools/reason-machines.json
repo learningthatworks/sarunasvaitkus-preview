@@ -1,0 +1,52 @@
+{
+ "name": "Reason",
+ "slug": "reason-machines",
+ "url": "https://reason.bot/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Coding agent from Reason Machines (backed by Y Combinator, F26) that runs your repositories, tools and computers, on your machine or on its cloud computers, from the web, desktop app, CLI, API, ACP editors or MCP. Pro is $50 a month per person with the frontier Reason model, bring-your-own models, cloud computers and weekly AI and Cloud usage; Max is $200 a month per person; Enterprise is custom. Eligible new customers can start Pro with a 3-day free trial.",
+ "pros": [
+  "Bring your own models: connect provider accounts such as ChatGPT subscriptions, or use a model on your own machine",
+  "Works through the CLI, desktop app, web, API, ACP editors and MCP",
+  "Loops run standing work on a schedule or from a webhook, GitHub event or Slack",
+  "Any plan can invite teammates, with no seat limit"
+ ],
+ "cons": [
+  "No free plan for new workspaces; Free with ads is no longer offered",
+  "Each member of a shared workspace needs their own $50 or $200 seat",
+  "Weekly AI and Cloud usage limits apply on Pro and Max"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Reason works in your own repositories and can use your own provider accounts, so code and model access stay yours; leaving means disconnecting repos and provider accounts.",
+ "sources": [
+  "https://docs.reasonmachines.com/docs/plans",
+  "https://docs.reasonmachines.com/docs/provider-accounts",
+  "https://docs.reasonmachines.com/llms.txt",
+  "https://reasonmachines.com/"
+ ],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "acp",
+  "byok",
+  "cli",
+  "cloud-computer",
+  "mcp",
+  "workflows"
+ ],
+ "labels": [
+  "Your AI key",
+  "MCP"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reason-machines/"
+}

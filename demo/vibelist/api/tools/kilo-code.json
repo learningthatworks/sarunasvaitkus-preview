@@ -1,0 +1,45 @@
+{
+ "name": "Kilo Code",
+ "slug": "kilo-code",
+ "url": "https://kilo.ai",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "MIT-licensed coding agent for VS Code, JetBrains, CLI, cloud and Slack, plus Kilo Desktop, a desktop app for code and data notebooks built on the same agent engine. 500+ models at provider cost / BYOK / local (Ollama, LM Studio); modes Code/Architect/Debug/Ask; parallel worktrees. ~27k GitHub stars; acquired by Anaconda. 5M+ claimed users.",
+ "pros": [
+  "Open source harness you can inspect/fork; zero inference markup; Runs in the editor you already have (VS Code forks, JetBrains) plus CLI/cloud — no proprietary IDE lock-in; Model-agnostic including local models; Auto Model routing (Efficient/Frontier/Free); Natural peer to Cline/Roo Code already in catalog, with a bigger hosted gateway"
+ ],
+ "cons": [
+  "Not an app builder — no one-click hosted app/db; Vendor claims (5M coders, 10T tokens/mo) unverified; Anaconda acquisition may shift packaging/pricing; Quality still depends on the model you point it at",
+  "Kilo Desktop's source is not clearly published; the open-source licence covers the extension and CLI"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/Kilo-Org/kilocode",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source editor extension using your repo and your own model keys - no vendor to exit.",
+ "sources": [
+  "https://blog.kilo.ai/p/kilo-desktop-is-generally-available",
+  "https://kilo.ai/docs/desktop",
+  "https://github.com/Kilo-Org/kilocode/issues/14851"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kilo-code/"
+}

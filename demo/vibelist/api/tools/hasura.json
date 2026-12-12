@@ -1,0 +1,38 @@
+{
+ "name": "Hasura Cloud",
+ "slug": "hasura",
+ "url": "https://hasura.io/",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Instant GraphQL/REST over Postgres",
+ "pros": [
+  "Great perf; events"
+ ],
+ "cons": [
+  "Schema-driven limits"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source engine over your own Postgres; metadata is versionable config you keep.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hasura/"
+}

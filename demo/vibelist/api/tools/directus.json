@@ -1,0 +1,42 @@
+{
+ "name": "Directus",
+ "slug": "directus",
+ "url": "https://directus.com/",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Headless CMS + studio",
+ "pros": [
+  "Data-centric; admin UI"
+ ],
+ "cons": [
+  "Front-end minimal"
+ ],
+ "pricing": "open source",
+ "open_source": false,
+ "github": "https://github.com/directus/directus",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Source-available (Monospace licence, not open source) and self-hostable, running straight on your own SQL database (Postgres, MySQL and others) - exiting is mostly just stopping the container.",
+ "sources": [
+  "https://directus.io/llms.txt",
+  "https://github.com/directus/directus/blob/HEAD/license"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "cli",
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/directus/"
+}

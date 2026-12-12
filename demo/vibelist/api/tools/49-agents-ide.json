@@ -1,0 +1,42 @@
+{
+ "name": "49 Agents IDE",
+ "slug": "49-agents-ide",
+ "url": "https://github.com/49-Agents/49-IDE",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "OSS infinite-canvas IDE for Claude Code / Codex / terminal agents across projects and machines (localhost self-host, Tailscale, or planned hosted relay). Monaco editor, git graph, Beads issues, HUD for CPU/RAM/API usage. Added on vibecoding.app Sep 2026. Primary durable URL is GitHub (49agents.com currently 404).",
+ "pros": [
+  "Fully self-hostable multi-agent canvas — strong leaveability; Multi-machine without SSH juggling; phone/tablet access story; Peer to AgentGrid/Baton with OSS angle; Fresh Sep 2026 directory signal on vibecoding.app"
+ ],
+ "cons": [
+  "Marketing domain 49agents.com returned 404 at draft time — GitHub is the source of truth; Early OSS; setup (Node, tmux, ttyd) is more ops than Baton's desktop install; Not an app builder; Hosted cloud (app.49agents.com) still 'coming soon' per README"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/49-Agents/49-IDE",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Source-available 2D IDE (BSL 1.1, converts to MIT on 2030-02-26) for managing AI agents in native CLIs; fully self-hosted on localhost or a Tailscale cluster; code and agents are yours.",
+ "sources": [
+  "https://github.com/49-Agents/49-IDE"
+ ],
+ "checked": "2026-10-20",
+ "moves": [],
+ "tags": [
+  "multi-agent",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/49-agents-ide/"
+}

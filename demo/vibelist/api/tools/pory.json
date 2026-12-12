@@ -1,0 +1,42 @@
+{
+ "name": "Pory",
+ "slug": "pory",
+ "url": "https://www.pory.io/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Pory is a no-code platform that enables users to create custom portals and applications leveraging Airtable as a backend. It is designed for businesses looking to manage records with external users without directly granting access to Airtable, making it ideal for various use cases such as community management and internal tools.",
+ "pros": [
+  "User-friendly drag-and-drop interface makes it easy to create custom portals without coding.",
+  "Seamless integration with Airtable allows for efficient data management and sharing.",
+  "Offers a variety of pre-built templates and building blocks to accelerate development.",
+  "Flexible permission controls enable users to manage what external users can view and edit."
+ ],
+ "cons": [
+  "Primarily reliant on Airtable, which may limit users who prefer other databases.",
+  "Advanced features might be locked behind paid tiers, restricting full functionality in the free plan.",
+  "Limited to the capabilities of Airtable, which may not suit all complex data needs.",
+  "As a newer platform, it may lack extensive community resources or third-party integrations compared to established tools."
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.pory.io/og.png",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Portals stay on Pory; only underlying records export.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "supabase"
+ ],
+ "labels": [
+  "Supabase"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pory/"
+}

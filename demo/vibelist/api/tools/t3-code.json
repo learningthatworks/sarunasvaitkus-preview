@@ -1,0 +1,49 @@
+{
+ "name": "T3 Code",
+ "slug": "t3-code",
+ "url": "https://t3.codes/",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "Open-source (MIT) control plane for coding agents from T3 Tools Inc. It drives the agents already set up on your computer (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi and any ACP agent) from one desktop, web and phone interface, with a worktree per thread and built-in diff review, commit, push and pull requests. T3 Code is free and does not resell tokens; you bring your own subscriptions.",
+ "pros": [
+  "MIT licence and very active repo (last push 16 Nov 2026)",
+  "Change models mid-thread, and let one agent hand a task to another",
+  "Desktop, web, iOS and Android clients show the same threads",
+  "Run agents on any machine and connect over your local network, Tailscale or T3 Connect"
+ ],
+ "cons": [
+  "Adds no model access of its own: each agent must be installed and signed in separately",
+  "Built for developers who already use agent CLIs"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/pingdotgg/t3code",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Runs on your machine against your local repos and your own agent subscriptions; MIT-licensed, so you can fork or self-host it. Nothing to export.",
+ "sources": [
+  "https://github.com/pingdotgg/t3code",
+  "https://t3.codes/"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "acp",
+  "byok",
+  "desktop",
+  "multi-agent",
+  "native-mobile",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/t3-code/"
+}

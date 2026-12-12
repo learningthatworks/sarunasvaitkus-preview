@@ -1,0 +1,74 @@
+{
+ "name": "Framer",
+ "slug": "framer",
+ "url": "https://www.framer.com/",
+ "group": "builders",
+ "sub": "sites",
+ "pitch": "Framer is a no-code website builder that offers designers the ability to create professional websites with full design freedom and integrated CMS features. It allows users to build custom sites without needing to touch code, making it suitable for both startups and larger enterprises.",
+ "pros": [
+  "User-friendly interface with drag-and-drop capabilities for easy website creation.",
+  "AI-powered design tools to help generate layouts quickly.",
+  "Integrated CMS for efficient content management without coding.",
+  "Real-time collaboration features for teams working together.",
+  "Custom domain support and built-in SEO functionalities."
+ ],
+ "cons": [
+  "Limited CMS collections and bandwidth on the Basic plan may restrict larger sites.",
+  "Higher-tier plans can become costly as usage scales.",
+  "Some advanced features only available in higher pricing tiers.",
+  "Customization options may be limited compared to traditional coding.",
+  "Potential learning curve for users new to web design or no-code tools."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://framerusercontent.com/images/yyBL8MFizGZKUd27rQGHp30fyc.jpg",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Sites run only on Framer hosting with no meaningful code export; content leaves as CSV.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "weweb",
+   "difficulty": 3,
+   "summary": "Both are visual, but the data layer changes completely.",
+   "do": [
+    "Export the Framer CMS and load it into a real database",
+    "Rebuild pages in WeWeb bound to that data",
+    "Rebuild forms against your own backend"
+   ],
+   "dont": [
+    "Do not rely on Framer-hosted assets after cutover",
+    "Do not skip redirect mapping"
+   ]
+  },
+  {
+   "to": "lovable",
+   "difficulty": 3,
+   "summary": "Framer sites are design output, so content moves but the site is rebuilt in code.",
+   "do": [
+    "Export CMS collections to CSV",
+    "Recreate the layout in code, reusing copy, images and fonts",
+    "Map every published URL and add redirects"
+   ],
+   "dont": [
+    "Do not lose SEO: preserve slugs, titles and meta descriptions",
+    "Do not expect Framer interactions to come across"
+   ]
+  }
+ ],
+ "tags": [
+  "supabase"
+ ],
+ "labels": [
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/framer/"
+}

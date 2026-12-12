@@ -1,0 +1,49 @@
+{
+ "name": "Komla",
+ "slug": "baton",
+ "url": "https://komla.dev/",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "Komla (formerly Baton; getbaton.dev now redirects to komla.dev) is a free, open-source (MIT) desktop app for Mac, Windows and Linux that runs coding agents such as Claude Code, Codex CLI and OpenCode in parallel, each task in its own git worktree, locally or over SSH. It shows which agent needs you next, with visual diffs, pull requests, a Komla CLI and an MCP server. No account; your code stays on your machine.",
+ "pros": [
+  "Free and open source (MIT), with no account",
+  "Each task runs in its own git worktree, locally or over SSH",
+  "Works with any agent that runs in a terminal; Claude Code, Codex CLI, OpenCode and Antigravity CLI get one-click notifications",
+  "Your code stays on your machine; agents talk to their own APIs"
+ ],
+ "cons": [
+  "Not a prompt-to-deploy app builder: you bring the repo and the agent CLIs",
+  "Windows and Linux builds are marked Beta",
+  "Two optional AI helpers (workspace naming, on by default, and commit messages) send text through OpenRouter unless you turn them off or use your own key"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/komla-dev/komla",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local open-source (MIT) desktop app over standard git worktrees; code stays on your machine; bring your own agent CLIs; pull requests from the app. Nothing proprietary in the project format.",
+ "sources": [
+  "https://github.com/komla-dev/komla",
+  "https://komla.dev/"
+ ],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "mcp",
+  "multi-agent",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "MCP"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/baton/"
+}

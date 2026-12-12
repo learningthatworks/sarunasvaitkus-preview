@@ -1,0 +1,39 @@
+{
+ "name": "Fluxscape (Noodl fork)",
+ "slug": "noodl",
+ "url": "https://fluxscape.io/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Fluxscape is the community-maintained open-source (GPL-3.0) fork of Noodl, started by longtime Noodl users after the original project went inactive in 2024. It is a node-based visual low-code editor for full-stack web apps, with local development, custom code, REST backend integration and 1-click hosting or self-hosting.",
+ "pros": [
+  "Open source (GPL-3.0), no vendor lock-in; node-based visual editor with custom code; develop locally, then deploy with 1-click hosting or self-host"
+ ],
+ "cons": [
+  "Small community-run project; slower release cadence (last repo push Jan 2026); editor download requires sign-up"
+ ],
+ "pricing": "free",
+ "open_source": true,
+ "github": "https://github.com/fluxscape/fluxscape",
+ "logo": "https://static.wixstatic.com/media/e0d333_9d3942c9444d48d799d027fbd547d8e2%7Emv2.jpeg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/e0d333_9d3942c9444d48d799d027fbd547d8e2%7Emv2.jpeg",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Now open source: projects can be exported and self-hosted with your own backend.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/noodl/"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Observable Framework",
+ "slug": "observable",
+ "url": "https://observablehq.com/framework/",
+ "group": "hosting",
+ "sub": "data",
+ "pitch": "Code-driven notebooks→apps",
+ "pros": [
+  "Great viz"
+ ],
+ "cons": [
+  "Dev skills needed"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Projects are code in your repo that build to static sites you host anywhere.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/observable/"
+}

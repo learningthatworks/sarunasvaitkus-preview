@@ -1,0 +1,38 @@
+{
+ "name": "Google Stitch",
+ "slug": "google-stitch",
+ "url": "https://stitch.google.com/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Google Labs 'vibe design' canvas (Mar 2026 refresh): natural language + images + code → high-fidelity UI on an infinite canvas, with a design agent, DESIGN.md export, voice, MCP/SDK, and handoff into AI Studio / Antigravity. Design/prototype layer, not a full-stack builder.",
+ "pros": [
+  "Google-backed design canvas that sits next to catalog's Figma Make / v0 / Canva Code / Antigravity; DESIGN.md + MCP/skills so coding agents can consume the design system; Voice + parallel agent manager; extract a design system from any URL; Interactive prototype stitching (Play) without leaving the canvas"
+ ],
+ "cons": [
+  "UI/design only — no first-class auth, DB, or production deploy; Labs product; availability/quotas and export fidelity to production CSS can vary; Best as a front of Antigravity/Cursor, not a Lovable replacement; Google account / Labs gating"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Designs export as code or to Figma, but Stitch holds no app data and there is nothing to run elsewhere.",
+ "sources": [],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "design-system",
+  "mcp"
+ ],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/google-stitch/"
+}

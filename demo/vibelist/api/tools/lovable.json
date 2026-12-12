@@ -1,0 +1,169 @@
+{
+ "name": "Lovable",
+ "slug": "lovable",
+ "url": "https://lovable.dev",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Lovable is a chat-driven builder for full-stack web apps and websites. Projects can sync both ways with GitHub, GitLab or Bitbucket Cloud, and on paid plans anyone with edit access can download the codebase as a .zip from Git settings. Running apps and their data in your own AWS account or Azure subscription is a private preview for select Enterprise customers.",
+ "pros": [
+  "Two-way Git sync with GitHub, GitLab or Bitbucket Cloud: edits in Lovable push to the repository, and pushes to the repository pull into Lovable.",
+  "On paid plans, anyone with edit access can download a one-time .zip of the project's code from Project settings > Git, with no repository connection needed.",
+  "If a push to the synced repository replaces Lovable's work, Lovable saves a backup first and the project owner can restore it or keep the repository's version.",
+  "Lovable Cloud schema changes are recorded as Drizzle SQL migration files in the project's code under drizzle/migrations/.",
+  "App AI features can use Google and OpenAI models, and Claude models in apps created from May 13, 2026, with no Anthropic account or API key.",
+  "Designs can come in from Figma through the Lovable plugin or as an attached .fig file.",
+  "Connectors include WhatsApp Business, and Growth tools plan ads, listings and launch content from the build chat.",
+  "From the Security view you can download a free SBOM of your project's production dependencies in SPDX 2.3 or CycloneDX 1.5.",
+  "You can import a project from Replit, Bolt, Base44, v0 or Manus as a ZIP, or import a live website by its address; the first import is free.",
+  "Lovable follows AGENTS.md and CLAUDE.md instruction files in the project and its subfolders, reading those in an edited file's folder and every folder above it."
+ ],
+ "cons": [
+  "Running apps and data in your own AWS account or Azure subscription is a private preview for select Enterprise customers only; other plans host on Lovable.",
+  "Codebase .zip download is on paid plans only, and Enterprise admins can limit code downloads to admins and owners.",
+  "Login pages Lovable builds on Lovable Cloud include Sign in with Lovable by default; to leave it out you have to name the sign-in methods you want. Since Oct 16, 2026 you can also add your own OpenID Connect provider (for example Auth0, Okta, Microsoft Entra ID or Keycloak) as a sign-in method.",
+  "App AI features run through Lovable's AI service, and retired models must be switched: Gemini 3.6 Flash stops working on November 19, 2026 and Gemini 3.7 Flash on January 28, 2027.",
+  "Git sync works by Lovable creating a new repository rather than importing an existing one, and connecting Bitbucket needs a workspace admin or owner.",
+  "Build messages are billed on the work done, and a message can run up to 10 hours, so long runs cost more credits."
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://lovable.dev/opengraph-image.png?e7ae4aa2faea9aea",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Two-way Git sync with GitHub, GitLab or Bitbucket Cloud keeps the code in a repository you control, and paid plans can also download a .zip of the codebase from Git settings. Lovable Cloud schema changes are saved as Drizzle SQL migrations in the code, and the managed Postgres can be dumped. The Cloud data export includes your app's user accounts and their password hashes, so email and password users keep their passwords if restored into a Supabase project; sign-in provider settings are not part of it and must be set up again at the destination, and signed-in users need to sign in again. Sign in with Lovable (on by default on login pages Lovable builds on Lovable Cloud) is available only for apps on Lovable Cloud and runs on an OAuth client Lovable manages for the project, which you cannot replace with your own. Inference (not stated in the docs): app users who sign in only with Lovable would need another sign-in method when the app leaves Lovable Cloud. It can be turned off in More > Users > Settings > Lovable; users who signed up with it keep their accounts but need another sign-in method to get back in, and Business and Enterprise admins can block it for every project. Since Oct 16, 2026, apps on Lovable Cloud can also let users sign in with your own OpenID Connect provider, such as Auth0, Okta, Microsoft Entra ID or Keycloak, next to the other sign-in methods, on all plans; limits are one OIDC provider per project, Business and Enterprise workspaces must allow SAML SSO under App login methods, and it is not available on self-hosted backends. Since Oct 20, 2026, in a workspace where the built-in backend is disabled, workspace admins and owners can ask Lovable to create the app's backend as a Supabase project in your own linked Supabase organization, in the region you choose, and Supabase bills that project to your organization, not to Lovable; the app must have no backend yet, the region cannot be changed later, and where the built-in backend is available Lovable enables that instead. The docs describe the disabled built-in backend as a setting on some Enterprise workspaces that is not self-serve and is changed through the Lovable account team. App AI features run through Lovable's AI service. Running in your own AWS or Azure account is an Enterprise private preview only, so it does not change leaving options on other plans.    Since 30 Oct 2026 Lovable keeps project memory (shared by everyone who can edit that project) and personal memory (how you want Lovable to work with you across every project); both show as a plain-language summary in Memory settings, can be edited or disabled there, and do not travel with a code or database export when you leave. (SBOM 1 Nov 2026; memory and Publish dialog 30 Oct 2026; project import 29 Oct 2026). Since 3 Nov 2026 Lovable follows AGENTS.md and CLAUDE.md files in the project's subfolders. Since 4 Nov 2026, on paid plans, Lovable's background Dreaming process tidies project memory and may rewrite or remove AGENTS.md rules that no longer match the code or chat (rules you asked for stay as written); AGENTS.md edits show in chat and version history as 'Lovable tidied up its notes', the app code is not changed, and it uses no credits. Review AGENTS.md before export. On Enterprise plans only, Abandonment protection stops a project being marked abandoned or deleted for inactivity. (3 and 4 Nov 2026).",
+ "sources": [
+  "https://docs.lovable.dev/changelog",
+  "https://docs.lovable.dev/features/advanced-settings",
+  "https://docs.lovable.dev/features/ai",
+  "https://docs.lovable.dev/features/authentication",
+  "https://docs.lovable.dev/features/cloud",
+  "https://docs.lovable.dev/features/lovable-auth",
+  "https://docs.lovable.dev/features/oidc-auth",
+  "https://docs.lovable.dev/integrations/supabase",
+  "https://lovable.dev/blog/deploy-on-aws",
+  "https://lovable.dev/blog/deploy-on-azure",
+  "https://docs.lovable.dev/integrations/git-integration",
+  "https://docs.lovable.dev/integrations/mcp-servers",
+  "https://lovable.dev/pricing"
+ ],
+ "checked": "2026-11-05",
+ "moves": [
+  {
+   "to": "vercel-v0",
+   "difficulty": 3,
+   "summary": "v0 is UI-first, so the frontend ports well but the backend does not come along.",
+   "do": [
+    "Export the repo and reuse your components in the v0 project",
+    "Keep your existing database and call it from Next.js server actions or API routes",
+    "Rewrite auth against the same provider rather than starting a new user store"
+   ],
+   "dont": [
+    "Do not expect backend functions, storage rules or scheduled jobs to be recreated for you",
+    "Do not migrate the user table without keeping the original user IDs"
+   ]
+  },
+  {
+   "to": "stackblitz-bolt",
+   "difficulty": 2,
+   "summary": "Both generate a React/Vite app and both sync to GitHub, so this is mostly a repo + backend handover.",
+   "do": [
+    "Push the Lovable project to GitHub, then import that repo into Bolt",
+    "Move the database yourself: keep the existing Supabase/Postgres project and repoint the environment variables",
+    "Re-create secrets and edge functions manually — they do not travel with the repo",
+    "Run the app locally once before trusting either vendor preview"
+   ],
+   "dont": [
+    "Do not expect Lovable Cloud-managed backend wiring to be recognised automatically",
+    "Do not delete the Lovable project until the new deploy serves real traffic"
+   ]
+  },
+  {
+   "to": "claude-code",
+   "difficulty": 1,
+   "summary": "Same repo, different driver: an agent working locally on code you already own.",
+   "do": [
+    "Clone the GitHub repo and run the agent in that directory",
+    "Add a project instructions file describing the stack and conventions",
+    "Keep the same database and env vars"
+   ],
+   "dont": [
+    "Do not let the agent restructure the project in one go — migrate in small commits",
+    "Do not forget hosting: you now need your own deploy pipeline"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 1,
+   "summary": "The cleanest exit: take the GitHub repo and work on it locally with your own model keys.",
+   "do": [
+    "Connect the project to GitHub and clone it",
+    "Recreate the .env values locally from your backend settings",
+    "Keep using the same Postgres database — only the editor changes",
+    "Set up your own deploy target (Vercel, Netlify, a VPS) before switching DNS"
+   ],
+   "dont": [
+    "Do not assume hosting comes with you — Lovable hosting stops being the source of truth",
+    "Do not lose serverless/edge functions: copy that folder from the repo"
+   ]
+  },
+  {
+   "to": "onlook",
+   "difficulty": 2,
+   "summary": "Onlook edits real React code visually, so a repo handover keeps design and code in sync.",
+   "do": [
+    "Push to GitHub and open the repo in Onlook",
+    "Check that Tailwind config and design tokens survive the first visual edit",
+    "Keep backend and env untouched during the move"
+   ],
+   "dont": [
+    "Do not run visual edits and agent edits on the same files simultaneously",
+    "Do not skip a commit checkpoint before the first visual session"
+   ]
+  },
+  {
+   "to": "replit-agent",
+   "difficulty": 3,
+   "summary": "Repo moves easily; the runtime, secrets and database do not.",
+   "do": [
+    "Import the GitHub repo into Replit",
+    "Re-add every secret in Replit's secrets panel",
+    "Point at your existing Postgres instead of creating a new Replit database"
+   ],
+   "dont": [
+    "Do not use Replit's built-in database as a copy — running two databases will split your data",
+    "Do not rely on Replit's always-on behaviour without checking the plan"
+   ]
+  }
+ ],
+ "tags": [
+  "figma"
+ ],
+ "labels": [
+  "Supabase",
+  "Git",
+  "MCP"
+ ],
+ "label_sources": {
+  "Git": "https://docs.lovable.dev/integrations/git-integration",
+  "Supabase": "https://docs.lovable.dev/integrations/supabase",
+  "MCP": "https://docs.lovable.dev/integrations/mcp-servers",
+  "Free tier": "https://lovable.dev/pricing"
+ },
+ "trap": {
+  "title": "Two defaults that hold you in",
+  "points": [
+   "Sign in with Lovable is on by default on login pages built on Lovable Cloud. It only works on Lovable Cloud, so users who signed up that way will most likely need another sign-in method once the app leaves. (Our reading: the docs do not say this outright.)",
+   "Your app's AI features run through Lovable's own AI service. Leaving means rewiring every AI call to a provider you pay for directly."
+  ],
+  "avoid": "Turn off Sign in with Lovable before real users sign up (More > Users > Settings > Lovable), and plan where the app's AI will run after you leave.",
+  "route_level": null,
+  "via": null
+ },
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lovable/"
+}

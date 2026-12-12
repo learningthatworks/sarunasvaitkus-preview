@@ -1,0 +1,35 @@
+{
+ "name": "Rosebud AI",
+ "slug": "rosebud-ai",
+ "url": "https://www.rosebud.ai",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Game-focused vibe coding",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Games run inside Rosebud's player with no project export.",
+ "sources": [
+  "https://www.rosebud.ai/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://www.rosebud.ai/pricing"
+ },
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rosebud-ai/"
+}

@@ -1,0 +1,2309 @@
+# Vibelist full catalog
+
+Exits: code, data, hosting, AI. Lock-in level = 1 + closed exits.
+
+## 49 Agents IDE
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/49-agents-ide/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-20
+
+OSS infinite-canvas IDE for Claude Code / Codex / terminal agents across projects and machines (localhost self-host, Tailscale, or planned hosted relay). Monaco editor, git graph, Beads issues, HUD for CPU/RAM/API usage. Added on vibecoding.app Sep 2026. Primary durable URL is GitHub (49agents.com currently 404).
+
+Source-available 2D IDE (BSL 1.1, converts to MIT on 2030-02-26) for managing AI agents in native CLIs; fully self-hosted on localhost or a Tailscale cluster; code and agents are yours.
+
+## 8base
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/8base/
+Group: Hosting / Backends
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Doesn't apply
+Checked: 2026-11-02
+
+GraphQL backend platform
+
+Managed GraphQL backend: data can be dumped from the underlying Postgres, but app logic and hosting stay on 8base.
+
+## a0.dev
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/a0-dev/
+Group: Builders / Mobile
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-18
+
+Mobile-first builder using Claude
+
+Expo project download is advertised, but data and hosting stay vendor-side.
+
+## Aether
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/aether/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+Cloud devboxes for the coding agent you already pay for, from Aether Runtime, Inc. (founder Pranav Sharan). Each task runs Claude Code, Codex or OpenCode on your own provider account in its own Firecracker microVM that you can watch, steer or open a terminal in, then opens a pull request; tasks start from GitHub, Slack, Linear, the CLI, MCP, the API or a schedule. Free is $0 with 20 credits a month; Starter is $30/month; Pro is $75/month; Max is $120/month; Teams is $100 per seat a month.
+
+Work lands as pull requests in your GitHub repo and the agents run on your own provider accounts; leaving means uninstalling the GitHub App and revoking stored keys.
+
+## AgentGrid
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/agentgrid/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Cross-platform infinite canvas where role-based coding agents (builder, QA, reviewer, devops) run with a Coordinator. Works with Claude Code, Codex, Cursor, OpenCode, Antigravity, and more using your existing subscriptions. Persistent layout across restarts; free during early access. Actively shipping (Sep 2026 releases).
+
+Local infinite-canvas desktop app; agents are your own CLIs (Claude Code, Codex, Cursor, OpenCode, …); code stays in project folders/worktrees. Canvas layout is AgentGrid-specific but code is not locked.
+
+## Airtable
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/airtable/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Nocode tool with vibe coding interface
+
+No code to take with you; records export as CSV only and apps stay inside Airtable.
+
+## Amp
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/amp/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Coding agent where each thread can run on its own remote machine, called an orb, so work continues after you close your laptop. Hobby is free with pay-as-you-go orbs or your own runners at no charge. Individual starts at $20/month with 45,000 orb minutes. You can use your own API keys or ChatGPT and Claude subscriptions with no Amp token fees.
+
+Keep your repo on GitHub, or clone Amp-hosted repos out with git. Portals and Amp-hosted repos need moving if you used them. Keys and subscriptions are yours.
+
+## Anima
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anima/
+Group: Builders / UI-first
+Lock-in level: 3
+Code: Open
+Data: Closed
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Converts Figma designs into code
+
+Exports React/HTML code you can host anywhere; no backend or data layer to move.
+
+## Anvil
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anvil/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Python full-stack builder
+
+App source can be downloaded and run on a self-hosted Anvil server with your own Postgres.
+
+## Anything
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anything/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-18
+
+Anything (formerly Create.xyz) is an AI agent that builds and publishes full-stack web and mobile apps from a prompt, with free .created.app hosting and custom domains.
+
+Export is limited to a code download; hosting, data and models stay on the vendor's platform.
+
+## Appsmith
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/appsmith/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-12-07
+
+Appsmith is an open-source low-code platform designed for building custom internal tools, dashboards, and AI-powered applications. It allows users to connect to databases and APIs using a drag-and-drop interface, while also enabling JavaScript customization for more complex logic.
+
+Open source with Git sync for app definitions and self-hosting; your data never lives in Appsmith.
+
+## Atoms (formerly MGX)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/mgx/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Atoms (formerly MGX / MetaGPT X) is a multi-agent AI "business team" that researches ideas, builds and deploys full-stack web apps and helps acquire customers, without code.
+
+Code download is offered; hosting stays with the platform.
+
+## AWS Lightsail
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/aws-lightsail/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+DigitalOcean-style fixed bundles inside AWS. Plans start at $5/month with 1 TB of transfer, in EU regions including Frankfurt, Ireland, London, Paris and Stockholm. It is the simplest route if you want to stay close to the rest of AWS later, though that also deepens AWS lock-in.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Backendless
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/backendless/
+Group: Hosting / Backends
+Lock-in level: 2
+Code: Closed
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+No/low-code BaaS
+
+Visual backend logic is not portable, but data exports and a self-hosted edition exist.
+
+## Base44
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/base44/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Wix-owned all-in-one vibe coding platform that turns a plain-language prompt into a hosted app or website with built-in backend, auth, payments, analytics, Superagents, and (as of Sep 2026) in-chat Google Ads. Free tier; paid from ~$16/mo annual.
+
+Code can be downloaded, but hosting, database and models are all Base44's own stack. Lovable can import a Base44 app (code plus database and users) into a Lovable project, but Base44's code export needs the Builder plan or higher. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records and app users separately from Base44 first.
+
+## BaseDash
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/basedash/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Basedash is an AI-native business intelligence platform: ask questions of your data in plain language and get dashboards, reports and automated data workflows. An MCP server lets any AI client query your data, it runs in the cloud or self-hosted, and you can bring your own OpenAI, Anthropic, Azure or Bedrock keys.
+
+A UI over your own database: the data is fully yours, the interface is not.
+
+## Blink
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/blink/
+Group: Builders / Apps
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Blink is an AI app builder that generates and hosts full-stack web and mobile apps from prompts, including database, auth, backend and deployment.
+
+Code download is offered, but hosting and data stay on the platform.
+
+## Bloom
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/createwithbloom/
+Group: Builders / Mobile
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Bloom is an AI builder for native iOS, Android and web apps: it generates an Expo frontend with a Convex backend (database, auth, APIs) and lets you test on your phone via QR code.
+
+No-code mobile builder with no source export; fully vendor-hosted.
+
+## Bolt
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/stackblitz-bolt/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Bolt is an AI-powered app and website builder that allows users to create stunning applications and prototypes through conversational interactions with AI. It also supports importing designs from Figma, making it accessible for both developers and designers.
+
+Projects can be pushed to GitHub and deployed to Netlify or elsewhere; connected Supabase data is dumpable. Model choice stays with the vendor. Lovable can import a Bolt app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records separately from Bolt or its connected Supabase first.
+
+## Bravo Studio
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bravo-studio/
+Group: Builders / Mobile
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Bravo Studio is a no-code platform that transforms Figma or Adobe XD designs into fully functional native iOS and Android mobile apps, enabling rapid app development without coding. It connects designs to backends like APIs and databases, making it suitable for designers and non-technical users.
+
+Design-to-app pipeline with no source export; apps depend on Bravo's runtime.
+
+## Bubble
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bubble/
+Group: Builders / Apps
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-18
+
+Bubble is a no-code visual development platform that allows users to build full web and mobile applications using an integrated AI app generation feature. It enables non-developers to create dynamic, database-driven applications with complex logic without writing code.
+
+No source export at all; only CSV data extracts. Rebuilding elsewhere means rebuilding from scratch.
+
+## Budibase
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/budibase/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+OSS portals & tools
+
+Open source and self-hostable with app config export; data stays in your own Postgres.
+
+## Builder.io
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/builder-io/
+Group: Builders / UI-first
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-16
+
+Builder.io, Inc.'s collaborative AI platform with two products: Code, a visual IDE where designers, PMs and engineers build on your real repo and design system and ship changes as pull requests, and Content, a visual headless CMS. Code plans: Free $0 (60 credits a month, 15 a day max); Pro $30 per user a month billed monthly ($24 billed annually) with 500 monthly credits; Team $50 per user a month billed monthly ($40 billed annually); Enterprise custom. Builder announced a $67M raise with Builder 2.0 on 8 April 2026.
+
+Scored for Builder Code (the visual IDE). Builder works on your connected repository and delivers changes as pull requests, so the code stays in your repo and runs anywhere; leaving means disconnecting the repo.
+
+## Buildful
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/buildful/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Background coding agent from the makers of Hashnode. Describe a change in plain words; Buildful writes it in a private cloud sandbox, runs your project's checks, tests changed screens in a real browser with a recording, and opens a pull request on your GitHub repo. Pro is $10/month for 1,000 Smart Mode tasks on open-weight models it picks; Team is $40/month for 3,000 tasks and unlimited members. Claude or GPT use prepaid credit or your own API key. 3 tasks free, no card.
+
+All work lands as pull requests in your own GitHub repo, and Buildful does not host your app or its database; uninstall the GitHub App to leave.
+
+## Buzz (Block)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/block-buzz/
+Group: Agents / Work
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Open
+Checked: 2026-10-05
+
+Block's open-source (Apache-2.0) workspace where people and AI agents share channels, threads, DMs, voice and Git repos. It is built on Nostr, so every person and agent has its own cryptographic identity and permissions. It works with any model or agent harness (Claude Code, Codex, goose). Hosting at buzz.xyz is free, or you can self-host. Still pre-1.0.
+
+Apache-2.0 and self-hostable, so you can run your own relay. Identities are Nostr keypairs that you hold, and agents are whatever LLM or harness you bring. Early and pre-1.0.
+
+## Canva Code
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/canva-code/
+Group: Builders / Sites
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Lead magnet builder for marketers
+
+AI code generator inside Canva; publish as live website URL or drop into Canva designs. No clear independent source export documented.
+
+## Capacity
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/capacity/
+Group: Builders / Apps
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Capacity enables users to generate production-ready Next.js applications using AI, Tailwind CSS, TypeScript, and tRPC/REST APIs quickly and efficiently. It targets individuals and teams looking to build full-stack web applications without prior coding knowledge, and deploy them instantly to platforms like Vercel or AWS.
+
+Generates Next.js code you can download; hosting and data remain vendor-managed.
+
+## CatDoes
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/catdoes/
+Group: Builders / Mobile
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-20
+
+Autonomous cloud agent that builds native mobile (React Native / Expo) and web (Vite or Next.js) from a prompt, then prepares App Store / Play / web publish. CatDoes Cloud BaaS (db, auth, storage, edge functions). Code export + GitHub on Plus+. Free plan with 25 credits; paid from $20/mo.
+
+Official site claims full codebase export anytime; web targets Vite or Next.js; mobile React Native Expo. Prior exit_notes saying no export appear outdated — verify depth before trusting leave score.
+
+## Claude Code
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-code/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-20
+
+Claude Code is Anthropic's agentic coding tool: it works in your terminal and IDE, edits your local repo and runs commands, with GitHub/GitLab workflows.
+
+Agentic coding CLI/IDE extension on your local repo; GitHub/GitLab workflows; tied to Anthropic models. Code never locked in a proprietary project format.
+
+## Claude Cowork
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-cowork/
+Group: Agents / Work
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-05
+
+Anthropic's knowledge-work agent in the Claude app. You give it a goal, and it works through multi-step tasks in the folders, browser and connected apps (Slack, Google Drive and others) that you allow. It supports subagents and scheduled tasks, using the same agentic architecture as Claude Code. Runs on desktop, with web and mobile cloud runs in beta, on paid plans. Being merged into a single Claude experience from Sep 2026.
+
+
+
+## Cline
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cline/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+VS Code plugin AI agent that works with large codebases. Supports any LLM and has runtime awareness for intelligent code assistance.
+
+Open-source coding agent in your editor with your own model keys and repo.
+
+## Cloudflare Workers
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cloudflare/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Cloudflare's developer platform: Workers run your code across its global network, with Pages for sites and D1, KV and Durable Objects for data.
+
+Code stays yours, and workerd can run Workers apps on your own server. D1 exports to SQL with wrangler d1 export. The Workers hosting service adds security layers and services that are not part of workerd, so a move is more than copying files.
+
+Lock-in trap: The platform-services trap. Plain Workers code is portable: Cloudflare builds Workers on standard web APIs, and workerd runs it on your own server. Apps that lean on Cloudflare's own services (KV, Durable Objects, Queues) need a replacement for each one before they can run anywhere else. (Our reading: the docs do not list what workerd leaves out.) D1 is the easy one: it exports to a standard SQL file. How to avoid it: Keep data in D1 or an outside Postgres, and wrap any other Cloudflare service behind your own small interface so it can be swapped.
+
+## Codemender
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/codemender/
+Group: Pro / Review
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-05
+
+CodeMender is Google DeepMind's AI agent for code security: it finds vulnerabilities, verifies them with sandboxed proofs of concept and proposes tested patches. In preview on Google Cloud's Gemini Enterprise Agent Platform.
+
+Patches land in your own repository; only the model is vendor-run.
+
+## CodeRabbit
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coderabbit/
+Group: Pro / Review
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Code review, bug detection, and suggestions
+
+Reviews your existing repo, so nothing new is trapped; models are vendor-run.
+
+## Conductor
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/conductor/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+Mac app that runs several coding agents in parallel (Claude Code, Codex, Cursor and OpenCode), each in an isolated workspace, then lets you review and merge their changes, using your own subscriptions and keys; Conductor Cloud runs agents in cloud sandboxes on isolated microVMs. Conductor announced on 4 Nov 2026 that it is joining Meta, and the site now reads "Conductor from Meta" (© 2026 Meta). A wind-down announced the same day, including a Conductor Cloud shutdown, was reversed on 13 Nov 2026 ("Conductor isn't shutting down").
+
+Workspaces are Git branches of your repo and the agents are your own CLIs; leaving means closing the app. To move a cloud workspace and its chats to your Mac, right-click it and choose Transfer to local; to download all your data, use Settings > Account > Export data.
+
+## Coolify
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coolify/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Open-source, self-hosted platform-as-a-service: install it on your own server and deploy apps, databases and one-click services from Git.
+
+Everything runs on servers you own, so code, data and hosting stay with you, with or without Coolify.
+
+## CosineAI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/cosineai/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Cosine is an AI lab that trains its own models and specialised coding agents for organisations that need frontier capability inside secure environments. Its agents run in the cloud, desktop and CLI, take multiple tasks in parallel, open pull requests on GitHub and reach external tools via MCP.
+
+Agents work on your own repository; the orchestration service is vendor-run.
+
+## Devin and Devin Desktop (formerly Windsurf)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/devinai/
+Group: Pro / Cloud
+Lock-in level: 2
+Code: Open
+Data: Doesn't apply
+Hosting: Closed
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Devin is Cognition's autonomous AI software engineer: it works on its own cloud machine and opens pull requests for your review, alongside Devin Desktop, Devin CLI and Devin Review.
+
+Commits into your own GitHub repo, but the agent itself only runs in Devin's cloud.
+
+## Dify
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dify/
+Group: Hosting / AI stack
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Build AI apps & agents
+
+Open source and self-hostable with your own Postgres and model keys.
+
+## DigitalOcean
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/digitalocean/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Developer cloud with Droplet VMs from $4/month, managed databases, Kubernetes and app hosting. Droplets run standard Linux, so leaving is mostly a server-to-server copy. Snapshots cost $0.06/GB/month and every plan includes outbound transfer from 500 GiB.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Directus
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/directus/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Headless CMS + studio
+
+Source-available (Monospace licence, not open source) and self-hostable, running straight on your own SQL database (Postgres, MySQL and others) - exiting is mostly just stopping the container.
+
+## Draftbit
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/draftbit/
+Group: Builders / Mobile
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+React-Native builder
+
+React Native source export is available and you can bring your own backend.
+
+## DronaHQ
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dronahq/
+Group: Builders / Internal
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Internal apps & connectors
+
+Apps stay in DronaHQ's format, but self-hosting and your own database are supported.
+
+## Emergent
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/emergent/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Emergent is an AI-powered platform that builds full-stack web and mobile applications from plain English prompts, generating production-ready code in minutes without traditional coding.
+
+Generated full-stack code can be pushed to GitHub and hosted elsewhere; models are vendor-selected.
+
+## Encore.dev
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/encore/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Backend framework & platform
+
+Open-source framework: the code is a normal repo you can deploy to your own cloud.
+
+## FactoryAI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/factoryai/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Factory builds Droids, autonomous coding agents that handle coding, testing and deployment across the software lifecycle for startups and enterprises.
+
+Works against your own codebase locally; only the agent service is vendor-run.
+
+## Figma Make
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/figma-make/
+Group: Builders / UI-first
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-09-21
+
+Prompt-to-prototype for UI-first MVPs
+
+Prototypes live inside Figma with no dependable production code export.
+
+## Firebase
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/firebase/
+Group: Hosting / Backends
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Google's app backend: Firestore database, Authentication, Cloud Functions, Hosting and Storage, on a no-cost Spark plan or pay-as-you-go Blaze plan.
+
+Your app code is yours, but the backend runs only on Google: there is no self-hosted Firestore or Authentication. Data can be exported, in formats built for Google's own tools.
+
+Lock-in trap: The proprietary database trap. Firestore stores data in Google's own document format. Its managed export writes files in the LevelDB log format to Cloud Storage, and those files can only be imported into Firestore or loaded into BigQuery. Exporting needs billing switched on, so a project on the free Spark plan has to upgrade first. Users export to JSON or CSV with password hashes in Firebase's own modified scrypt, so the new sign-in service has to support that hash or users must reset passwords. How to avoid it: If you may ever leave, keep app data in Postgres (Supabase or Neon) from the start, and check that your next sign-in service can import Firebase scrypt hashes.
+
+## Floot
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/floot/
+Group: Builders / Apps
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Floot is an all-in-one platform that allows entrepreneurs to build web apps without needing any coding skills. Utilizing AI, users can describe their app ideas and Floot automatically generates a complete application or website, making it accessible for absolute beginners.
+
+All-in-one hosted builder with no documented code or database export.
+
+## FlutterFlow
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/flutterflow/
+Group: Builders / Mobile
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+FlutterFlow is a low-code/no-code platform that enables users to design, build, and deploy cross-platform apps using a visual interface based on Google's Flutter framework. It allows both non-technical users and developers to create high-quality, customized applications quickly without extensive coding knowledge.
+
+Paid plans export the Flutter project and you ship the app yourself; data usually sits in your own Firebase or Supabase.
+
+## Fluxscape (Noodl fork)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/noodl/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-10-18
+
+Fluxscape is the community-maintained open-source (GPL-3.0) fork of Noodl, started by longtime Noodl users after the original project went inactive in 2024. It is a node-based visual low-code editor for full-stack web apps, with local development, custom code, REST backend integration and 1-click hosting or self-hosting.
+
+Now open source: projects can be exported and self-hosted with your own backend.
+
+## Fly.io
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/fly-io/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Runs your apps as fast-booting machines close to users in regions worldwide, with compute billed by the second.
+
+Apps are your own code, so they can be hosted elsewhere. Exporting data from Fly volumes and databases was not checked in this pass.
+
+## Forest (formerly Forest Admin)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/forest-admin/
+Group: Builders / Internal
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Forest (formerly Forest Admin) is operations infrastructure for regulated companies: admin panels and native workflows on your own data, plus an MCP server for governed AI-agent access. Its agent runs on your infrastructure.
+
+The agent runs on your infrastructure against your own database.
+
+## Framer
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/framer/
+Group: Builders / Sites
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Framer is a no-code website builder that offers designers the ability to create professional websites with full design freedom and integrated CMS features. It allows users to build custom sites without needing to touch code, making it suitable for both startups and larger enterprises.
+
+Sites run only on Framer hosting with no meaningful code export; content leaves as CSV.
+
+## Genii
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genii/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-05
+
+Intelligent Internet's personal assistant that lives in iMessage, launched 29 Jul 2026. You enter your phone number and a Genii contact appears. It remembers context, messages you first, connects Gmail, Calendar, Slack, GitHub and Drive, and works on its own cloud computer. It asks for consent before it sends, buys or posts anything. The local-first core is open source (Apache-2.0) and built on OpenClaw.
+
+The hosted product runs in II's cloud. The open-source core (Apache-2.0, v0.1, BYO OpenAI key, E2B sandbox) is for local development only and is not yet a production self-host.
+
+## Genspark AI Workspace
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genspark-ai/
+Group: Agents / Work
+Lock-in level: 3
+Code: Open
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Genspark is an all-in-one AI workspace built around Super Agent, an autonomous agent that plans multi-step tasks and runs them in a dedicated sandbox with a real browser and filesystem. It produces research, slides, docs, spreadsheets, images, video, code and sites, and supports reusable skills and connected apps.
+
+Files can be downloaded, but the workspace and its data stay vendor-hosted.
+
+## GitHub Copilot
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/github-copilot/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+GitHub's coding assistant for editors, the CLI and github.com: completions, chat, agent mode, code review and a cloud agent that turns assigned work into pull requests. Free includes 2,000 completions a month and limited chat and agent use; Pro is $10, Pro+ $39 and Max $100 per user per month. Chat, agents, CLI and code review draw on monthly GitHub AI Credits.
+
+Your code stays in plain Git, on GitHub or locally; switching assistants means uninstalling an extension. Move custom instructions (instructions.md / AGENTS.md) to the next tool.
+
+## Glide
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/glide/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Glide is a no-code app builder that transforms spreadsheets into beautiful, AI-powered applications without any coding required. It allows users to create custom apps quickly, automate workflows, and manage data seamlessly, making it ideal for businesses looking to streamline operations.
+
+No code export; you leave with spreadsheet-style CSV data only.
+
+## Google Antigravity
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/antigravity/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-05
+
+Google Antigravity is a developer tool designed to facilitate innovative app building with a focus on new methodologies. It aims to streamline the development process, making it easier and more efficient for developers to create applications.
+
+Local IDE working on your own repo, with a choice of several model providers.
+
+## Google Stitch
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/google-stitch/
+Group: Builders / UI-first
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-12-07
+
+Google Labs 'vibe design' canvas (Mar 2026 refresh): natural language + images + code → high-fidelity UI on an infinite canvas, with a design agent, DESIGN.md export, voice, MCP/SDK, and handoff into AI Studio / Antigravity. Design/prototype layer, not a full-stack builder.
+
+Designs export as code or to Figma, but Stitch holds no app data and there is nothing to run elsewhere.
+
+## Grok Bot
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-bot/
+Group: Agents / Computers
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-12-07
+
+SpaceXAI's (xAI) always-on AI teammates in their own app. Use them as personal bots or as agents for tasks: each Bot has its own cloud computer, signs into your tools and works across apps and inboxes 24/7, asking for approval before consequential actions. Run several Bots in parallel, message them from desktop or iOS, and teach them routines by showing them once. Cursor's cloud agents are now Grok Bots, so they also take on coding tasks for Grok Build. Integrated with the X platform. Available on SuperGrok and paid Grok Build plans with weekly Bot usage included, and generally available for Enterprise.
+
+Grok Bot runs in SpaceXAI's cloud on a dedicated hosted computer per user. As Cursor's former cloud agents, Bots also build and host apps for Grok Build; those apps' database and sign-in have no documented export. Routines and connections set up in Grok Bot stay with the vendor.
+
+Lock-in trap: The hosted-app trap. Grok Bots are Cursor's former cloud agents. When they build and host an app for Grok Build, the app runs on SpaceXAI's managed database, sign-in and hosting. Grok Build itself is level 1, but that score covers only code in your own repository. An app hosted by Grok Bots has no documented export. How to avoid it: Let Grok Bots write code into your own repository, and deploy it yourself.
+
+## Grok Build (formerly Cursor)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-build/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-07
+
+SpaceXAI's AI code editor, formerly Cursor (part of SpaceX since 14 August 2026). A desktop editor with coding agents, its own Tab autocomplete, codebase embeddings, multi-file edits and a choice of models from several providers. It also comes as an open-source (Apache 2.0) terminal agent for scripts, CI and other apps. Cursor's cloud agents are now Grok Bots, which take on longer tasks and can build and host web apps with optional managed Postgres.
+
+In the editor and the terminal agent your code stays in your own project and repository, so the exit is easy. Apps hosted by the cloud agents (now Grok Bots) are different: the docs do not describe exporting the managed database or moving hosting and sign-in elsewhere. The level here covers the local and repository route only.
+
+Lock-in trap: The hosted-app trap. In the editor your code stays in your own repository. That route is level 1, so leaving is easy. Ask its cloud agents, now Grok Bots, to build and host the app, and the app moves onto SpaceXAI's platform: managed database, sign-in and hosting. The docs describe no way to export that database or move the sign-in. On that route you are at level 4, not level 1. How to avoid it: Keep the code in your own repository and run the database and sign-in on services you own, even when an agent writes the code.
+
+## Hasura Cloud
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hasura/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+Instant GraphQL/REST over Postgres
+
+Open-source engine over your own Postgres; metadata is versionable config you keep.
+
+## Hello Haven
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hello-haven/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+A personal AI 'digital twin' for your life rather than your job. It builds a private memory graph of your preferences, people and routines, then acts for you by phone call, text, email, web or app: inbox triage, reminders, returns, restaurant bookings and Instacart orders. Available on iOS, Android and web. Raised $15M pre-seed led by Mayfield (Sep 2026).
+
+
+
+## Hermes Agent
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hermes-agent/
+Group: Bots / Assistants
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Open
+Checked: 2026-12-07
+
+Nous Research's open-source (MIT), self-hosted agent. It keeps persistent memory, creates its own skills, and runs subagents and scheduled automations. You can reach it from Telegram, Discord, Slack, WhatsApp, Signal, email or the CLI. Desktop apps exist for macOS, Windows and Linux. Bring any model provider or use Nous Portal credits; cloud hosting is optional.
+
+MIT-licensed and runs locally or in Docker/SSH/Modal sandboxes. Memories and skills persist on your side, and you can use any model provider. Nous Portal is optional.
+
+## Heroku
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heroku/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Salesforce's long-running platform-as-a-service: push code, it runs on dynos, with Heroku Postgres and Key-Value Store as add-ons.
+
+Your code is pushed from your own repository, so it can run elsewhere; Render, for one, publishes a migration guide from Heroku. Exporting Heroku Postgres was not checked in this pass.
+
+## HeyBossAI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heybossai/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Backend + DB builder for production apps
+
+Advertises code and database export, but is designed to keep apps hosted with it.
+
+## Hostinger AI Builder (formerly Horizons)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/horizons/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Hostinger Horizons is a no-code platform that allows entrepreneurs and creators to turn their ideas into functional web apps and websites by simply describing their vision to AI. It offers integrated hosting, domain, and email services, making it easy to launch projects with minimal technical skills.
+
+Source can be downloaded and the Supabase database dumped, but the product is designed around Hostinger hosting.
+
+## Hugging Face Spaces
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hf-spaces/
+Group: Hosting / AI stack
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+Gradio/Streamlit hosting
+
+Each Space is a git repo you own and can run anywhere.
+
+## ILLA Builder
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/illa/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-10-18
+
+ILLA Builder is an open-source (Apache-2.0) low-code builder for internal tools. The hosted ILLA Cloud was discontinued in November 2024, so it is self-host only (Docker, Kubernetes).
+
+Open source and self-hostable against your own database.
+
+## Imbue Sculptor
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/imbue-sculptor/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Sculptor is Imbue's open source desktop app (MIT) for running coding agents in parallel, each in its own git worktree. It runs on your computer, not Imbue's servers, and is free. By default it runs Claude Code on your own Claude plan; support for the Pi harness, which opens other model providers, is experimental. Imbue calls Sculptor an experimental research preview.
+
+Open source (MIT) desktop app that runs on your machine: your code stays in your own repos and model access is your own Claude plan, so leaving means closing the app. Support for other providers through the Pi harness is experimental and is not counted in the score.
+
+## Indie Kit
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/indie-kit/
+Group: Pro / Kits
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-10-18
+
+Indie Kit is an AI-powered Next.js 16 boilerplate designed for rapid development of SaaS, AI, and B2B applications. It provides a production-ready starter kit with built-in features like authentication, payments, and multi-tenancy, enabling developers to launch products quickly.
+
+A boilerplate you buy once and own outright: your repo, your database, your keys.
+
+## Jet Admin
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/jet-admin/
+Group: Builders / Internal
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Admin panels quickly
+
+Panels stay in Jet's format; self-hosting and your own database are supported.
+
+## Junie
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/junie/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+JetBrains' coding agent, available as Junie CLI in the terminal and inside JetBrains IDEs, built on the IntelliJ engine. It works with 10+ models through your own keys at provider rates, plus Junie Lite, a free model in every JetBrains account. Paid usage comes with JetBrains AI plans: AI Pro is $100 and AI Ultimate $300 per user per year.
+
+Works on local projects; nothing to export. Plans in .junie/plans are plain files you can commit. Keys are yours.
+
+## Kamatera
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kamatera/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Leave DigitalOcean for a per-resource cloud: you pick CPU, RAM and disk separately and pay hourly or monthly. Servers start at $4/month with 5 TB of traffic, in EU locations including Frankfurt, Amsterdam, Milan, Madrid and Stockholm.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Kilo Code
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kilo-code/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+MIT-licensed coding agent for VS Code, JetBrains, CLI, cloud and Slack, plus Kilo Desktop, a desktop app for code and data notebooks built on the same agent engine. 500+ models at provider cost / BYOK / local (Ollama, LM Studio); modes Code/Architect/Debug/Ask; parallel worktrees. ~27k GitHub stars; acquired by Anaconda. 5M+ claimed users.
+
+Open-source editor extension using your repo and your own model keys - no vendor to exit.
+
+## Kiro
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kiro/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+VS Code fork with AI hooks
+
+Local VS Code fork on your own repo; only the models are vendor-supplied.
+
+## Kliv
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/kliv/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-16
+
+Chat-based AI builder from Rational Ventures, Inc. that turns a description into a hosted web app with a database, sign-in, payments, AI agents, analytics and hosting built in; apps are React projects. Free includes up to 25 apps and free hosting; Pro is $19/month ($0 for 14 days, card needed) with custom domains and more builder usage; Max 5x is $49/month.
+
+Connect GitHub to keep the full source in your own repo (every AI change is committed, with two-way sync), or export the project as a standard React app. Export each table to CSV or JSON from the database admin. The backend runs on Kliv Cloud, so plan to rebuild the database and server functions elsewhere.
+
+## Komla
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/baton/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-07
+
+Komla (formerly Baton; getbaton.dev now redirects to komla.dev) is a free, open-source (MIT) desktop app for Mac, Windows and Linux that runs coding agents such as Claude Code, Codex CLI and OpenCode in parallel, each task in its own git worktree, locally or over SSH. It shows which agent needs you next, with visual diffs, pull requests, a Komla CLI and an MCP server. No account; your code stays on your machine.
+
+Local open-source (MIT) desktop app over standard git worktrees; code stays on your machine; bring your own agent CLIs; pull requests from the app. Nothing proprietary in the project format.
+
+## Langflow
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/langflow/
+Group: Hosting / AI stack
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Drag-drop LLM flows
+
+Open source, self-hostable, works with your own database and model keys.
+
+## Layerwise
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/layerwise/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Open
+Checked: 2026-11-16
+
+Desktop AI app builder (macOS, Windows, Linux) from Qing Wang, founder of Quotion, introduced on 10 November 2026. You chat with an agent that edits real files in a local workspace, preview the app on your computer, then publish it with a built-in database (SQLite on Cloudflare D1), email sign-in, file storage, email and analytics. Free is $0 with $5 in credits a month and can use your ChatGPT or Claude plan; Pro is $15/month; Business is $30/month.
+
+The source stays in a local workspace you can export as a ZIP or push to a connected GitHub repo. Export each database table to CSV or JSON from the database browser. The app uses a Cloudflare D1 (SQLite) binding and moving off Layerwise hosting is not documented, so plan to re-host and migrate data yourself.
+
+## Lindy
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lindy/
+Group: Agents / Work
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Lindy is an AI teammate for the whole company. It works in Slack, iMessage and email, connects to Gmail, Notion, HubSpot and 1,000+ tools (plus MCP), joins meetings, runs scheduled routines and saved skills, and keeps its memory in editable plain files. Plans start at $29.99 per user/month with a shared credit pool.
+
+Agents and their memory stay on Lindy; only tabular data comes out.
+
+## LlamaIndex Deploy
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/llamaindex-deploy/
+Group: Hosting / AI stack
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+LlamaAgents (successor to the deprecated llama_deploy) turns LlamaIndex agent workflows into services with the llamactl CLI: serve locally, deploy to LlamaCloud, or package a container for your own infrastructure.
+
+Open-source tooling you deploy on your own infrastructure with your own keys.
+
+## Lovable
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lovable/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-05
+
+Lovable is a chat-driven builder for full-stack web apps and websites. Projects can sync both ways with GitHub, GitLab or Bitbucket Cloud, and on paid plans anyone with edit access can download the codebase as a .zip from Git settings. Running apps and their data in your own AWS account or Azure subscription is a private preview for select Enterprise customers.
+
+Two-way Git sync with GitHub, GitLab or Bitbucket Cloud keeps the code in a repository you control, and paid plans can also download a .zip of the codebase from Git settings. Lovable Cloud schema changes are saved as Drizzle SQL migrations in the code, and the managed Postgres can be dumped. The Cloud data export includes your app's user accounts and their password hashes, so email and password users keep their passwords if restored into a Supabase project; sign-in provider settings are not part of it and must be set up again at the destination, and signed-in users need to sign in again. Sign in with Lovable (on by default on login pages Lovable builds on Lovable Cloud) is available only for apps on Lovable Cloud and runs on an OAuth client Lovable manages for the project, which you cannot replace with your own. Inference (not stated in the docs): app users who sign in only with Lovable would need another sign-in method when the app leaves Lovable Cloud. It can be turned off in More > Users > Settings > Lovable; users who signed up with it keep their accounts but need another sign-in method to get back in, and Business and Enterprise admins can block it for every project. Since Oct 16, 2026, apps on Lovable Cloud can also let users sign in with your own OpenID Connect provider, such as Auth0, Okta, Microsoft Entra ID or Keycloak, next to the other sign-in methods, on all plans; limits are one OIDC provider per project, Business and Enterprise workspaces must allow SAML SSO under App login methods, and it is not available on self-hosted backends. Since Oct 20, 2026, in a workspace where the built-in backend is disabled, workspace admins and owners can ask Lovable to create the app's backend as a Supabase project in your own linked Supabase organization, in the region you choose, and Supabase bills that project to your organization, not to Lovable; the app must have no backend yet, the region cannot be changed later, and where the built-in backend is available Lovable enables that instead. The docs describe the disabled built-in backend as a setting on some Enterprise workspaces that is not self-serve and is changed through the Lovable account team. App AI features run through Lovable's AI service. Running in your own AWS or Azure account is an Enterprise private preview only, so it does not change leaving options on other plans.    Since 30 Oct 2026 Lovable keeps project memory (shared by everyone who can edit that project) and personal memory (how you want Lovable to work with you across every project); both show as a plain-language summary in Memory settings, can be edited or disabled there, and do not travel with a code or database export when you leave. (SBOM 1 Nov 2026; memory and Publish dialog 30 Oct 2026; project import 29 Oct 2026). Since 3 Nov 2026 Lovable follows AGENTS.md and CLAUDE.md files in the project's subfolders. Since 4 Nov 2026, on paid plans, Lovable's background Dreaming process tidies project memory and may rewrite or remove AGENTS.md rules that no longer match the code or chat (rules you asked for stay as written); AGENTS.md edits show in chat and version history as 'Lovable tidied up its notes', the app code is not changed, and it uses no credits. Review AGENTS.md before export. On Enterprise plans only, Abandonment protection stops a project being marked abandoned or deleted for inactivity. (3 and 4 Nov 2026).
+
+Lock-in trap: Two defaults that hold you in. Sign in with Lovable is on by default on login pages built on Lovable Cloud. It only works on Lovable Cloud, so users who signed up that way will most likely need another sign-in method once the app leaves. (Our reading: the docs do not say this outright.) Your app's AI features run through Lovable's own AI service. Leaving means rewiring every AI call to a provider you pay for directly. How to avoid it: Turn off Sign in with Lovable before real users sign up (More > Users > Settings > Lovable), and plan where the app's AI will run after you leave.
+
+## Lowdefy
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lowdefy/
+Group: Builders / Apps
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+YAML→apps on static hosts
+
+Apps are plain YAML in your repo, deployable to any static or Node host.
+
+## Macaly
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/macaly/
+Group: Builders / Apps
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Builds websites and web apps from a prompt, with hosting, auth and a database included. Free keeps one app live on a macaly.app address; Starter is $10/month for one app on your own domain; Pro is $25/month with unlimited custom domains, GitHub and Macaly MCP access. ChatGPT, Claude or other agents can edit projects through Macaly Cloud.
+
+Download the code or push it to GitHub (Pro), then host it elsewhere; the Macaly database and auth would need replacing. Confirm a database export path with Macaly before relying on it.
+
+## Manus
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/manus/
+Group: Agents / Work
+Lock-in level: 3
+Code: Open
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Manus is a general AI agent that turns a prompt into finished work in its own environment: research, docs, slides, websites, apps, games and video. Manus 2.0 (Sep 2026) adds the Cascade harness, purchasable Cloud Computers, event-triggered Automations and the Manus Studio desktop app. In the desktop app, My Computer lets Manus read and edit files in local folders you authorize, and Computer Use lets it work with the files, browser and apps you approve on your own computer. Cue, a separate app for personal agents with their own email, phone number and wallet, is in early access and needs an invite code.
+
+You can download the full frontend and backend code at any time, or export it to a private GitHub repo that Manus keeps in two-way sync. App data stays in the Manus-managed MySQL database: the Manus docs show a browser to view, edit and delete records, but no export option, and Make a Copy copies the schema without the data. Lovable can import a Manus app (code plus database and users) into a Lovable project; Lovable's import guide has you send Manus a prompt in the project chat to export the tables. Passwords and sessions don't carry over, so your users must reset their passwords. Manus Flex, in beta, lets you run the agent with your own API key from a supported provider; the docs do not yet confirm which plans have it.
+
+## MarsX
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/marsx/
+Group: Builders / Apps
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+SaaS builder with AI, NoCode, High Code
+
+Mixed no-code/code platform without a documented full export path.
+
+## Meta Muse
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/meta-muse/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-05
+
+Meta's personal AI agent, launched in the US on 8 Sep 2026. You message it in the Muse app or in WhatsApp, and it acts across your connected apps: email, travel booking, forms, payments and shopping. It runs on a dedicated Muse Secure VM and is powered by Meta's Muse Spark model. There is a free tier plus Power ($20/month) and Maximum ($100/month) plans.
+
+
+
+## Momen
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/momen/
+Group: Builders / Apps
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+
+
+Apps and hosting stay with Momen; data comes out as tabular exports.
+
+## Neon
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/neon/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Doesn't apply
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Serverless Postgres that scales to zero, with instant branching; open source under Apache 2.0.
+
+Neon is Postgres, so data leaves with standard Postgres tools and the database can move to any Postgres host.
+
+## netcup
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netcup/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Leave DigitalOcean for a German budget host with VPS locations in Vienna, Nuremberg and Amsterdam. Plans include a traffic flat rate, snapshots, a remote console and an API, and you can mount your own ISO. Watch the contract: the best prices need a 12- or 24-month minimum term.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Netlify
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netlify/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Web hosting platform with Git-based deploys, deploy previews, functions and built-in storage, priced in monthly credits.
+
+Your code stays in your own repository and deploys from Git, so the front end can be hosted elsewhere. Netlify's built-in database and storage were not checked for export, so data is marked not checked.
+
+## Nhost
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nhost/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Hasura+Auth+Storage managed
+
+Backend stack is open source and self-hostable with a standard Postgres you can dump.
+
+## NocoBase
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nocobase/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-10-18
+
+OSS app platform
+
+Open-source platform you run yourself on your own Postgres.
+
+## Node-RED
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/node-red/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+Flow-based integrations/apps
+
+Open source, runs anywhere, flows are JSON files you keep.
+
+## Notion
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/notion/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Internal tool builder with vibe coding
+
+Pages and databases export as files, but anything built here stays here.
+
+## Observable Framework
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/observable/
+Group: Hosting / Data apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-10-18
+
+Code-driven notebooks→apps
+
+Projects are code in your repo that build to static sites you host anywhere.
+
+## Onlook
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/onlook/
+Group: Builders / UI-first
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+Open-source (Apache-2.0) visual editor billed as 'Cursor for designers': Figma-like canvas that maps 1:1 to React/Next.js + Tailwind source. Self-host free from GitHub (onlook-dev/onlook); hosted cloud in early access. Code is the source of truth; export/GitHub/custom domain.
+
+Open-source visual editor that edits your local Next.js codebase directly, with your own keys.
+
+## Open WebUI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/open-webui/
+Group: Hosting / AI stack
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+Self-host chat/app UI
+
+Open source, self-hosted, and points at whichever models you configure.
+
+## OpenAI Codex
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-codex/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-09-26
+
+OpenAI's agentic coding agent across ChatGPT, IDE extension, CLI, and a macOS Codex app. Cloud sandboxes, parallel worktrees, Skills, scheduled automations, and PR review. Bundled with ChatGPT Plus/Pro/Business/Enterprise/Edu; not a visual app builder.
+
+Works on your own repository and infrastructure, but is tied to OpenAI models.
+
+## OpenAI Dots
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-dots/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-05
+
+OpenAI's always-on personal agents in ChatGPT, launched 29 Sep 2026 and powered by GPT-6 Astra. Each dot has its own cloud computer and browser, connects to 4,000+ apps through plugins, and keeps working toward your goals in the background. You reach it in ChatGPT, Slack or Teams. Rolling out to Pro, Business Premium and Enterprise plans in eligible markets.
+
+
+
+## OpenClaw
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openclaw/
+Group: Bots / Assistants
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+Open-source (MIT) personal agent that runs on your own Mac, Windows or Linux machine. You talk to it from WhatsApp, Telegram, Slack, iMessage and about 25 other chat channels, and it handles your inbox, calendar, browser, files and shell. It has persistent memory, supports community skills, and works with hosted or local models. The non-profit OpenClaw Foundation stewards it, and there is no paid tier.
+
+MIT-licensed with no hosted tier. State, memory and skills live on your machine, and you bring any hosted, subscription or local model.
+
+## OpenCode
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/opencode/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Open-source coding agent for the terminal, a desktop app or an IDE extension. It connects to 75+ model providers through Models.dev, including local models, and you can sign in with an existing GitHub Copilot or ChatGPT Plus/Pro account. Free models are included; OpenCode Zen is an optional paid set of tested models. OpenCode states it does not store your code or context.
+
+Works directly on your local repo; nothing to export. Model keys and subscriptions are yours and move with you.
+
+## OpenHands (All Hands AI)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/allhands-ai/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+OpenHands, from All Hands AI, is an open-source, model-agnostic platform for cloud coding agents. Agents take engineering tasks end to end and open pull requests; workflows can be triggered from GitHub, Slack, Jira or Linear. Run it locally, self-host it, or use the managed cloud, with closed models or open weights.
+
+Open-source agent you run yourself against your own repo, with your own model keys.
+
+## Oracle Cloud Free Tier
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/oracle-cloud-free-tier/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+A free place to land small workloads when you leave DigitalOcean. Always Free gives you Arm VMs with 2 OCPUs and 12 GB RAM in total, two small AMD VMs, 200 GB of block storage and 10 TB of outbound data a month. Oracle can reclaim idle free instances, so keep real workloads on a paid tier.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## OVHcloud VPS
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/ovhcloud-vps/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Leave DigitalOcean for a European-owned VPS with unlimited traffic and a daily backup in the base price. The entry VPS-1 has 2 vCores, 4 GB RAM and 40 GB NVMe from about $4.54/month. It runs standard Linux, so moving in or out is a plain server-to-server copy.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Panel (HoloViz)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/panel/
+Group: Hosting / Data apps
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-10-18
+
+Python dashboards & apps
+
+Open-source Python library: your code, your host, your data.
+
+## PearAI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pearai/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Open-source AI code editor (Continue/Roo/Cline lineage) with PearAI Router to pick top coding models under one sub, plus PearAI Agent. Creator/Login/Launch modules marked Coming Soon (Netlify launch). Positioned for makers who want contextual AI without juggling Copilot+Claude+ChatGPT.
+
+Open-source AI code editor (VS Code fork + Continue-based submodule); local codebase; PearAI Router for multi-model; Launch powered by Netlify (coming soon).
+
+## Perplexity Computer
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/perplexity-computer/
+Group: Agents / Work
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-10-05
+
+Perplexity's general-purpose digital worker. It breaks a goal into subtasks and runs them with parallel subagents across web research, browser automation, code, documents and connected tools, including long-running and recurring workflows. It orchestrates multiple frontier models. Available to Perplexity Pro and Max subscribers on desktop, mobile, Slack and Microsoft 365.
+
+
+
+## Pi
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pi-coding-agent/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+Minimal, extensible open-source (MIT) terminal coding agent and agent harness, written by Mario Zechner and acquired on 8 April 2026 by Earendil Inc., a public benefit corporation founded by Armin Ronacher and Colin Daymond Hanna. Customise it with extensions, skills, prompt templates, themes and shareable Pi packages; use it interactively, in print or JSON mode, over RPC or through its TypeScript SDK. Pi 1.0 shipped on 1 October 2026. Connect a subscription or API key for a built-in provider.
+
+Works on local files with your own model accounts; MIT-licensed, so nothing to export. The repo moved from github.com/badlogic/pi-mono to github.com/earendil-works/pi.
+
+## Plasmic
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/plasmic/
+Group: Builders / UI-first
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Visual → code bridge; data connectors
+
+Generates code into your repo and works with your own backend and hosting.
+
+## Poke
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/poke/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Poke, by The Interaction Company of California, is a proactive AI assistant you text in Apple Messages, WhatsApp, Telegram or RCS. It manages email, calendar and reminders, searches the web, and extends through integrations. Available worldwide. In Jun 2026 Apple approved it as the first AI agent on Messages for Business.
+
+
+
+## Polymet
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/polymet/
+Group: Builders / UI-first
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+AI product designer for pages, components, and prototypes with visual + code editors, design-system import, Figma import/export, GitHub/npm/Storybook workflow hooks, and shareable live demos. Enterprise security positioning. Flagged NEW on bestaibuilder.org.
+
+AI product designer with Figma import/export, GitHub + npm/Storybook integration, visual + code editors; outputs production frontend code.
+
+## Pory
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pory/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Pory is a no-code platform that enables users to create custom portals and applications leveraging Airtable as a backend. It is designed for businesses looking to manage records with external users without directly granting access to Airtable, making it ideal for various use cases such as community management and internal tools.
+
+Portals stay on Pory; only underlying records export.
+
+## Qoder
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/qoder/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Handles large codebases, builds docs
+
+Works on your local repo; only the model service is vendor-run.
+
+## Railway
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/railway/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Usage-priced cloud for apps, databases and sandboxes, billed by the second.
+
+Services run your own code, so the app can be hosted elsewhere. Exporting Railway databases was not checked in this pass.
+
+## Readdy
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/readdy/
+Group: Builders / Sites
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+AI website builder: prompt / template / screenshot / URL → editable site with one-click hosting, domains, SEO/GEO, memberships, Stripe/Shopify, and form submissions stored in Supabase. Claims code export + white-label for agencies. Free build; paid for custom domain and advanced features.
+
+Site code export claimed; form data stored in Supabase (helps leaveability); default hosting/domain on Readdy until DNS re-pointed.
+
+## Reason
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reason-machines/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-07
+
+Coding agent from Reason Machines (backed by Y Combinator, F26) that runs your repositories, tools and computers, on your machine or on its cloud computers, from the web, desktop app, CLI, API, ACP editors or MCP. Pro is $50 a month per person with the frontier Reason model, bring-your-own models, cloud computers and weekly AI and Cloud usage; Max is $200 a month per person; Enterprise is custom. Eligible new customers can start Pro with a 3-day free trial.
+
+Reason works in your own repositories and can use your own provider accounts, so code and model access stay yours; leaving means disconnecting repos and provider accounts.
+
+## Reflex (Pynecone)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reflex/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Reflex is a full-stack web framework that allows developers to build production-ready web applications entirely in Python, transforming Python code into React-based frontends while managing backend logic and deployment.
+
+Open-source Python framework: normal repo, your own database and hosting.
+
+## Remy
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/remy/
+Group: Pro / Cloud
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+AI coding agent from Corepass, Inc. (Menlo Park, California) for desktop (macOS, Windows, Linux), the CLI and the cloud. It writes the change, runs the relevant tests, type checks or build, and reports what it did not verify; cloud tasks keep running with your laptop closed and deliver pull requests. Choose a model or let Dynamic pick one. Free is $0; Pro is $15/month with 10x more usage and cloud agents; Max is $99/month.
+
+Local tasks work in your own project directory and cloud tasks deliver pull requests to your GitHub repo, so the code stays yours; leaving means uninstalling.
+
+## Render
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/render/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Cloud platform for web services, static sites, background workers, Postgres and key-value stores, deployed from Git.
+
+Your code stays in your repository and runs as an ordinary web service, so it can be hosted elsewhere. Exporting Render Postgres was not checked in this pass.
+
+## Replit
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/replit-agent/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Open
+Checked: 2026-10-31
+
+Replit is a browser-based platform where Replit Agent builds and deploys web apps from natural language prompts. In October 2026 Replit's CEO said OpenAI is now its preferred partner powering Agent, and that users can still choose Anthropic and other supported models (VENDOR CLAIM). On Core and Pro plans you can pick the model in Power or Max Mode; Free Mode always uses automatic model routing.
+
+Code can be exported to GitHub and the built-in Postgres dumped, but deployments and the workspace live on Replit. Lovable can import a Replit app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your database records separately from Replit first.
+
+## Retool
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/retool/
+Group: Builders / Internal
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Retool is a low-code platform designed for developers to build internal web and mobile applications quickly using a drag-and-drop interface combined with JavaScript and SQL capabilities. It integrates AI features for app generation and automations, making it suitable for technical teams needing robust internal tools.
+
+Apps export as Retool-only JSON, but the enterprise build can be self-hosted and all data stays in your own databases.
+
+## Rey
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rey/
+Group: Builders / Mobile
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Open-beta visual mobile builder with AI copilot: drag-and-drop canvas, action blocks, built-in DB or Google Sheets/Airtable, preview on real devices, publish to App Store, Play Store, and web. Starter $20/mo (5k MAU) / Grow $42/mo after 14-day trial.
+
+Visual mobile builder with a built-in database (no external service) and user accounts; publish to the App Store, Google Play and the web. No source-code or data export is documented.
+
+## Rocket.new
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rocket-new/
+Group: Builders / Apps
+Lock-in level: 3
+Code: Open
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+India-based 'vibe solutioning' builder: research (Solve) → production Next.js/Flutter app (Build) → competitor intel. First-class Supabase Postgres/auth/storage, Stripe, GitHub 2-way sync, Netlify staging+production. Raised $15M (Salesforce Ventures, Accel) Aug 2026; ~400k users / $4.5M ARR claimed since Jun beta.
+
+Source download is offered, yet the runtime, data and AI remain on Rocket's platform.
+
+## Rork
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rork/
+Group: Builders / Mobile
+Lock-in level: 3
+Code: Open
+Data: Closed
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Rork is an AI-powered platform that allows users to create mobile apps in minutes by simply providing a description. It leverages Expo and React Native to build production-ready applications quickly and efficiently.
+
+Produces a React Native/Expo project you can push to GitHub and build yourself; no vendor data layer to rescue.
+
+## Rosebud AI
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rosebud-ai/
+Group: Builders / Apps
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Game-focused vibe coding
+
+Games run inside Rosebud's player with no project export.
+
+## Sai (Simular)
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/simular-sai/
+Group: Agents / Computers
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Simular's computer-use agent, marketed as a 'robosecretary'. It runs a private cloud VM or your own Mac or Windows device by clicking and typing through browsers, desktop apps, files and terminals. It reruns tasks you teach it on a schedule and pings you on iMessage, SMS or Telegram when it needs approval. There is an enterprise tier.
+
+
+
+## Saltcorn
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/saltcorn/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+OSS Postgres-native builder
+
+Open source and Postgres-native: everything runs on your own server.
+
+## Shinyapps.io
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/shinyapps/
+Group: Hosting / Data apps
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+R/Python UIs hosting
+
+Your R/Python app code is a normal repo you can host elsewhere.
+
+## Softr
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/softr/
+Group: Builders / Internal
+Lock-in level: 4
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Softr is a no-code platform that enables users to build web-based business apps, client portals, and internal tools using existing data sources like Airtable and Google Sheets. It features a visual, block-based editor and AI app generator, allowing non-technical teams to create functional applications quickly.
+
+No code output - Softr is a front-end over your Airtable or Postgres data, which is what you can actually take with you.
+
+## Solid
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/solid/
+Group: Agents / Computers
+Lock-in level: 3
+Code: Open
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Solid now leads with AI agents that have their own computers, accounts and budgets, and can build and run your app. Its web app builder still makes full-stack apps from a prompt; the code is yours and can be exported as a ZIP, connected to GitHub and deployed elsewhere. Paid plans are Mini $20 / month, Basic $40 / month, Pro $160 / month and Max $640 / month, each with monthly credits, and you can start with a trial.
+
+You keep the source code: ask Solid for a ZIP export, connect it to GitHub, or deploy it elsewhere. Solid says a source-code export does not by itself transfer live data, credentials or deployment settings, so plan to move the database and secrets yourself.
+
+## Spacefast
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/spacefast/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+Hosting from Automattic Inc. (the company behind WordPress.com) for what your AI makes: ask Claude, ChatGPT, Cursor or any MCP client to publish a page, site or app, or use the CLI or drag-and-drop, and get a live link. Each Space gets versions with rollback, private sharing, comments, a MySQL database, file uploads and stats; supported projects are Next.js, TanStack Start, Astro and PHP. Personal is $0 with $1 of usage a month; Go is $5/month; Pro is $15/month.
+
+You publish your own files and code, so the source stays with you; Next.js, TanStack Start, Astro and PHP projects can be hosted elsewhere, while code written for the Zero runtime needs porting. Export every declared table with `sf db export` (one JSON file) or use the dashboard's single-use SQL console. Sign-in uses WordPress.com accounts.
+
+## Steercode
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/steercode/
+Group: Builders / Mobile
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Mobile app that builds mobile apps from text or voice prompts. Handles full stack with Expo sharing for instant deployment.
+
+Expo project download is claimed; hosting and data stay with the vendor.
+
+## Streamlit Cloud
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/streamlit/
+Group: Hosting / Data apps
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Deploy Python apps fast
+
+Apps are plain Python in your repo and can be self-hosted at any time.
+
+## Subframe
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/subframe/
+Group: Builders / UI-first
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+Design tool whose canvas material is HTML/React from your codebase, plus an in-product agent that works with your Claude Code or Codex subscription (MCP to Cursor/Gemini). Visual inspect/edit against localhost, capture browser elements to canvas, open PRs. Free (1 project) / Pro $20/editor/mo.
+
+Design tool + agent that reads/writes your local React/HTML codebase; code stays on machine. Design canvas lives in Subframe cloud.
+
+## Supabase
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/supabase/
+Group: Hosting / Backends
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Open-source backend on Postgres: database, sign-in, auto-generated APIs, realtime, storage and edge functions, hosted or self-hosted.
+
+The database is standard Postgres. Supabase documents moving a platform project to self-hosted with supabase db dump (roles, schema and data). Its guide does not cover moving storage objects or redeploying edge functions.
+
+## Superblocks
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/superblocks/
+Group: Builders / Internal
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Workflows + apps
+
+Apps stay in Superblocks' format, but the agent and your data can run on-prem.
+
+## T3 Code
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/t3-code/
+Group: Pro / Parallel
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-16
+
+Open-source (MIT) control plane for coding agents from T3 Tools Inc. It drives the agents already set up on your computer (Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi and any ACP agent) from one desktop, web and phone interface, with a worktree per thread and built-in diff review, commit, push and pull requests. T3 Code is free and does not resell tokens; you bring your own subscriptions.
+
+Runs on your machine against your local repos and your own agent subscriptions; MIT-licensed, so you can fork or self-host it. Nothing to export.
+
+## TeleportHQ
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/teleporthq/
+Group: Builders / UI-first
+Lock-in level: 3
+Code: Open
+Data: Closed
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Design→code exporter
+
+Exports static/React code you can host anywhere; no backend to migrate.
+
+## Tempo
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tempo/
+Group: Builders / UI-first
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Tempo is a desktop AI IDE for whole product teams: designers, PMs and engineers work on the real codebase while agents turn feedback, issues and specs into reviewed pull requests. Runs on macOS, Windows and Linux.
+
+React code syncs to GitHub and deploys anywhere; Supabase-backed data is dumpable. Models are chosen for you.
+
+## Tidewave
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tidewave/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-20
+
+Embedded coding agent for Phoenix & Rails
+
+Runs inside your own Phoenix/Rails app and repo, with a choice of models.
+
+## ToolJet
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tooljet/
+Group: Builders / Internal
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+OSS app builder; many plugins
+
+Open source, self-hostable, and pointed at your own datasources.
+
+## Toyo
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/toyo/
+Group: Bots / Assistants
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+AI executive assistant for founders and small teams. It works through messages and voice calls and connects to your email, calendar, Slack and other tools you authorize. It handles inbox triage, scheduling, meeting prep, follow-ups, research and recurring work as a managed service, so there is no agent infrastructure for you to run.
+
+
+
+## TRAE
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/trae/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+AI coding environment from ByteDance. In October 2026 TraeCode and TraeWork were merged into one TRAE app with an Agent mode and an IDE mode, on desktop, web and mobile. Plans are Free ($0, Auto mode only, limited usage), Pro $20 per month ($20 usage / month, up to 10 concurrent cloud tasks), Pro+ $60 ($60 usage / month, up to 15) and Ultra $200 ($200 usage / month, up to 20, model early access).
+
+Local files and Git; VS Code-compatible settings move to VS Code, Cursor or Zed.
+
+## UI Bakery
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/ui-bakery/
+Group: Builders / Internal
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+UI Bakery is a low-code platform designed for building internal tools, admin panels, and business applications using a drag-and-drop interface and AI-powered application generation.
+
+Apps stay in UI Bakery's format; self-hosting and your own database are supported.
+
+## UpCloud
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/upcloud/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Leave DigitalOcean for a Finnish cloud that does not charge for outbound data. Entry plans start at €3/month and the faster MaxIOPS plans at €5/month, with fixed monthly prices. All plans include zero-cost egress under a fair transfer policy; prices exclude local taxes.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## v0 by Vercel
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel-v0/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-01
+
+v0 is an AI-powered full-stack web app builder that converts natural language prompts and designs into production-ready React/Next.js + Tailwind code, along with backend wiring and one-click deployment on Vercel.
+
+Generated code pushes to GitHub and runs on any host. App data lives in a database you connect through the Vercel Marketplace: Neon or Supabase Postgres, or Upstash and Vercel Blob. Adding one sets up an account on that provider for you and adds the connection details to your project, so your data sits in standard Postgres you can export with the provider's tools. In the Vercel dashboard, owners can also run SQL on Neon and Supabase databases and copy the results as CSV or JSON. v0 uses its own models by default. ChatGPT Plus and Pro subscribers can bill eligible responses from three supported OpenAI models to their ChatGPT plan, but a v0 credit balance is still required (v0.app/docs/chatgpt), and Enterprise teams can add other models from AI Gateway to the model picker. Lovable can import a v0 app (code plus database and users) into a Lovable project. Passwords and sessions don't carry over, so your users must reset their passwords. Export your tables from the connected database provider first.
+
+## Vellum
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vellum/
+Group: Bots / Assistants
+Lock-in level: 1
+Code: Open
+Data: Not checked
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+Vellum is now an open-source personal AI assistant with long-term memory, after a pivot from agent-workflow tooling in May 2026. It runs locally on macOS or Linux, or in an isolated Vellum Cloud container. It acts across Google Workspace, Slack, Notion and your filesystem, and you can reach it from Mac, iOS, Android, web, Telegram, Slack and email. You can switch models (OpenAI, Anthropic, Gemini, Ollama). Free to run locally; Cloud plans start at $30/month.
+
+MIT-licensed (vellum-ai/vellum-assistant). Runs locally by default, with memory and the credentials vault on your machine. Models can be switched, including open weights via Ollama. Vellum Cloud is optional.
+
+## Vercel
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-12-11
+
+Git-based hosting platform from the makers of Next.js: import a repository and it builds and deploys every push, with serverless compute and a global network.
+
+Your code stays in your own repository. Next.js documents that a single next start server, or a Docker container, supports every Next.js feature, so the app can run elsewhere. Data lives in whichever database you connect, so its exit depends on that service.
+
+## Vibe Studio
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vibe-studio/
+Group: Builders / Mobile
+Lock-in level: 2
+Code: Open
+Data: Closed
+Hosting: Open
+AI: Open
+Checked: 2026-11-02
+
+Walturn's AI Flutter IDE: natural-language → production Flutter apps for web, iOS, and Android with live multi-device preview, Developer Mode editor, Firebase integration, APK download, and GitHub export. Free tier (1 sponsored iteration/day); Pro ~$20/mo; Ultra ~$50/mo with store deployment pipeline.
+
+Claims full source download + GitHub repo access + APK; Firebase backend may remain for hosted path; Flutter-locked output.
+
+## VibeCode
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vibecodeapp/
+Group: Builders / Mobile
+Lock-in level: 4
+Code: Open
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+VibeCode is an AI-powered app development platform that allows users to create apps without extensive coding knowledge. It offers features for integrating payment systems and back-end services, making it suitable for both personal and professional app development.
+
+Project download is advertised; data and hosting remain vendor-side.
+
+## Vultr
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vultr/
+Group: Hosting / Servers
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+A developer cloud with a product range similar to DigitalOcean: hourly-billed VMs, Kubernetes, managed databases and object storage. Cloud Compute starts at $5/month on the official product page. Servers run standard Linux, so moving in or out is a plain server-to-server copy.
+
+Root access on standard Linux: move with rsync or a DB dump to any other VPS.
+
+## Wappler
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wappler/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-10-18
+
+Pro visual dev for web
+
+Generates standard code on your machine that you deploy to your own servers.
+
+## Warp
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/warp/
+Group: Pro / Terminal
+Lock-in level: 1
+Code: Open
+Data: Doesn't apply
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Terminal agent with slash commands
+
+A local terminal working on your own machine, with switchable models.
+
+## Webstudio
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/webstudio/
+Group: Builders / Sites
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Modern visual builder with data
+
+Open-source builder: sites can be exported and self-hosted.
+
+## WeWeb
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/weweb/
+Group: Builders / Apps
+Lock-in level: 2
+Code: Open
+Data: Open
+Hosting: Open
+AI: Closed
+Checked: 2026-11-02
+
+Visual web apps with Supabase plugin
+
+Paid plans allow exporting and self-hosting the built app, and all data lives in your own backend.
+
+## Windmill
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/windmill/
+Group: Hosting / Platforms
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-10-18
+
+Windmill is an open-source developer platform and workflow engine that transforms scripts in Python, TypeScript, Go, PHP, Bash, SQL, and more into production-ready internal tools with auto-generated UIs, APIs, and scheduled workflows. It provides code-first workflow orchestration with low-code composition for building data pipelines and automation at scale.
+
+Open source and self-hostable; scripts live in git and run on your own Postgres.
+
+## Wized
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wized-webflow/
+Group: Builders / Sites
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+Wized is a visual/low-code JavaScript framework that integrates with Webflow, enabling users to transform static sites into dynamic web applications with client-side logic and API interactions. It caters to Webflow designers and no-code builders who require app-like functionalities without extensive coding.
+
+Logic layer bound to Webflow's runtime with no standalone export.
+
+## Xano
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/xano/
+Group: Hosting / Backends
+Lock-in level: 3
+Code: Closed
+Data: Open
+Hosting: Closed
+AI: Doesn't apply
+Checked: 2026-11-02
+
+No-code backend on Postgres
+
+Backend logic is not portable, but the Postgres data can be dumped.
+
+## YouWare
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/youware/
+Group: Builders / Apps
+Lock-in level: 5
+Code: Closed
+Data: Closed
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+YouWare is an AI coding platform that simplifies app and website creation through a conversational interface with AI. It enables full-stack code generation and deployment with minimal setup, aimed at users who want to transform their ideas into projects effortlessly.
+
+Hosted AI app builder with no documented code or data export.
+
+## Zed
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zed/
+Group: Pro / Editors
+Lock-in level: 1
+Code: Open
+Data: Open
+Hosting: Open
+AI: Doesn't apply
+Checked: 2026-11-02
+
+Open-source code editor with built-in AI and multiplayer collaboration. Personal is free with unlimited use of your own API keys or external agents such as Claude Agent and Codex CLI. Pro is $10/month with unlimited edit predictions and $5 of hosted tokens, then hosted usage at API list price plus 10%. Business is $30 per seat per month.
+
+Edits local files with no project format; settings are JSON files. Use your own keys to avoid hosted-model billing.
+
+## Zo Computer
+https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zo-computer/
+Group: Agents / Computers
+Lock-in level: 4
+Code: Closed
+Data: Not checked
+Hosting: Closed
+AI: Closed
+Checked: 2026-11-02
+
+A personal cloud computer with built-in AI: an always-on Linux workspace with files, a terminal, browser automation, app integrations, scheduled agents, and hosting for sites, APIs and services. Includes 100GB of storage. There is a 14-day free trial, and paid plans cost $18, $64 or $200 a month with AI credits included.
+
+

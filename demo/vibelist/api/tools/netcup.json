@@ -1,0 +1,34 @@
+{
+ "name": "netcup",
+ "slug": "netcup",
+ "url": "https://www.netcup.com/en/server/vps",
+ "group": "hosting",
+ "sub": "servers",
+ "pitch": "Leave DigitalOcean for a German budget host with VPS locations in Vienna, Nuremberg and Amsterdam. Plans include a traffic flat rate, snapshots, a remote console and an API, and you can mount your own ISO. Watch the contract: the best prices need a 12- or 24-month minimum term.",
+ "pros": [],
+ "cons": [],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Root access on standard Linux: move with rsync or a DB dump to any other VPS.",
+ "sources": [
+  "https://www.netcup.com/en/server/vps"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "eu"
+ ],
+ "labels": [
+  "EU"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netcup/"
+}

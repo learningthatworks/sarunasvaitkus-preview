@@ -1,0 +1,37 @@
+{
+ "name": "CatDoes",
+ "slug": "catdoes",
+ "url": "https://catdoes.com",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Autonomous cloud agent that builds native mobile (React Native / Expo) and web (Vite or Next.js) from a prompt, then prepares App Store / Play / web publish. CatDoes Cloud BaaS (db, auth, storage, edge functions). Code export + GitHub on Plus+. Free plan with 25 credits; paid from $20/mo.",
+ "pros": [
+  "Native iOS/Android path (Expo) plus web — rarer than web-only vibe builders; complements Rork/a0.dev/FlutterFlow; Agent has its own cloud computer: install, test, self-fix; QR preview on device; Can turn an existing Lovable/Shopify/WordPress URL into a mobile app; You can edit files and export the codebase (Plus+)"
+ ],
+ "cons": [
+  "GitHub import/export gated to Plus and above; CatDoes Cloud is a proprietary BaaS (Supabase-shaped copy, not confirmed BYO Supabase); Younger brand; store-publish quality still needs human App Store review; Credit model; autonomous runs can be spendy if the agent loops"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Official site claims full codebase export anytime; web targets Vite or Next.js; mobile React Native Expo. Prior exit_notes saying no export appear outdated — verify depth before trusting leave score.",
+ "sources": [],
+ "checked": "2026-10-20",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/catdoes/"
+}

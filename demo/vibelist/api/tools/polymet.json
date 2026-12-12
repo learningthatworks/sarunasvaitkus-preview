@@ -1,0 +1,39 @@
+{
+ "name": "Polymet",
+ "slug": "polymet",
+ "url": "https://polymet.ai/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "AI product designer for pages, components, and prototypes with visual + code editors, design-system import, Figma import/export, GitHub/npm/Storybook workflow hooks, and shareable live demos. Enterprise security positioning. Flagged NEW on bestaibuilder.org.",
+ "pros": [
+  "Design-to-code with team collab and Figma round-trip; Fits designer-first catalog gap next to Stitch / Onlook / Subframe / Figma Make; Storybook + GitHub/npm integration story for real design systems; Live product site + academy docs"
+ ],
+ "cons": [
+  "Frontend/UI focus — not deployable full-stack app builder; Pricing/export depth less transparent than Subframe on the homepage; Overlaps heavily with Subframe/Onlook — pick one designer-first add carefully; Enterprise pitch may be heavy for indie ICP"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "AI product designer with Figma import/export, GitHub + npm/Storybook integration, visual + code editors; outputs production frontend code.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "design-system",
+  "figma",
+  "github"
+ ],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/polymet/"
+}

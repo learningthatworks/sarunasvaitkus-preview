@@ -1,0 +1,40 @@
+{
+ "name": "Subframe",
+ "slug": "subframe",
+ "url": "https://www.subframe.com/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Design tool whose canvas material is HTML/React from your codebase, plus an in-product agent that works with your Claude Code or Codex subscription (MCP to Cursor/Gemini). Visual inspect/edit against localhost, capture browser elements to canvas, open PRs. Free (1 project) / Pro $20/editor/mo.",
+ "pros": [
+  "Design and implement in the same React codebase — no Figma→code translation tax; BYO Claude Code/Codex; codebase stays on your machine; Strong peer to Onlook/Stitch/Figma Make with agent+canvas story; Deterministic component/design-system path (Radix/headless docs)"
+ ],
+ "cons": [
+  "Frontend/design-system focused — not full-stack BaaS builder; Pro AI credits when not using your own agent subscription; Canvas cloud sync vs local code may confuse leaveability for teams; Was only an honorable mention in weekly — still overlapping Onlook"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/SubframeApp",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Design tool + agent that reads/writes your local React/HTML codebase; code stays on machine. Design canvas lives in Subframe cloud.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "design-system",
+  "mcp",
+  "native-mobile"
+ ],
+ "labels": [
+  "Your AI key",
+  "Native mobile",
+  "MCP"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/subframe/"
+}

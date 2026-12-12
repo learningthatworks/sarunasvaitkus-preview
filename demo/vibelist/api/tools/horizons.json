@@ -1,0 +1,49 @@
+{
+ "name": "Hostinger AI Builder (formerly Horizons)",
+ "slug": "horizons",
+ "url": "https://www.hostinger.com/ai-builder",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Hostinger Horizons is a no-code platform that allows entrepreneurs and creators to turn their ideas into functional web apps and websites by simply describing their vision to AI. It offers integrated hosting, domain, and email services, making it easy to launch projects with minimal technical skills.",
+ "pros": [
+  "No coding required, making it accessible for non-technical users.",
+  "Built-in hosting, domain, and email services streamline the launch process.",
+  "Utilizes the latest AI models for high-quality code and design.",
+  "Supports third-party integrations, including payment processing and user management.",
+  "Offers a variety of templates and customization options to kickstart projects."
+ ],
+ "cons": [
+  "Limited to the features and capabilities defined by the AI, potentially restricting flexibility.",
+  "Dependency on AI for generating code and design may not suit all users.",
+  "Pricing may increase significantly with additional features and AI credits.",
+  "The platform may not cater to very complex app development needs.",
+  "Some users may prefer more control over the coding process than a no-code solution provides."
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.hostinger.com/og-image.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Source can be downloaded and the Supabase database dumped, but the product is designed around Hostinger hosting.",
+ "sources": [
+  "https://www.hostinger.com/blog/hostinger-horizons-supabase/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "payments"
+ ],
+ "labels": [
+  "Supabase"
+ ],
+ "label_sources": {
+  "Supabase": "https://www.hostinger.com/blog/hostinger-horizons-supabase/"
+ },
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/horizons/"
+}

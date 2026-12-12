@@ -1,0 +1,49 @@
+{
+ "name": "Pi",
+ "slug": "pi-coding-agent",
+ "url": "https://pi.dev/",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "Minimal, extensible open-source (MIT) terminal coding agent and agent harness, written by Mario Zechner and acquired on 8 April 2026 by Earendil Inc., a public benefit corporation founded by Armin Ronacher and Colin Daymond Hanna. Customise it with extensions, skills, prompt templates, themes and shareable Pi packages; use it interactively, in print or JSON mode, over RPC or through its TypeScript SDK. Pi 1.0 shipped on 1 October 2026. Connect a subscription or API key for a built-in provider.",
+ "pros": [
+  "MIT licence and very active repo (last push 15 Nov 2026)",
+  "Unified multi-provider LLM API; sign in with a subscription or an API key",
+  "Supports skills and AGENTS.md files",
+  "Extensions and Pi packages share through npm or git"
+ ],
+ "cons": [
+  "Skips sub-agents and plan mode by design; add them through packages",
+  "Terminal-first, so it suits developers more than non-coders",
+  "New issues and PRs from new contributors are auto-closed by default and reviewed daily by maintainers"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/earendil-works/pi",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works on local files with your own model accounts; MIT-licensed, so nothing to export. The repo moved from github.com/badlogic/pi-mono to github.com/earendil-works/pi.",
+ "sources": [
+  "https://earendil.com/posts/announcing-pi-and-lefos/",
+  "https://earendil.com/posts/pi-durable/",
+  "https://github.com/earendil-works/pi",
+  "https://pi.dev/"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pi-coding-agent/"
+}

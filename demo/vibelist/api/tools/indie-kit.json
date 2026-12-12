@@ -1,0 +1,42 @@
+{
+ "name": "Indie Kit",
+ "slug": "indie-kit",
+ "url": "https://indiekit.pro/",
+ "group": "pro",
+ "sub": "kit",
+ "pitch": "Indie Kit is an AI-powered Next.js 16 boilerplate designed for rapid development of SaaS, AI, and B2B applications. It provides a production-ready starter kit with built-in features like authentication, payments, and multi-tenancy, enabling developers to launch products quickly.",
+ "pros": [
+  "AI-optimized codebase with Cursor AI setup for faster feature generation; complete authentication system ready in minutes with social login and user management; multi-tenancy support for B2B SaaS with granular permissions; built-in payment integrations with Stripe and Lemon Squeezy; extensive library of 600+ UI components and responsive email templates; super admin tools for user and plan management; lifetime updates and 1-1 founder mentorship included."
+ ],
+ "cons": [
+  "Limited public user reviews make reliability hard to gauge; focus on Next.js 16 may introduce early-adopter bugs; feature bloat may overwhelm solo developers; AI-specific optimizations may not benefit non-AI developers; no built-in testing suites.",
+  "relying on users to add tests; deployment examples tied to Vercel/Railway may cause issues on other platforms; unclear enterprise scaling details and outdated listings erode trust."
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://indiekit.pro/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "A boilerplate you buy once and own outright: your repo, your database, your keys.",
+ "sources": [
+  "https://docs.indiekit.pro/"
+ ],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "nextjs"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "label_sources": {
+  "Postgres": "https://docs.indiekit.pro/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/indie-kit/"
+}

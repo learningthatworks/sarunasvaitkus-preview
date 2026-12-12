@@ -1,0 +1,40 @@
+{
+ "name": "LlamaIndex Deploy",
+ "slug": "llamaindex-deploy",
+ "url": "https://developers.llamaindex.ai/python/llamaagents/overview/",
+ "group": "hosting",
+ "sub": "ai",
+ "pitch": "LlamaAgents (successor to the deprecated llama_deploy) turns LlamaIndex agent workflows into services with the llamactl CLI: serve locally, deploy to LlamaCloud, or package a container for your own infrastructure.",
+ "pros": [
+  "Library power"
+ ],
+ "cons": [
+  "Ops work"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source tooling you deploy on your own infrastructure with your own keys.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "python",
+  "self-host",
+  "workflows"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/llamaindex-deploy/"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Conductor",
+ "slug": "conductor",
+ "url": "https://www.conductor.build/",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "Mac app that runs several coding agents in parallel (Claude Code, Codex, Cursor and OpenCode), each in an isolated workspace, then lets you review and merge their changes, using your own subscriptions and keys; Conductor Cloud runs agents in cloud sandboxes on isolated microVMs. Conductor announced on 4 Nov 2026 that it is joining Meta, and the site now reads \"Conductor from Meta\" (© 2026 Meta). A wind-down announced the same day, including a Conductor Cloud shutdown, was reversed on 13 Nov 2026 (\"Conductor isn't shutting down\").",
+ "pros": [
+  "Free local plan with your own subscriptions and keys",
+  "Each agent gets an isolated workspace, so parallel work does not collide",
+  "Runs the first-party agent CLIs under the hood",
+  "SOC 2 Type II attestation"
+ ],
+ "cons": [
+  "Mac (and iOS) only",
+  "Cloud workspaces store chat messages on Conductor's servers and run in us-east-1",
+  "Now part of Meta; plans changed twice in November 2026 (wind-down announced 4 Nov, reversed 13 Nov)",
+  "The pricing page is no longer published (conductor.build/pricing redirects to the homepage)"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Workspaces are Git branches of your repo and the agents are your own CLIs; leaving means closing the app. To move a cloud workspace and its chats to your Mac, right-click it and choose Transfer to local; to download all your data, use Settings > Account > Export data.",
+ "sources": [
+  "https://www.conductor.build/",
+  "https://www.conductor.build/announcement",
+  "https://www.conductor.build/changelog"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "byok",
+  "desktop",
+  "multi-agent"
+ ],
+ "labels": [
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/conductor/"
+}

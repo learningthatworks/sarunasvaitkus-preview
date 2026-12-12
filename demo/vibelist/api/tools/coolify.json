@@ -1,0 +1,48 @@
+{
+ "name": "Coolify",
+ "slug": "coolify",
+ "url": "https://coolify.io",
+ "group": "hosting",
+ "sub": "servers",
+ "pitch": "Open-source, self-hosted platform-as-a-service: install it on your own server and deploy apps, databases and one-click services from Git.",
+ "pros": [
+  "Self-hosted version is free forever with every feature",
+  "Open source (Apache 2.0)",
+  "Optional Coolify Cloud runs the dashboard for $5 a month; your apps still run on your servers"
+ ],
+ "cons": [
+  "You maintain the Coolify instance and the servers yourself",
+  "Each extra server on Coolify Cloud adds $3 a month"
+ ],
+ "pricing": "free",
+ "open_source": true,
+ "github": "https://github.com/coollabsio/coolify",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Everything runs on servers you own, so code, data and hosting stay with you, with or without Coolify.",
+ "sources": [
+  "https://coolify.io/docs/core/selfhosted-cloud-comparison",
+  "https://coolify.io/free-heroku-alternative",
+  "https://coolify.io/pricing"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Self-host": "https://coolify.io/docs/core/selfhosted-cloud-comparison"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coolify/"
+}

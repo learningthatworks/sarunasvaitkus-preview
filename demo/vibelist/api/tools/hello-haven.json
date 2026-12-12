@@ -1,0 +1,37 @@
+{
+ "name": "Hello Haven",
+ "slug": "hello-haven",
+ "url": "https://my.hellohaven.ai/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "A personal AI 'digital twin' for your life rather than your job. It builds a private memory graph of your preferences, people and routines, then acts for you by phone call, text, email, web or app: inbox triage, reminders, returns, restaurant bookings and Instacart orders. Available on iOS, Android and web. Raised $15M pre-seed led by Mayfield (Sep 2026).",
+ "pros": [
+  "Free during beta, no credit card; Acts by phone call, text, email, web or app; Private memory graph of your people, preferences and routines"
+ ],
+ "cons": [
+  "Post-beta pricing not announced; Beta product, so features and stability may change; Needs broad access to personal accounts to be useful"
+ ],
+ "pricing": "free",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "memory",
+  "voice"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hello-haven/"
+}
