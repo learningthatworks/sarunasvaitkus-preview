@@ -1,0 +1,38 @@
+{
+ "name": "Dify",
+ "slug": "dify",
+ "url": "https://dify.ai/",
+ "group": "hosting",
+ "sub": "ai",
+ "pitch": "Build AI apps & agents",
+ "pros": [
+  "Templates; extensible"
+ ],
+ "cons": [
+  "Infra know-how"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/langgenius/dify",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open source and self-hostable with your own Postgres and model keys.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/dify/"
+}

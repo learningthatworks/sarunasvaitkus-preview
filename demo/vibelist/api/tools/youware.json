@@ -1,0 +1,42 @@
+{
+ "name": "YouWare",
+ "slug": "youware",
+ "url": "https://www.youware.com/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "YouWare is an AI coding platform that simplifies app and website creation through a conversational interface with AI. It enables full-stack code generation and deployment with minimal setup, aimed at users who want to transform their ideas into projects effortlessly.",
+ "pros": [
+  "No-code solution for building apps and websites through AI chat.",
+  "Instant full-stack code generation with deployment capabilities.",
+  "User-friendly interface with visual design enhancement features.",
+  "Built-in analytics to track visits and conversions, enhancing user engagement.",
+  "Supports error resolution automatically to streamline development."
+ ],
+ "cons": [
+  "Limited information on specific integrations and database options.",
+  "Some features, like analytics, are marked as 'coming soon'.",
+  "Potential limitations on credits based on subscription plans may hinder extensive testing.",
+  "Lacks detailed documentation or resources that are commonly found in other platforms.",
+  "Not enough information on enterprise features or compliance standards."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.youware.com/opengraph-image.png?7f84d9a78e630f2a",
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Hosted AI app builder with no documented code or data export.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/youware/"
+}

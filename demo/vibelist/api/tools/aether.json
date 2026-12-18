@@ -1,0 +1,50 @@
+{
+ "name": "Aether",
+ "slug": "aether",
+ "url": "https://www.runaether.dev/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Cloud devboxes for the coding agent you already pay for, from Aether Runtime, Inc. (founder Pranav Sharan). Each task runs Claude Code, Codex or OpenCode on your own provider account in its own Firecracker microVM that you can watch, steer or open a terminal in, then opens a pull request; tasks start from GitHub, Slack, Linear, the CLI, MCP, the API or a schedule. Free is $0 with 20 credits a month; Starter is $30/month; Pro is $75/month; Max is $120/month; Teams is $100 per seat a month.",
+ "pros": [
+  "Agents run on your own Claude, ChatGPT or API-key account, so there is no second AI bill",
+  "Every command and file change streams live, and you can open your own terminal in the same box",
+  "Credits meter active runtime only; idle devboxes bill $0",
+  "The Free plan is permanent"
+ ],
+ "cons": [
+  "The devbox and its volume are destroyed when the PR merges or closes, or after 48 hours of inactivity",
+  "You pay for compute on top of your model subscription",
+  "Self-hosting and bring-your-own-cloud are Enterprise-only",
+  "Supports Claude Code, Codex and OpenCode only"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Work lands as pull requests in your GitHub repo and the agents run on your own provider accounts; leaving means uninstalling the GitHub App and revoking stored keys.",
+ "sources": [
+  "https://docs.runaether.dev/introduction",
+  "https://www.runaether.dev/",
+  "https://www.runaether.dev/about"
+ ],
+ "checked": "2026-11-16",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cloud-computer",
+  "github"
+ ],
+ "labels": [
+  "Your AI key",
+  "Git",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/aether/"
+}

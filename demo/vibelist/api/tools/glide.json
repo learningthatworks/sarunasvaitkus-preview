@@ -1,0 +1,46 @@
+{
+ "name": "Glide",
+ "slug": "glide",
+ "url": "https://www.glideapps.com/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Glide is a no-code app builder that transforms spreadsheets into beautiful, AI-powered applications without any coding required. It allows users to create custom apps quickly, automate workflows, and manage data seamlessly, making it ideal for businesses looking to streamline operations.",
+ "pros": [
+  "User-friendly interface with no coding required, enabling quick app creation.",
+  "Integration with Google Sheets and other data sources for real-time synchronization.",
+  "AI-powered features that enhance automation and data handling.",
+  "Rich library of pre-built components for easy design customization.",
+  "Ability to manage user access and permissions for data security."
+ ],
+ "cons": [
+  "Limited to the capabilities of the underlying spreadsheet data.",
+  "May not handle complex app logic that requires deep coding.",
+  "Some advanced features may be restricted to paid plans.",
+  "Dependence on third-party data sources for full functionality.",
+  "Customization options may be limited compared to traditional coding."
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://www.github.com/glideapps",
+ "logo": "https://www.glideapps.com/opengraph-image-1udkml.jpg?opengraph-image.299b9a54.jpg",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "No code export; you leave with spreadsheet-style CSV data only.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres",
+  "supabase",
+  "workflows"
+ ],
+ "labels": [
+  "Supabase"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/glide/"
+}

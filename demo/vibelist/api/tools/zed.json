@@ -1,0 +1,47 @@
+{
+ "name": "Zed",
+ "slug": "zed",
+ "url": "https://zed.dev/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "Open-source code editor with built-in AI and multiplayer collaboration. Personal is free with unlimited use of your own API keys or external agents such as Claude Agent and Codex CLI. Pro is $10/month with unlimited edit predictions and $5 of hosted tokens, then hosted usage at API list price plus 10%. Business is $30 per seat per month.",
+ "pros": [
+  "Free Personal plan with unlimited use of your own keys or external agents",
+  "Open source, so the editor itself stays available",
+  "Bring your own keys from Anthropic, OpenAI, Google and others",
+  "AI features can be switched off entirely"
+ ],
+ "cons": [
+  "Hosted usage past the included $5 is billed at API list price plus 10%",
+  "SSO, SAML and SCIM for Business are planned but not available yet",
+  "Smaller extension ecosystem than VS Code"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": "https://github.com/zed-industries/zed",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Edits local files with no project format; settings are JSON files. Use your own keys to avoid hosted-model billing.",
+ "sources": [
+  "https://github.com/zed-industries/zed",
+  "https://zed.dev/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "acp",
+  "byok",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/zed/"
+}

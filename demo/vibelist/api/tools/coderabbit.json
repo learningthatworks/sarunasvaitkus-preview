@@ -1,0 +1,41 @@
+{
+ "name": "CodeRabbit",
+ "slug": "coderabbit",
+ "url": "https://coderabbit.ai",
+ "group": "pro",
+ "sub": "review",
+ "pitch": "Code review, bug detection, and suggestions",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Reviews your existing repo, so nothing new is trapped; models are vendor-run.",
+ "sources": [
+  "https://docs.coderabbit.ai/platforms/github-com",
+  "https://docs.coderabbit.ai/context-enrichment/mcp-server-integrations",
+  "https://www.coderabbit.ai/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Git": "https://docs.coderabbit.ai/platforms/github-com",
+  "MCP": "https://docs.coderabbit.ai/context-enrichment/mcp-server-integrations",
+  "Free tier": "https://www.coderabbit.ai/pricing"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/coderabbit/"
+}

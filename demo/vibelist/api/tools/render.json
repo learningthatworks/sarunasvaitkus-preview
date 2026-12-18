@@ -1,0 +1,46 @@
+{
+ "name": "Render",
+ "slug": "render",
+ "url": "https://render.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Cloud platform for web services, static sites, background workers, Postgres and key-value stores, deployed from Git.",
+ "pros": [
+  "Free web services, static sites and Postgres to try things out",
+  "Custom domains, managed TLS and service previews work on free instances",
+  "Docs include a guide for migrating from Heroku"
+ ],
+ "cons": [
+  "Free web services spin down after 15 minutes without traffic",
+  "Free Postgres databases expire 30 days after creation",
+  "Free web services lose local file changes on every redeploy or restart"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your code stays in your repository and runs as an ordinary web service, so it can be hosted elsewhere. Exporting Render Postgres was not checked in this pass.",
+ "sources": [
+  "https://render.com/docs/free",
+  "https://render.com/docs/postgresql-refresh"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Postgres",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://render.com/docs/free",
+  "Postgres": "https://render.com/docs/free"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/render/"
+}

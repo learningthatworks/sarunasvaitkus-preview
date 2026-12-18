@@ -1,0 +1,36 @@
+{
+ "name": "8base",
+ "slug": "8base",
+ "url": "https://www.8base.com/",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "GraphQL backend platform",
+ "pros": [
+  "Enterprise features"
+ ],
+ "cons": [
+  "Pricing"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/8base",
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "n/a"
+ },
+ "exit_notes": "Managed GraphQL backend: data can be dumped from the underlying Postgres, but app logic and hosting stay on 8base.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/8base/"
+}

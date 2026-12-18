@@ -1,0 +1,39 @@
+{
+ "name": "PearAI",
+ "slug": "pearai",
+ "url": "https://www.trypear.ai/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "Open-source AI code editor (Continue/Roo/Cline lineage) with PearAI Router to pick top coding models under one sub, plus PearAI Agent. Creator/Login/Launch modules marked Coming Soon (Netlify launch). Positioned for makers who want contextual AI without juggling Copilot+Claude+ChatGPT.",
+ "pros": [
+  "OSS editor with agent features; model router reduces multi-sub juggling; Agent powered by known Roo/Cline stack — inspectable lineage; Maker-friendly pricing narrative vs Cursor Ultra; Listed on vibecoding.app Sep 2026 tools"
+ ],
+ "cons": [
+  "Creator / Login / Launch still Coming Soon, incomplete app-builder story; Crowded OSS IDE space (Void, Continue, Cline, Roo already catalog-adjacent); Router benchmarks on homepage are vendor-claimed; Less mature product polish than Cursor/Windsurf; No new app release since v2.0.0-alpha on 19 May 2025 (github.com/trypear/pearai-app, checked 2 Nov 2026)"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/trypear/pearai-app",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source AI code editor (VS Code fork + Continue-based submodule); local codebase; PearAI Router for multi-model; Launch powered by Netlify (coming soon).",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/pearai/"
+}

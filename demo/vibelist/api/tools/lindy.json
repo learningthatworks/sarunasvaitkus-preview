@@ -1,0 +1,39 @@
+{
+ "name": "Lindy",
+ "slug": "lindy",
+ "url": "https://lindy.ai",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Lindy is an AI teammate for the whole company. It works in Slack, iMessage and email, connects to Gmail, Notion, HubSpot and 1,000+ tools (plus MCP), joins meetings, runs scheduled routines and saved skills, and keeps its memory in editable plain files. Plans start at $29.99 per user/month with a shared credit pool.",
+ "pros": [
+  "Works where teams already talk: Slack, iMessage and email; Connects to Gmail, Notion, HubSpot and 1,000+ tools, plus MCP; Memory lives in editable plain files you can inspect and fix"
+ ],
+ "cons": [
+  "Paid only, from $29.99 per user/month; Shared credit pool can make monthly cost hard to predict; Hosted service: no self-host option"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Agents and their memory stay on Lindy; only tabular data comes out.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "mcp",
+  "messaging",
+  "workflows"
+ ],
+ "labels": [
+  "MCP",
+  "Messaging apps"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lindy/"
+}

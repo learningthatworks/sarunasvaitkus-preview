@@ -1,0 +1,36 @@
+{
+ "name": "Wappler",
+ "slug": "wappler",
+ "url": "https://wappler.io/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Pro visual dev for web",
+ "pros": [
+  "Powerful, flexible"
+ ],
+ "cons": [
+  "Learning curve"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Generates standard code on your machine that you deploy to your own servers.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wappler/"
+}

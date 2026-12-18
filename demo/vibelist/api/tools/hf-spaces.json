@@ -1,0 +1,38 @@
+{
+ "name": "Hugging Face Spaces",
+ "slug": "hf-spaces",
+ "url": "https://huggingface.co/spaces",
+ "group": "hosting",
+ "sub": "ai",
+ "pitch": "Gradio/Streamlit hosting",
+ "pros": [
+  "Huge reach"
+ ],
+ "cons": [
+  "Cold starts"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/huggingface",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Each Space is a git repo you own and can run anywhere.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "hosting-included",
+  "postgres"
+ ],
+ "labels": [
+  "Postgres",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hf-spaces/"
+}

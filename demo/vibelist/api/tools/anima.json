@@ -1,0 +1,38 @@
+{
+ "name": "Anima",
+ "slug": "anima",
+ "url": "https://www.animaapp.com/",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Converts Figma designs into code",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": "https://github.com/AnimaApp/mcp-server-guide",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Exports React/HTML code you can host anywhere; no backend or data layer to move.",
+ "sources": [
+  "https://www.animaapp.com/",
+  "https://www.animaapp.com/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "MCP": "https://www.animaapp.com/",
+  "Free tier": "https://www.animaapp.com/pricing"
+ },
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/anima/"
+}

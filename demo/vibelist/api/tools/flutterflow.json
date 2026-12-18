@@ -1,0 +1,68 @@
+{
+ "name": "FlutterFlow",
+ "slug": "flutterflow",
+ "url": "https://flutterflow.io/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "FlutterFlow is a low-code/no-code platform that enables users to design, build, and deploy cross-platform apps using a visual interface based on Google's Flutter framework. It allows both non-technical users and developers to create high-quality, customized applications quickly without extensive coding knowledge.",
+ "pros": [
+  "Drag-and-drop UI builder with pre-built widgets and templates; Seamless Firebase integration for real-time features; Quick setup with Supabase for backend connections; AI Gen features for automated code generation and smart suggestions; Cross-platform deployment from one codebase; Real-time collaboration tools for teams; Custom code support and source export for flexibility."
+ ],
+ "cons": [
+  "Limited to the Flutter ecosystem, restricting framework flexibility; Steep learning curve for complex app features; Advanced collaboration features are paywalled; Heavy reliance on Firebase/Supabase may incur extra costs; Performance issues in real-time previews for complex UIs; Incomplete no-code experience for advanced users; Limited community resources for niche issues."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://cdn.prod.website-files.com/66b33f0fd430d8b41d25ad4c/6835d29a251b128df4ca1e20_favicon-35.jpg",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Paid plans export the Flutter project and you ship the app yourself; data usually sits in your own Firebase or Supabase.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 4,
+   "summary": "Different platform entirely: mobile Flutter to a web app is a rebuild.",
+   "do": [
+    "Keep the backend and database, repoint the new web app at it",
+    "Rebuild the UI for web rather than porting screens",
+    "Decide honestly whether you still need a native app"
+   ],
+   "dont": [
+    "Do not translate Flutter widgets one-to-one",
+    "Do not break existing mobile clients still using the same backend"
+   ]
+  },
+  {
+   "to": "cursor",
+   "difficulty": 3,
+   "summary": "FlutterFlow can export Flutter source, which becomes a normal repo you own.",
+   "do": [
+    "Export the full Flutter project and commit it to git",
+    "Verify the app builds and runs outside FlutterFlow",
+    "Replace FlutterFlow-specific helpers as you touch them",
+    "Move Firebase/Supabase config into your own project"
+   ],
+   "dont": [
+    "Do not expect to round-trip changes back into FlutterFlow",
+    "Do not keep editing in both places"
+   ]
+  }
+ ],
+ "tags": [
+  "firebase",
+  "supabase"
+ ],
+ "labels": [
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/flutterflow/"
+}

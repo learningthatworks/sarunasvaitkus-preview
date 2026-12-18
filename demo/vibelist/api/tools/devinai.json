@@ -1,0 +1,42 @@
+{
+ "name": "Devin and Devin Desktop (formerly Windsurf)",
+ "slug": "devinai",
+ "url": "https://devin.ai/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Devin is Cognition's autonomous AI software engineer: it works on its own cloud machine and opens pull requests for your review, alongside Devin Desktop, Devin CLI and Devin Review.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "no",
+  "ai": "n/a"
+ },
+ "exit_notes": "Commits into your own GitHub repo, but the agent itself only runs in Devin's cloud.",
+ "sources": [
+  "https://docs.devin.ai/integrations/gh",
+  "https://docs.devin.ai/work-with-devin/mcp",
+  "https://docs.devin.ai/desktop/devin-desktop-faq",
+  "https://devin.ai/desktop"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Git": "https://docs.devin.ai/integrations/gh",
+  "MCP": "https://docs.devin.ai/work-with-devin/mcp",
+  "Free tier": "https://devin.ai/desktop"
+ },
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/devinai/"
+}

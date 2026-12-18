@@ -1,0 +1,36 @@
+{
+ "name": "Forest (formerly Forest Admin)",
+ "slug": "forest-admin",
+ "url": "https://forest.app/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Forest (formerly Forest Admin) is operations infrastructure for regulated companies: admin panels and native workflows on your own data, plus an MCP server for governed AI-agent access. Its agent runs on your infrastructure.",
+ "pros": [
+  "Fast CRUD"
+ ],
+ "cons": [
+  "Agent setup"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/forestadmin",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "The agent runs on your infrastructure against your own database.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/forest-admin/"
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Bubble",
+ "slug": "bubble",
+ "url": "https://bubble.io",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Bubble is a no-code visual development platform that allows users to build full web and mobile applications using an integrated AI app generation feature. It enables non-developers to create dynamic, database-driven applications with complex logic without writing code.",
+ "pros": [
+  "End-to-end full-stack no-code solution; strong workflow engine with conditional logic; AI-powered app generation and in-editor AI agent; native mobile support for iOS and Android; scalability and security tools for production workloads; extensive community support; robust plugin ecosystem."
+ ],
+ "cons": [
+  "Limited to the capabilities of the no-code environment; can become complex for advanced customizations; performance may vary based on app complexity; reliance on Bubble's infrastructure for hosting; potential learning curve for advanced features; some users may find the AI suggestions not fully aligned with their vision; pricing structure may lead to hidden costs for advanced features."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://49291ba917ced6f25ff01e5cc5b9a691.cdn.bubble.io/cdn-cgi/image/w=384,h=87,f=auto,dpr=1,fit=contain/f1759709947025x920571060088099500/Bubble%20Brand%20Guidelines%202025%20%283%29.webp",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "No source export at all; only CSV data extracts. Rebuilding elsewhere means rebuilding from scratch.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [
+  {
+   "to": "weweb",
+   "difficulty": 4,
+   "summary": "WeWeb gives you a real backend of your own, but the Bubble logic still has to be rebuilt.",
+   "do": [
+    "Move data to a Postgres (Supabase or your own) first",
+    "Rebuild the UI in WeWeb against that database",
+    "Re-implement workflows as backend endpoints"
+   ],
+   "dont": [
+    "Do not keep Bubble as the database behind WeWeb long term",
+    "Do not skip auth mapping — user IDs must stay stable"
+   ]
+  },
+  {
+   "to": "lovable",
+   "difficulty": 5,
+   "summary": "Bubble logic is not exportable code, so this is a rebuild with a data migration attached.",
+   "do": [
+    "Export all Bubble data types to CSV",
+    "Design a proper relational schema — Bubble things map poorly one-to-one",
+    "Rebuild workflows as backend functions, one critical flow at a time",
+    "Plan a password reset cycle: user passwords cannot be migrated"
+   ],
+   "dont": [
+    "Do not attempt a big-bang cutover for a live app",
+    "Do not recreate Bubble's data structure verbatim",
+    "Do not forget scheduled workflows and API connectors"
+   ]
+  },
+  {
+   "to": "retool",
+   "difficulty": 4,
+   "summary": "A good fit only if the app is really an internal tool.",
+   "do": [
+    "Export Bubble data into a Postgres that Retool can query",
+    "Rebuild admin screens as Retool apps against that database",
+    "Move access control to your database and Retool permissions"
+   ],
+   "dont": [
+    "Do not port customer-facing pages to Retool",
+    "Do not leave writes going to two systems"
+   ]
+  }
+ ],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/bubble/"
+}

@@ -1,0 +1,51 @@
+{
+ "name": "WeWeb",
+ "slug": "weweb",
+ "url": "https://www.weweb.io/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Visual web apps with Supabase plugin",
+ "pros": [
+  "Strong data tools"
+ ],
+ "cons": [
+  "Advanced logic setup"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Paid plans allow exporting and self-hosting the built app, and all data lives in your own backend.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 3,
+   "summary": "The database usually stays put; the UI layer is rebuilt in code.",
+   "do": [
+    "Keep the existing Postgres and connect the new app to it",
+    "Rebuild pages in code, reusing the same queries",
+    "Recreate auth against the same provider so users survive"
+   ],
+   "dont": [
+    "Do not duplicate the database",
+    "Do not lose row level security rules during the switch"
+   ]
+  }
+ ],
+ "tags": [
+  "supabase"
+ ],
+ "labels": [
+  "Supabase"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/weweb/"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Lowdefy",
+ "slug": "lowdefy",
+ "url": "https://www.lowdefy.com/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "YAML→apps on static hosts",
+ "pros": [
+  "Git-friendly"
+ ],
+ "cons": [
+  "Config-heavy"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/lowdefy/lowdefy",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Apps are plain YAML in your repo, deployable to any static or Node host.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/lowdefy/"
+}

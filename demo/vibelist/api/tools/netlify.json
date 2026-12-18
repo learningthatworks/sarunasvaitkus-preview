@@ -1,0 +1,45 @@
+{
+ "name": "Netlify",
+ "slug": "netlify",
+ "url": "https://www.netlify.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Web hosting platform with Git-based deploys, deploy previews, functions and built-in storage, priced in monthly credits.",
+ "pros": [
+  "Deploy from Git, an API or AI tools, with unlimited deploy previews",
+  "Free plan with 300 credits a month",
+  "Custom domains with SSL on the free plan"
+ ],
+ "cons": [
+  "Credit-based pricing makes cost harder to predict",
+  "The free plan has a fixed monthly limit; paid plans add top-ups"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your code stays in your own repository and deploys from Git, so the front end can be hosted elsewhere. Netlify's built-in database and storage were not checked for export, so data is marked not checked.",
+ "sources": [
+  "https://www.netlify.com/pricing/",
+  "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://www.netlify.com/pricing/",
+  "Git": "https://www.netlify.com/pricing/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/netlify/"
+}

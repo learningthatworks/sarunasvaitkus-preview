@@ -1,0 +1,51 @@
+{
+ "name": "Manus",
+ "slug": "manus",
+ "url": "https://manus.im/",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Manus is a general AI agent that turns a prompt into finished work in its own environment: research, docs, slides, websites, apps, games and video. Manus 2.0 (Sep 2026) adds the Cascade harness, purchasable Cloud Computers, event-triggered Automations and the Manus Studio desktop app. In the desktop app, My Computer lets Manus read and edit files in local folders you authorize, and Computer Use lets it work with the files, browser and apps you approve on your own computer. Cue, a separate app for personal agents with their own email, phone number and wallet, is in early access and needs an invite code.",
+ "pros": [
+  "One agent covers research, docs, slides, websites, apps, games and video in one project",
+  "Desktop app (macOS, Windows) can work on local folders you authorize, and Manus can only access those folders",
+  "Web app code can be downloaded in full or exported to a private GitHub repo with two-way sync",
+  "Automations start tasks on events like a new email, calendar event, Slack message or Notion update"
+ ],
+ "cons": [
+  "App data lives in a Manus-managed MySQL database with no documented export",
+  "Always-on hosting for games and automations needs a purchased Cloud Computer",
+  "My Computer and Computer Use need the Manus desktop app (macOS or Windows)",
+  "Cue requires an invite code during early access"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://files.manuscdn.com/webapp/media/ogBanner.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "You can download the full frontend and backend code at any time, or export it to a private GitHub repo that Manus keeps in two-way sync. App data stays in the Manus-managed MySQL database: the Manus docs show a browser to view, edit and delete records, but no export option, and Make a Copy copies the schema without the data. Lovable can import a Manus app (code plus database and users) into a Lovable project; Lovable's import guide has you send Manus a prompt in the project chat to export the tables. Passwords and sessions don't carry over, so your users must reset their passwords. Manus Flex, in beta, lets you run the agent with your own API key from a supported provider; the docs do not yet confirm which plans have it.",
+ "sources": [
+  "https://docs.lovable.dev/features/projects/import-project",
+  "https://manus.im/docs/models/manus-flex",
+  "https://manus.im/docs/website-builder/code-control",
+  "https://manus.im/docs/website-builder/github-integration",
+  "https://manus.im/docs/website-builder/make-a-copy",
+  "https://manus.im/docs/website-builder/project-analytics"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "cloud-computer",
+  "workflows"
+ ],
+ "labels": [
+  "Own computer",
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/manus/"
+}

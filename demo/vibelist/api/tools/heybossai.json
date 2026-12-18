@@ -1,0 +1,28 @@
+{
+ "name": "HeyBossAI",
+ "slug": "heybossai",
+ "url": "https://heyboss.ai/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Backend + DB builder for production apps",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Advertises code and database export, but is designed to keep apps hosted with it.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/heybossai/"
+}

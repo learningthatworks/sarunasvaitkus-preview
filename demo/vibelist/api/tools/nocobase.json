@@ -1,0 +1,39 @@
+{
+ "name": "NocoBase",
+ "slug": "nocobase",
+ "url": "https://www.nocobase.com/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "OSS app platform",
+ "pros": [
+  "Schema-first"
+ ],
+ "cons": [
+  "Self-host only"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/nocobase/nocobase",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open-source platform you run yourself on your own Postgres.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/nocobase/"
+}

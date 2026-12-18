@@ -1,0 +1,47 @@
+{
+ "name": "Windmill",
+ "slug": "windmill",
+ "url": "https://www.windmill.dev",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Windmill is an open-source developer platform and workflow engine that transforms scripts in Python, TypeScript, Go, PHP, Bash, SQL, and more into production-ready internal tools with auto-generated UIs, APIs, and scheduled workflows. It provides code-first workflow orchestration with low-code composition for building data pipelines and automation at scale.",
+ "pros": [
+  "Polyglot support (8+ languages)",
+  "Auto-generated UIs from scripts",
+  "Highly scalable (up to 1000 workers)",
+  "Full Git integration & local development",
+  "True open-source with enterprise features"
+ ],
+ "cons": [
+  "Requires PostgreSQL infrastructure",
+  "Developer-focused steep learning curve",
+  "Self-hosting complexity",
+  "Basic auto-generated UI aesthetics"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/windmill-labs/windmill",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open source and self-hostable; scripts live in git and run on your own Postgres.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "self-host",
+  "workflows"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/windmill/"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Saltcorn",
+ "slug": "saltcorn",
+ "url": "https://saltcorn.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "OSS Postgres-native builder",
+ "pros": [
+  "SQL-friendly"
+ ],
+ "cons": [
+  "Modest UI"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/saltcorn/saltcorn",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open source and Postgres-native: everything runs on your own server.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/saltcorn/"
+}

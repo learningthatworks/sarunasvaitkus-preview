@@ -1,0 +1,39 @@
+{
+ "name": "Readdy",
+ "slug": "readdy",
+ "url": "https://readdy.ai/",
+ "group": "builders",
+ "sub": "sites",
+ "pitch": "AI website builder: prompt / template / screenshot / URL → editable site with one-click hosting, domains, SEO/GEO, memberships, Stripe/Shopify, and form submissions stored in Supabase. Claims code export + white-label for agencies. Free build; paid for custom domain and advanced features.",
+ "pros": [
+  "First-class Supabase for form/backend data — maps cleanly to Vibelist supabase flag; All-in-one publish path (hosting, SSL, domain, SEO) for SMB sites; Visual editor + AI iterate; integrations (Stripe, Shopify, Calendly, Mailchimp); Code export / self-manage claimed — better egress story than pure Wix clones"
+ ],
+ "cons": [
+  "More website/SMB than full product SaaS (closer to Framer/Wix than Lovable); Vendor hosting default; export depth not independently verified beyond marketing; Crowded AI website-builder category (Mixo, Durable, Hostinger AI); Less mobile-native than Rey/Vibe Studio/CatDoes"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Site code export claimed; form data stored in Supabase (helps leaveability); default hosting/domain on Readdy until DNS re-pointed.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "hosting-included",
+  "payments",
+  "supabase"
+ ],
+ "labels": [
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/readdy/"
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Grok Build (formerly Cursor)",
+ "slug": "grok-build",
+ "url": "https://grok.com/product/build",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "SpaceXAI's AI code editor, formerly Cursor (part of SpaceX since 14 August 2026). A desktop editor with coding agents, its own Tab autocomplete, codebase embeddings, multi-file edits and a choice of models from several providers. It also comes as an open-source (Apache 2.0) terminal agent for scripts, CI and other apps. Cursor's cloud agents are now Grok Bots, which take on longer tasks and can build and host web apps with optional managed Postgres.",
+ "pros": [
+  "Coding agents for delegated tasks such as tests, PR fixes and code analysis",
+  "Custom Tab autocomplete and multi-file edits",
+  "Codebase embeddings give the agent deep project context",
+  "Choice of models from several providers, or your own API key",
+  "The terminal agent is open source (Apache 2.0) and runs headless in scripts and CI",
+  "AGENTS.md, MCP servers, hooks and skills carry over from other agents",
+  "Plan mode blocks every edit until you approve the plan"
+ ],
+ "cons": [
+  "The desktop editor is not open source; only the terminal agent is",
+  "Uses cloud models and codebase embeddings, so check privacy and cost for sensitive projects",
+  "Hosted apps built by cloud agents add managed hosting and sign-in with no documented way to export the database",
+  "On 29 Oct 2026 Cursor's extension marketplace served a tampered Claude Code extension for about 11 hours; it was removed and the marketplace rebuilt"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/xai-org/grok-build",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "In the editor and the terminal agent your code stays in your own project and repository, so the exit is easy. Apps hosted by the cloud agents (now Grok Bots) are different: the docs do not describe exporting the managed database or moving hosting and sign-in elsewhere. The level here covers the local and repository route only.",
+ "sources": [
+  "https://docs.x.ai/build/overview",
+  "https://github.com/xai-org/grok-build",
+  "https://x.ai/build",
+  "https://x.ai/open-source",
+  "https://x.ai/pricing",
+  "https://cursor.com/blog/joining-spacex",
+  "https://cursor.com/changelog",
+  "https://cursor.com/docs/cloud-agent/apps",
+  "https://cursor.com/docs/cloud-agent/setup"
+ ],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "acp",
+  "cli",
+  "mcp",
+  "byok",
+  "desktop"
+ ],
+ "labels": [
+  "Your AI key",
+  "MCP"
+ ],
+ "integrations": [
+  {
+   "with": "grok-bot",
+   "what": "Cursor's cloud agents are now Grok Bots; they take on longer coding tasks"
+  }
+ ],
+ "trap": {
+  "title": "The hosted-app trap",
+  "points": [
+   "In the editor your code stays in your own repository. That route is level 1, so leaving is easy.",
+   "Ask its cloud agents, now Grok Bots, to build and host the app, and the app moves onto SpaceXAI's platform: managed database, sign-in and hosting.",
+   "The docs describe no way to export that database or move the sign-in. On that route you are at level 4, not level 1."
+  ],
+  "avoid": "Keep the code in your own repository and run the database and sign-in on services you own, even when an agent writes the code.",
+  "route_level": 4,
+  "via": "grok-bot"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/grok-build/"
+}

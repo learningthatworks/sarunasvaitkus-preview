@@ -1,0 +1,39 @@
+{
+ "name": "Vellum",
+ "slug": "vellum",
+ "url": "https://www.vellum.ai/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "Vellum is now an open-source personal AI assistant with long-term memory, after a pivot from agent-workflow tooling in May 2026. It runs locally on macOS or Linux, or in an isolated Vellum Cloud container. It acts across Google Workspace, Slack, Notion and your filesystem, and you can reach it from Mac, iOS, Android, web, Telegram, Slack and email. You can switch models (OpenAI, Anthropic, Gemini, Ollama). Free to run locally; Cloud plans start at $30/month.",
+ "pros": [
+  "Open source and free to run locally on macOS or Linux; Switch models: OpenAI, Anthropic, Gemini or local via Ollama; Reach it from Mac, iOS, Android, web, Telegram, Slack and email"
+ ],
+ "cons": [
+  "Pivoted from workflow tooling in May 2026, so older docs may mislead; Vellum Cloud costs from $30/month; Young product; integrations still growing"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": "https://github.com/vellum-ai/vellum-assistant",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "MIT-licensed (vellum-ai/vellum-assistant). Runs locally by default, with memory and the credentials vault on your machine. Models can be switched, including open weights via Ollama. Vellum Cloud is optional.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "memory",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vellum/"
+}

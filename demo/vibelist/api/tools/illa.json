@@ -1,0 +1,39 @@
+{
+ "name": "ILLA Builder",
+ "slug": "illa",
+ "url": "https://github.com/illacloud/illa-builder",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "ILLA Builder is an open-source (Apache-2.0) low-code builder for internal tools. The hosted ILLA Cloud was discontinued in November 2024, so it is self-host only (Docker, Kubernetes).",
+ "pros": [
+  "Fast build"
+ ],
+ "cons": [
+  "Hosted cloud discontinued; self-hosting required; small team and uncertain roadmap"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open source and self-hostable against your own database.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/illa/"
+}
