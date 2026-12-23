@@ -1,0 +1,35 @@
+{
+ "name": "Vultr",
+ "slug": "vultr",
+ "url": "https://www.vultr.com/",
+ "group": "hosting",
+ "sub": "servers",
+ "pitch": "A developer cloud with a product range similar to DigitalOcean: hourly-billed VMs, Kubernetes, managed databases and object storage. Cloud Compute starts at $5/month on the official product page. Servers run standard Linux, so moving in or out is a plain server-to-server copy.",
+ "pros": [],
+ "cons": [],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Root access on standard Linux: move with rsync or a DB dump to any other VPS.",
+ "sources": [
+  "https://www.vultr.com/pricing/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Postgres"
+ ],
+ "label_sources": {
+  "Postgres": "https://www.vultr.com/pricing/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vultr/"
+}

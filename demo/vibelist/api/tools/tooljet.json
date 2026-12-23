@@ -1,0 +1,40 @@
+{
+ "name": "ToolJet",
+ "slug": "tooljet",
+ "url": "https://tooljet.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "OSS app builder; many plugins",
+ "pros": [
+  "Flexible"
+ ],
+ "cons": [
+  "Perf tuning"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/ToolJet/ToolJet",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open source, self-hostable, and pointed at your own datasources.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres",
+  "supabase"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Supabase"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/tooljet/"
+}

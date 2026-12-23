@@ -1,0 +1,37 @@
+{
+ "name": "Superblocks",
+ "slug": "superblocks",
+ "url": "https://superblocks.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Workflows + apps",
+ "pros": [
+  "Flexible"
+ ],
+ "cons": [
+  "Enterprise focus"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Apps stay in Superblocks' format, but the agent and your data can run on-prem.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres",
+  "workflows"
+ ],
+ "labels": [
+  "Postgres"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/superblocks/"
+}

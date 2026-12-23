@@ -1,0 +1,40 @@
+{
+ "name": "Rey",
+ "slug": "rey",
+ "url": "https://reyapp.io/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "Open-beta visual mobile builder with AI copilot: drag-and-drop canvas, action blocks, built-in DB or Google Sheets/Airtable, preview on real devices, publish to App Store, Play Store, and web. Starter $20/mo (5k MAU) / Grow $42/mo after 14-day trial.",
+ "pros": [
+  "True store publishing path (iOS + Android + web) complements Rork/a0.dev/CatDoes; Visual canvas + AI drafts — designer-friendly vs CLI agents; Built-in DB plus Sheets/Airtable; AppsFlyer/PostHog integrations listed; Transparent MAU-based pricing"
+ ],
+ "cons": [
+  "Early access / beta — expect rough edges (vendor admits); Proprietary runtime vs Flutter/RN export clarity not as strong as Vibe Studio; Airtable/Sheets backends can become the lock-in; Smaller public footprint than FlutterFlow"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Visual mobile builder with a built-in database (no external service) and user accounts; publish to the App Store, Google Play and the web. No source-code or data export is documented.",
+ "sources": [
+  "https://docs.reyapp.io/data/database",
+  "https://reyapp.io/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile"
+ ],
+ "labels": [
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/rey/"
+}

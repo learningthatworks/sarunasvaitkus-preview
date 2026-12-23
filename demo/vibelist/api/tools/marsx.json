@@ -1,0 +1,28 @@
+{
+ "name": "MarsX",
+ "slug": "marsx",
+ "url": "https://marsx.dev",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "SaaS builder with AI, NoCode, High Code",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Mixed no-code/code platform without a documented full export path.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/marsx/"
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Open WebUI",
+ "slug": "open-webui",
+ "url": "https://openwebui.com",
+ "group": "hosting",
+ "sub": "ai",
+ "pitch": "Self-host chat/app UI",
+ "pros": [
+  "Local models"
+ ],
+ "cons": [
+  "Ops burden"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/open-webui/open-webui",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open source, self-hosted, and points at whichever models you configure.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/open-webui/"
+}

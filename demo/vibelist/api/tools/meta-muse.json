@@ -1,0 +1,39 @@
+{
+ "name": "Meta Muse",
+ "slug": "meta-muse",
+ "url": "https://muse.ai/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "Meta's personal AI agent, launched in the US on 8 Sep 2026. You message it in the Muse app or in WhatsApp, and it acts across your connected apps: email, travel booking, forms, payments and shopping. It runs on a dedicated Muse Secure VM and is powered by Meta's Muse Spark model. There is a free tier plus Power ($20/month) and Maximum ($100/month) plans.",
+ "pros": [
+  "Message it from the Muse app or WhatsApp, no new tools to learn; Acts across email, travel, forms, payments and shopping; Free tier, with Power ($20) and Maximum ($100) plans"
+ ],
+ "cons": [
+  "US-only at launch; Runs only on Meta's Muse Spark model and Meta's cloud; Broad access to payments and personal apps needs careful permission review"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "cloud-computer",
+  "messaging"
+ ],
+ "labels": [
+  "Messaging apps",
+  "Own computer",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/meta-muse/"
+}

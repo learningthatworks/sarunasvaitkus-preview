@@ -1,0 +1,39 @@
+{
+ "name": "Panel (HoloViz)",
+ "slug": "panel",
+ "url": "https://panel.holoviz.org/",
+ "group": "hosting",
+ "sub": "data",
+ "pitch": "Python dashboards & apps",
+ "pros": [
+  "Flexible viz"
+ ],
+ "cons": [
+  "DIY deploy"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/holoviz/panel",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open-source Python library: your code, your host, your data.",
+ "sources": [],
+ "checked": "2026-10-18",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres",
+  "python"
+ ],
+ "labels": [
+  "Open source",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/panel/"
+}

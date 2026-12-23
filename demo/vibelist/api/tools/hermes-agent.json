@@ -1,0 +1,41 @@
+{
+ "name": "Hermes Agent",
+ "slug": "hermes-agent",
+ "url": "https://hermesagent.com/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "Nous Research's open-source (MIT), self-hosted agent. It keeps persistent memory, creates its own skills, and runs subagents and scheduled automations. You can reach it from Telegram, Discord, Slack, WhatsApp, Signal, email or the CLI. Desktop apps exist for macOS, Windows and Linux. Bring any model provider or use Nous Portal credits; cloud hosting is optional.",
+ "pros": [
+  "Open source (MIT), self-hosted, with optional cloud hosting; Persistent memory, self-made skills, subagents and schedules; Bring any model provider, or use Nous Portal credits"
+ ],
+ "cons": [
+  "You run and maintain it yourself; Setup is developer-oriented; Fast-moving project, so features can shift"
+ ],
+ "pricing": "open source + paid",
+ "open_source": true,
+ "github": "https://github.com/NousResearch/hermes-agent",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "MIT-licensed and runs locally or in Docker/SSH/Modal sandboxes. Memories and skills persist on your side, and you can use any model provider. Nous Portal is optional.",
+ "sources": [],
+ "checked": "2026-12-07",
+ "moves": [],
+ "tags": [
+  "memory",
+  "messaging",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Messaging apps"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/hermes-agent/"
+}

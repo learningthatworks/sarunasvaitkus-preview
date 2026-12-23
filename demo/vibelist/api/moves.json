@@ -1,0 +1,472 @@
+[
+ {
+  "from": "anything",
+  "to": "lovable",
+  "difficulty": 4,
+  "summary": "Limited export means a partial rebuild, with data carried across manually.",
+  "do": [
+   "Export all data before starting",
+   "Rebuild the schema properly in the new backend",
+   "Recreate screens from the live app"
+  ],
+  "dont": [
+   "Do not assume the exported code runs as-is",
+   "Do not migrate users without a reset flow"
+  ]
+ },
+ {
+  "from": "appsmith",
+  "to": "retool",
+  "difficulty": 2,
+  "summary": "Possible, but it trades a self-hostable tool for a vendor-hosted one.",
+  "do": [
+   "Connect the same data sources in Retool",
+   "Rebuild apps starting with the most used ones",
+   "Re-implement queries and JS transformers"
+  ],
+  "dont": [
+   "Do not decommission your Appsmith instance until parity is proven",
+   "Do not assume self-hosting will still be an option later"
+  ]
+ },
+ {
+  "from": "base44",
+  "to": "lovable",
+  "difficulty": 4,
+  "summary": "Base44 keeps app logic in its own runtime, so expect a partial rebuild with reusable content.",
+  "do": [
+   "Export whatever code and data Base44 offers before you start",
+   "Re-model the database schema explicitly in the new project",
+   "Rebuild auth and permissions rather than porting them",
+   "Copy content and copywriting first — it is the cheapest thing to move"
+  ],
+  "dont": [
+   "Do not assume built-in integrations have an equivalent",
+   "Do not cancel the Base44 plan before the export is verified"
+  ]
+ },
+ {
+  "from": "stackblitz-bolt",
+  "to": "lovable",
+  "difficulty": 2,
+  "summary": "A repo import with backend re-wiring; both are React/Vite generators.",
+  "do": [
+   "Export the Bolt project to GitHub and import that repo",
+   "Recreate environment variables and any API keys",
+   "Re-attach a database and re-add row level security rules"
+  ],
+  "dont": [
+   "Do not assume Bolt's inline database prototypes carry over",
+   "Do not import a half-finished branch — import from a clean commit"
+  ]
+ },
+ {
+  "from": "bubble",
+  "to": "weweb",
+  "difficulty": 4,
+  "summary": "WeWeb gives you a real backend of your own, but the Bubble logic still has to be rebuilt.",
+  "do": [
+   "Move data to a Postgres (Supabase or your own) first",
+   "Rebuild the UI in WeWeb against that database",
+   "Re-implement workflows as backend endpoints"
+  ],
+  "dont": [
+   "Do not keep Bubble as the database behind WeWeb long term",
+   "Do not skip auth mapping — user IDs must stay stable"
+  ]
+ },
+ {
+  "from": "bubble",
+  "to": "lovable",
+  "difficulty": 5,
+  "summary": "Bubble logic is not exportable code, so this is a rebuild with a data migration attached.",
+  "do": [
+   "Export all Bubble data types to CSV",
+   "Design a proper relational schema — Bubble things map poorly one-to-one",
+   "Rebuild workflows as backend functions, one critical flow at a time",
+   "Plan a password reset cycle: user passwords cannot be migrated"
+  ],
+  "dont": [
+   "Do not attempt a big-bang cutover for a live app",
+   "Do not recreate Bubble's data structure verbatim",
+   "Do not forget scheduled workflows and API connectors"
+  ]
+ },
+ {
+  "from": "bubble",
+  "to": "retool",
+  "difficulty": 4,
+  "summary": "A good fit only if the app is really an internal tool.",
+  "do": [
+   "Export Bubble data into a Postgres that Retool can query",
+   "Rebuild admin screens as Retool apps against that database",
+   "Move access control to your database and Retool permissions"
+  ],
+  "dont": [
+   "Do not port customer-facing pages to Retool",
+   "Do not leave writes going to two systems"
+  ]
+ },
+ {
+  "from": "claude-code",
+  "to": "openai-codex",
+  "difficulty": 1,
+  "summary": "Same repo, different agent and model provider.",
+  "do": [
+   "Rewrite CLAUDE.md guidance as the equivalent instructions file",
+   "Keep tests green as the contract between agents",
+   "Use the same branch protection and review flow"
+  ],
+  "dont": [
+   "Do not expect MCP/tool configuration to transfer as-is",
+   "Do not let two agents open pull requests on the same branch"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "netcup",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: VPS 500 G12.5: 2 vCore/4 GB/64 GB SSD, €8.26/mo excl. VAT on a 12-month term.",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "vultr",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: Cloud Compute from $5/mo (official product page).",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "ovhcloud-vps",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: VPS-1: 2 vCore/4 GB/40 GB NVMe, from $4.54/mo (en page shows USD).",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "aws-lightsail",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: $5/mo: 2 vCPU/0.5 GB/20 GB SSD/1 TB transfer (IPv4 bundle).",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "oracle-cloud-free-tier",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: Always Free: Ampere A1 2 OCPU/12 GB total + 2 AMD micro VMs (1 GB), 200 GB block storage; $300/30-day trial.",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "upcloud",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: Starter plan 1 GB/1 vCPU/10 GB, €3/mo excl. tax.",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "digitalocean",
+  "to": "kamatera",
+  "difficulty": 2,
+  "summary": "Same Linux servers, different host: move with images or rsync. Entry: 1 vCPU/1 GB/20 GB NVMe/5 TB traffic, $4/mo.",
+  "do": [
+   "Snapshot the Droplet and note OS, packages and open ports",
+   "Recreate the server from a standard image and copy data with rsync or a database dump",
+   "Lower DNS TTL first, then switch DNS once the new server is tested"
+  ],
+  "dont": [
+   "Do not delete the Droplet or its snapshots until the new server has run cleanly for a while",
+   "Do not assume DigitalOcean-only services (Spaces, managed DBs, App Platform) come along; replace them separately"
+  ]
+ },
+ {
+  "from": "flutterflow",
+  "to": "lovable",
+  "difficulty": 4,
+  "summary": "Different platform entirely: mobile Flutter to a web app is a rebuild.",
+  "do": [
+   "Keep the backend and database, repoint the new web app at it",
+   "Rebuild the UI for web rather than porting screens",
+   "Decide honestly whether you still need a native app"
+  ],
+  "dont": [
+   "Do not translate Flutter widgets one-to-one",
+   "Do not break existing mobile clients still using the same backend"
+  ]
+ },
+ {
+  "from": "framer",
+  "to": "weweb",
+  "difficulty": 3,
+  "summary": "Both are visual, but the data layer changes completely.",
+  "do": [
+   "Export the Framer CMS and load it into a real database",
+   "Rebuild pages in WeWeb bound to that data",
+   "Rebuild forms against your own backend"
+  ],
+  "dont": [
+   "Do not rely on Framer-hosted assets after cutover",
+   "Do not skip redirect mapping"
+  ]
+ },
+ {
+  "from": "framer",
+  "to": "lovable",
+  "difficulty": 3,
+  "summary": "Framer sites are design output, so content moves but the site is rebuilt in code.",
+  "do": [
+   "Export CMS collections to CSV",
+   "Recreate the layout in code, reusing copy, images and fonts",
+   "Map every published URL and add redirects"
+  ],
+  "dont": [
+   "Do not lose SEO: preserve slugs, titles and meta descriptions",
+   "Do not expect Framer interactions to come across"
+  ]
+ },
+ {
+  "from": "lovable",
+  "to": "vercel-v0",
+  "difficulty": 3,
+  "summary": "v0 is UI-first, so the frontend ports well but the backend does not come along.",
+  "do": [
+   "Export the repo and reuse your components in the v0 project",
+   "Keep your existing database and call it from Next.js server actions or API routes",
+   "Rewrite auth against the same provider rather than starting a new user store"
+  ],
+  "dont": [
+   "Do not expect backend functions, storage rules or scheduled jobs to be recreated for you",
+   "Do not migrate the user table without keeping the original user IDs"
+  ]
+ },
+ {
+  "from": "lovable",
+  "to": "stackblitz-bolt",
+  "difficulty": 2,
+  "summary": "Both generate a React/Vite app and both sync to GitHub, so this is mostly a repo + backend handover.",
+  "do": [
+   "Push the Lovable project to GitHub, then import that repo into Bolt",
+   "Move the database yourself: keep the existing Supabase/Postgres project and repoint the environment variables",
+   "Re-create secrets and edge functions manually — they do not travel with the repo",
+   "Run the app locally once before trusting either vendor preview"
+  ],
+  "dont": [
+   "Do not expect Lovable Cloud-managed backend wiring to be recognised automatically",
+   "Do not delete the Lovable project until the new deploy serves real traffic"
+  ]
+ },
+ {
+  "from": "lovable",
+  "to": "claude-code",
+  "difficulty": 1,
+  "summary": "Same repo, different driver: an agent working locally on code you already own.",
+  "do": [
+   "Clone the GitHub repo and run the agent in that directory",
+   "Add a project instructions file describing the stack and conventions",
+   "Keep the same database and env vars"
+  ],
+  "dont": [
+   "Do not let the agent restructure the project in one go — migrate in small commits",
+   "Do not forget hosting: you now need your own deploy pipeline"
+  ]
+ },
+ {
+  "from": "lovable",
+  "to": "onlook",
+  "difficulty": 2,
+  "summary": "Onlook edits real React code visually, so a repo handover keeps design and code in sync.",
+  "do": [
+   "Push to GitHub and open the repo in Onlook",
+   "Check that Tailwind config and design tokens survive the first visual edit",
+   "Keep backend and env untouched during the move"
+  ],
+  "dont": [
+   "Do not run visual edits and agent edits on the same files simultaneously",
+   "Do not skip a commit checkpoint before the first visual session"
+  ]
+ },
+ {
+  "from": "lovable",
+  "to": "replit-agent",
+  "difficulty": 3,
+  "summary": "Repo moves easily; the runtime, secrets and database do not.",
+  "do": [
+   "Import the GitHub repo into Replit",
+   "Re-add every secret in Replit's secrets panel",
+   "Point at your existing Postgres instead of creating a new Replit database"
+  ],
+  "dont": [
+   "Do not use Replit's built-in database as a copy — running two databases will split your data",
+   "Do not rely on Replit's always-on behaviour without checking the plan"
+  ]
+ },
+ {
+  "from": "openai-codex",
+  "to": "claude-code",
+  "difficulty": 1,
+  "summary": "Same repo, different agent; the code never leaves your control.",
+  "do": [
+   "Port your instructions file and repo conventions",
+   "Re-add any tool/MCP integrations you rely on",
+   "Keep CI as the safety net"
+  ],
+  "dont": [
+   "Do not migrate half-finished agent branches",
+   "Do not assume identical sandbox permissions"
+  ]
+ },
+ {
+  "from": "replit-agent",
+  "to": "lovable",
+  "difficulty": 3,
+  "summary": "Frontend and logic can be reused; the Replit-hosted database and runtime must be replaced.",
+  "do": [
+   "Dump the Replit database and import it into the new backend",
+   "Port routes into the new project structure one at a time",
+   "Recreate secrets and scheduled jobs explicitly"
+  ],
+  "dont": [
+   "Do not migrate a long-running server process — rework it as functions",
+   "Do not keep two live databases in sync by hand"
+  ]
+ },
+ {
+  "from": "retool",
+  "to": "appsmith",
+  "difficulty": 2,
+  "summary": "The closest like-for-like swap in internal tools, and Appsmith can be self-hosted.",
+  "do": [
+   "Point Appsmith at the same databases and APIs",
+   "Rebuild apps screen by screen — layouts port conceptually, not literally",
+   "Self-host Appsmith if leaving the vendor is the goal",
+   "Move JS helper code across as shared libraries"
+  ],
+  "dont": [
+   "Do not expect Retool app JSON to import",
+   "Do not migrate before recreating your resource permissions"
+  ]
+ },
+ {
+  "from": "rocket-new",
+  "to": "lovable",
+  "difficulty": 4,
+  "summary": "Exports are limited, so plan for a guided rebuild with your data carried across.",
+  "do": [
+   "Pull every data export the platform allows",
+   "Rebuild the schema in the new backend, then import the data",
+   "Recreate screens from the live app as the spec"
+  ],
+  "dont": [
+   "Do not trust partial code exports as a runnable app",
+   "Do not shut the old app down before the new one handles sign-ins"
+  ]
+ },
+ {
+  "from": "softr",
+  "to": "lovable",
+  "difficulty": 4,
+  "summary": "Softr is a front end over Airtable-style data; the app itself is rebuilt.",
+  "do": [
+   "Export the underlying data source to CSV",
+   "Model it as proper Postgres tables with row level security",
+   "Rebuild list/detail screens and gated pages in code"
+  ],
+  "dont": [
+   "Do not carry Airtable field types across blindly",
+   "Do not migrate users without a password reset flow"
+  ]
+ },
+ {
+  "from": "softr",
+  "to": "retool",
+  "difficulty": 3,
+  "summary": "A sensible move when the Softr app is really an internal back office.",
+  "do": [
+   "Move the data source into Postgres",
+   "Rebuild the screens as Retool apps",
+   "Set permissions per group in Retool"
+  ],
+  "dont": [
+   "Do not use Retool for public-facing portals",
+   "Do not keep Airtable as the write path"
+  ]
+ },
+ {
+  "from": "vercel-v0",
+  "to": "lovable",
+  "difficulty": 3,
+  "summary": "You gain a backend, but you must build the data layer that v0 never had.",
+  "do": [
+   "Bring over the components and styling first, screen by screen",
+   "Create the database schema and auth in the new project deliberately",
+   "Re-check responsive behaviour after the Tailwind config merge"
+  ],
+  "dont": [
+   "Do not paste server actions expecting the same runtime",
+   "Do not treat generated mock data as a schema"
+  ]
+ },
+ {
+  "from": "weweb",
+  "to": "lovable",
+  "difficulty": 3,
+  "summary": "The database usually stays put; the UI layer is rebuilt in code.",
+  "do": [
+   "Keep the existing Postgres and connect the new app to it",
+   "Rebuild pages in code, reusing the same queries",
+   "Recreate auth against the same provider so users survive"
+  ],
+  "dont": [
+   "Do not duplicate the database",
+   "Do not lose row level security rules during the switch"
+  ]
+ }
+]

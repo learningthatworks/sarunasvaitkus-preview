@@ -1,0 +1,43 @@
+{
+ "name": "Solid",
+ "slug": "solid",
+ "url": "https://solid.tech/",
+ "group": "agents",
+ "sub": "computer",
+ "pitch": "Solid now leads with AI agents that have their own computers, accounts and budgets, and can build and run your app. Its web app builder still makes full-stack apps from a prompt; the code is yours and can be exported as a ZIP, connected to GitHub and deployed elsewhere. Paid plans are Mini $20 / month, Basic $40 / month, Pro $160 / month and Max $640 / month, each with monthly credits, and you can start with a trial.",
+ "pros": [
+  "Code is yours: ZIP export or connect to GitHub, then deploy elsewhere",
+  "Agents get their own computer, accounts and budget to build and operate the app",
+  "Start with a trial before picking a plan"
+ ],
+ "cons": [
+  "Solid says a source-code export does not by itself transfer live data, credentials, or deployment settings",
+  "No free plan; plans start at $20 / month for $20 in credits",
+  "The homepage now leads with agents rather than the app builder, so check current scope before committing"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://trysolid.com/Solid1.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "You keep the source code: ask Solid for a ZIP export, connect it to GitHub, or deploy it elsewhere. Solid says a source-code export does not by itself transfer live data, credentials or deployment settings, so plan to move the database and secrets yourself.",
+ "sources": [
+  "https://solid.tech/pricing",
+  "https://solid.tech/webapp"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "github"
+ ],
+ "labels": [
+  "Git"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/solid/"
+}

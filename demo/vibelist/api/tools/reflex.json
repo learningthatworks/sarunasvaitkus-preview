@@ -1,0 +1,48 @@
+{
+ "name": "Reflex (Pynecone)",
+ "slug": "reflex",
+ "url": "https://reflex.dev/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Reflex is a full-stack web framework that allows developers to build production-ready web applications entirely in Python, transforming Python code into React-based frontends while managing backend logic and deployment.",
+ "pros": [
+  "Pure Python Development",
+  "AI-Powered Code Generation",
+  "Rapid Development Speed",
+  "Strong Enterprise Adoption",
+  "Rich Integration Ecosystem"
+ ],
+ "cons": [
+  "Relatively Young Framework",
+  "React Abstraction Learning Curve",
+  "Python Performance Limitations",
+  "Limited Frontend Control",
+  "Documentation Maturity"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/reflex-dev/reflex",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Open-source Python framework: normal repo, your own database and hosting.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "native-mobile",
+  "open-source",
+  "python"
+ ],
+ "labels": [
+  "Open source",
+  "Native mobile",
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/reflex/"
+}

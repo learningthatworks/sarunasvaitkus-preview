@@ -1,0 +1,39 @@
+{
+ "name": "Budibase",
+ "slug": "budibase",
+ "url": "https://budibase.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "OSS portals & tools",
+ "pros": [
+  "Fast CRUD"
+ ],
+ "cons": [
+  "Advanced logic DIY"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/budibase/budibase",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open source and self-hostable with app config export; data stays in your own Postgres.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "open-source",
+  "postgres"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Postgres"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/budibase/"
+}

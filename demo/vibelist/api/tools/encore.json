@@ -1,0 +1,37 @@
+{
+ "name": "Encore.dev",
+ "slug": "encore",
+ "url": "https://encore.dev",
+ "group": "hosting",
+ "sub": "backend",
+ "pitch": "Backend framework & platform",
+ "pros": [
+  "Strong DX"
+ ],
+ "cons": [
+  "Backend-centric"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/encoredev/encore.dev",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open-source framework: the code is a normal repo you can deploy to your own cloud.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres"
+ ],
+ "labels": [
+  "Postgres",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/encore/"
+}

@@ -1,0 +1,40 @@
+{
+ "name": "BaseDash",
+ "slug": "basedash",
+ "url": "https://www.basedash.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Basedash is an AI-native business intelligence platform: ask questions of your data in plain language and get dashboards, reports and automated data workflows. An MCP server lets any AI client query your data, it runs in the cloud or self-hosted, and you can bring your own OpenAI, Anthropic, Azure or Bedrock keys.",
+ "pros": [
+  "Clean UI"
+ ],
+ "cons": [
+  "Limited scope"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": "https://github.com/Basedash",
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "A UI over your own database: the data is fully yours, the interface is not.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "mcp",
+  "postgres",
+  "self-host"
+ ],
+ "labels": [
+  "Self-host",
+  "Postgres",
+  "MCP"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/basedash/"
+}

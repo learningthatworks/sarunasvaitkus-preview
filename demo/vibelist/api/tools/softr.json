@@ -1,0 +1,65 @@
+{
+ "name": "Softr",
+ "slug": "softr",
+ "url": "https://www.softr.io",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Softr is a no-code platform that enables users to build web-based business apps, client portals, and internal tools using existing data sources like Airtable and Google Sheets. It features a visual, block-based editor and AI app generator, allowing non-technical teams to create functional applications quickly.",
+ "pros": [
+  "Very fast app building via blocks + AI app generator; Strong for portals and internal tools: roles, permissions, gated content; Tight data-source integration instead of maintaining your own backend; Built-in business workflows and automation features; Useful AI capabilities beyond just app scaffolding; SEO and public-facing web support when needed; Generous free plan and generally positive UX feedback"
+ ],
+ "cons": [
+  "Limited to specific use cases like internal tools and portals; May not be suitable for complex app requirements; Some users may find the customization options restrictive; Dependency on third-party data sources can be a limitation; Performance may vary based on data source integration; Advanced features may require higher-tier plans; Learning curve for advanced functionalities still exists"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.softr.io/favicon.ico",
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "No code output - Softr is a front-end over your Airtable or Postgres data, which is what you can actually take with you.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "lovable",
+   "difficulty": 4,
+   "summary": "Softr is a front end over Airtable-style data; the app itself is rebuilt.",
+   "do": [
+    "Export the underlying data source to CSV",
+    "Model it as proper Postgres tables with row level security",
+    "Rebuild list/detail screens and gated pages in code"
+   ],
+   "dont": [
+    "Do not carry Airtable field types across blindly",
+    "Do not migrate users without a password reset flow"
+   ]
+  },
+  {
+   "to": "retool",
+   "difficulty": 3,
+   "summary": "A sensible move when the Softr app is really an internal back office.",
+   "do": [
+    "Move the data source into Postgres",
+    "Rebuild the screens as Retool apps",
+    "Set permissions per group in Retool"
+   ],
+   "dont": [
+    "Do not use Retool for public-facing portals",
+    "Do not keep Airtable as the write path"
+   ]
+  }
+ ],
+ "tags": [
+  "workflows"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/softr/"
+}

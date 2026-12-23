@@ -1,0 +1,41 @@
+{
+ "name": "Sai (Simular)",
+ "slug": "simular-sai",
+ "url": "https://www.sai.work/",
+ "group": "agents",
+ "sub": "computer",
+ "pitch": "Simular's computer-use agent, marketed as a 'robosecretary'. It runs a private cloud VM or your own Mac or Windows device by clicking and typing through browsers, desktop apps, files and terminals. It reruns tasks you teach it on a schedule and pings you on iMessage, SMS or Telegram when it needs approval. There is an enterprise tier.",
+ "pros": [
+  "Computer-use agent that clicks and types through real browsers, apps and terminals; Runs on a cloud VM or your own Mac or Windows device; Free plan, then Starter $50, Premium $200 and Pro $500 a month"
+ ],
+ "cons": [
+  "Credit-based usage can be costly for heavy automation; You can't bring your own model keys; Screen-driving agents are slower and more brittle than API integrations"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cloud-computer",
+  "desktop",
+  "workflows"
+ ],
+ "labels": [
+  "Your AI key",
+  "Own computer",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/simular-sai/"
+}

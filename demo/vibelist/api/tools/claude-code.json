@@ -1,0 +1,52 @@
+{
+ "name": "Claude Code",
+ "slug": "claude-code",
+ "url": "https://claude.com/product/claude-code",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "Claude Code is Anthropic's agentic coding tool: it works in your terminal and IDE, edits your local repo and runs commands, with GitHub/GitLab workflows.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": "https://github.com/anthropics/claude-code",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Agentic coding CLI/IDE extension on your local repo; GitHub/GitLab workflows; tied to Anthropic models. Code never locked in a proprietary project format.",
+ "sources": [
+  "https://code.claude.com/docs/en/overview"
+ ],
+ "checked": "2026-10-20",
+ "moves": [
+  {
+   "to": "openai-codex",
+   "difficulty": 1,
+   "summary": "Same repo, different agent and model provider.",
+   "do": [
+    "Rewrite CLAUDE.md guidance as the equivalent instructions file",
+    "Keep tests green as the contract between agents",
+    "Use the same branch protection and review flow"
+   ],
+   "dont": [
+    "Do not expect MCP/tool configuration to transfer as-is",
+    "Do not let two agents open pull requests on the same branch"
+   ]
+  }
+ ],
+ "tags": [],
+ "labels": [
+  "Git",
+  "MCP"
+ ],
+ "label_sources": {
+  "Git": "https://code.claude.com/docs/en/overview",
+  "MCP": "https://code.claude.com/docs/en/overview"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/claude-code/"
+}

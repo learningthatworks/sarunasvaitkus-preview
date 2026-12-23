@@ -1,0 +1,47 @@
+{
+ "name": "OpenCode",
+ "slug": "opencode",
+ "url": "https://opencode.ai/",
+ "group": "pro",
+ "sub": "terminal",
+ "pitch": "Open-source coding agent for the terminal, a desktop app or an IDE extension. It connects to 75+ model providers through Models.dev, including local models, and you can sign in with an existing GitHub Copilot or ChatGPT Plus/Pro account. Free models are included; OpenCode Zen is an optional paid set of tested models. OpenCode states it does not store your code or context.",
+ "pros": [
+  "Open source (MIT)",
+  "Bring any model: 75+ providers, local models, or existing Copilot / ChatGPT subscriptions",
+  "Several agents can run in parallel on the same project",
+  "Vendor states it stores none of your code or context data"
+ ],
+ "cons": [
+  "You manage model accounts and costs yourself unless you buy Zen model access",
+  "Terminal-first workflow suits developers more than non-coders",
+  "Share links publish session content, so check before sharing private work"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/anomalyco/opencode",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works directly on your local repo; nothing to export. Model keys and subscriptions are yours and move with you.",
+ "sources": [
+  "https://github.com/anomalyco/opencode",
+  "https://opencode.ai/"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "byok",
+  "cli",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/opencode/"
+}

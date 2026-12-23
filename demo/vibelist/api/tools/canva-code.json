@@ -1,0 +1,28 @@
+{
+ "name": "Canva Code",
+ "slug": "canva-code",
+ "url": "https://www.canva.com/ai-code-generator/",
+ "group": "builders",
+ "sub": "sites",
+ "pitch": "Lead magnet builder for marketers",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "AI code generator inside Canva; publish as live website URL or drop into Canva designs. No clear independent source export documented.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/canva-code/"
+}

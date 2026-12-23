@@ -1,0 +1,46 @@
+{
+ "name": "Vercel",
+ "slug": "vercel",
+ "url": "https://vercel.com",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Git-based hosting platform from the makers of Next.js: import a repository and it builds and deploys every push, with serverless compute and a global network.",
+ "pros": [
+  "Import your repo and every push deploys automatically",
+  "Free Hobby plan",
+  "Next.js apps also run on any Node.js server or in Docker, so the code is not tied to Vercel"
+ ],
+ "cons": [
+  "The free Hobby plan is for personal, non-commercial use only",
+  "On Hobby, going over a usage limit can block the feature until 30 days have passed"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Your code stays in your own repository. Next.js documents that a single next start server, or a Docker container, supports every Next.js feature, so the app can run elsewhere. Data lives in whichever database you connect, so its exit depends on that service.",
+ "sources": [
+  "https://vercel.com/docs/plans/hobby",
+  "https://vercel.com/pricing",
+  "https://nextjs.org/docs/app/guides/deploying-to-platforms"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://vercel.com/docs/plans/hobby",
+  "Git": "https://vercel.com/pricing"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vercel/"
+}

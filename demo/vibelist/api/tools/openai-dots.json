@@ -1,0 +1,38 @@
+{
+ "name": "OpenAI Dots",
+ "slug": "openai-dots",
+ "url": "https://chatgpt.com/features/dots/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "OpenAI's always-on personal agents in ChatGPT, launched 29 Sep 2026 and powered by GPT-6 Astra. Each dot has its own cloud computer and browser, connects to 4,000+ apps through plugins, and keeps working toward your goals in the background. You reach it in ChatGPT, Slack or Teams. Rolling out to Pro, Business Premium and Enterprise plans in eligible markets.",
+ "pros": [
+  "Always-on agents that keep working toward your goals in the background; Each dot gets its own cloud computer and browser; Reach it from ChatGPT, Slack or Teams, with 4,000+ app plugins"
+ ],
+ "cons": [
+  "Only on ChatGPT Pro, Business Premium and Enterprise plans; Rollout limited to eligible markets; Locked to OpenAI models and OpenAI's cloud"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "cloud-computer",
+  "messaging"
+ ],
+ "labels": [
+  "Messaging apps",
+  "Own computer"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openai-dots/"
+}

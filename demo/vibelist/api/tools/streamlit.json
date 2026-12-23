@@ -1,0 +1,38 @@
+{
+ "name": "Streamlit Cloud",
+ "slug": "streamlit",
+ "url": "https://streamlit.io/cloud",
+ "group": "hosting",
+ "sub": "data",
+ "pitch": "Deploy Python apps fast",
+ "pros": [
+  "Rapid dev"
+ ],
+ "cons": [
+  "Basic web UX"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Apps are plain Python in your repo and can be self-hosted at any time.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "postgres",
+  "python"
+ ],
+ "labels": [
+  "Postgres",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/streamlit/"
+}

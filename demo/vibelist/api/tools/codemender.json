@@ -1,0 +1,28 @@
+{
+ "name": "Codemender",
+ "slug": "codemender",
+ "url": "https://cloud.google.com/security/codemender",
+ "group": "pro",
+ "sub": "review",
+ "pitch": "CodeMender is Google DeepMind's AI agent for code security: it finds vulnerabilities, verifies them with sandboxed proofs of concept and proposes tested patches. In preview on Google Cloud's Gemini Enterprise Agent Platform.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Patches land in your own repository; only the model is vendor-run.",
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [],
+ "labels": [],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/codemender/"
+}

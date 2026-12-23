@@ -1,0 +1,34 @@
+{
+ "name": "Genspark AI Workspace",
+ "slug": "genspark-ai",
+ "url": "https://www.genspark.ai/",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Genspark is an all-in-one AI workspace built around Super Agent, an autonomous agent that plans multi-step tasks and runs them in a dedicated sandbox with a real browser and filesystem. It produces research, slides, docs, spreadsheets, images, video, code and sites, and supports reusable skills and connected apps.",
+ "pros": [
+  "Super Agent plans and runs multi-step tasks in its own sandbox with a real browser and filesystem; Produces finished artifacts: research, slides, docs, sheets, images, video, code and sites; Reusable skills and connected apps"
+ ],
+ "cons": [
+  "Credit-based plans; large multi-step tasks use credits fast; Outputs live in Genspark's workspace, so moving work out takes manual export; Hosted only"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": "https://github.com/gensparkai",
+ "logo": "https://cdn1.genspark.ai/user-upload-image/admin/image/fdb95289-30d9-42cd-bb6a-b73ef05d3394",
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Files can be downloaded, but the workspace and its data stay vendor-hosted.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/genspark-ai/"
+}

@@ -1,0 +1,38 @@
+{
+ "name": "FactoryAI",
+ "slug": "factoryai",
+ "url": "https://factory.com/",
+ "group": "pro",
+ "sub": "cloud",
+ "pitch": "Factory builds Droids, autonomous coding agents that handle coding, testing and deployment across the software lifecycle for startups and enterprises.",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "n/a",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Works against your own codebase locally; only the agent service is vendor-run.",
+ "sources": [
+  "https://factory.ai/pricing",
+  "https://docs.factory.ai/cli/configuration/mcp"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://factory.ai/pricing",
+  "MCP": "https://docs.factory.ai/cli/configuration/mcp"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/factoryai/"
+}

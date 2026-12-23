@@ -1,0 +1,42 @@
+{
+ "name": "TRAE",
+ "slug": "trae",
+ "url": "https://www.trae.ai/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "AI coding environment from ByteDance. In October 2026 TraeCode and TraeWork were merged into one TRAE app with an Agent mode and an IDE mode, on desktop, web and mobile. Plans are Free ($0, Auto mode only, limited usage), Pro $20 per month ($20 usage / month, up to 10 concurrent cloud tasks), Pro+ $60 ($60 usage / month, up to 15) and Ultra $200 ($200 usage / month, up to 20, model early access).",
+ "pros": [
+  "Unlimited Autocomplete on Pro and above",
+  "Cloud tasks run in parallel (2 on Free, 10 to 20 on paid plans)",
+  "VS Code-style editor, so moving from VS Code or Cursor is a small step"
+ ],
+ "cons": [
+  "Model usage is deducted from a monthly dollar balance; check what happens when it runs out",
+  "Models are billed by TRAE; no bring-your-own-key option shown on the pricing page",
+  "Free plan is Auto mode only with limited usage",
+  "Teams with data-residency rules should check where prompts and code are processed"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local files and Git; VS Code-compatible settings move to VS Code, Cursor or Zed.",
+ "sources": [
+  "https://docs.trae.ai/ide/traework-to-traecode-data-migration",
+  "https://www.trae.ai/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/trae/"
+}

@@ -1,0 +1,44 @@
+{
+ "name": "Atoms (formerly MGX)",
+ "slug": "mgx",
+ "url": "https://atoms.dev/",
+ "group": "builders",
+ "sub": "apps",
+ "pitch": "Atoms (formerly MGX / MetaGPT X) is a multi-agent AI \"business team\" that researches ideas, builds and deploys full-stack web apps and helps acquire customers, without code.",
+ "pros": [
+  "No coding experience required, Fast app creation, Accessible to non-technical users"
+ ],
+ "cons": [
+  "Limited customization options, May not suit advanced developers, Dependency on AI capabilities"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": "https://mgx.dev/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Code download is offered; hosting stays with the platform.",
+ "sources": [
+  "https://atoms.dev/",
+  "https://atoms.dev/pricing"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "multi-agent"
+ ],
+ "labels": [
+  "Git",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Git": "https://atoms.dev/",
+  "Free tier": "https://atoms.dev/pricing"
+ },
+ "lock_in_level": 3,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/mgx/"
+}

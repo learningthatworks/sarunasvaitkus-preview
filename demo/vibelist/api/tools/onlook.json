@@ -1,0 +1,55 @@
+{
+ "name": "Onlook",
+ "slug": "onlook",
+ "url": "https://onlook.com",
+ "group": "builders",
+ "sub": "ui",
+ "pitch": "Open-source (Apache-2.0) visual editor billed as 'Cursor for designers': Figma-like canvas that maps 1:1 to React/Next.js + Tailwind source. Self-host free from GitHub (onlook-dev/onlook); hosted cloud in early access. Code is the source of truth; export/GitHub/custom domain.",
+ "pros": [
+  "True visual↔code loop on real React/Next, not a prototype that you throw away; Apache-2.0, self-hostable; GitHub traction (~2k forks listed); Fills the designer-first gap next to Figma Make / v0 without being a closed canvas; You own the code; import existing React codebases"
+ ],
+ "cons": [
+  "Focused on Next.js + Tailwind for now; not a full-stack BaaS builder; Hosted cloud is early-access / sales-led; pricing not a public self-serve grid; Still a design/frontend tool — auth/db/deploy are BYO; OSS project with 300+ open issues; product surface is moving fast"
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/onlook-dev/onlook",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open-source visual editor that edits your local Next.js codebase directly, with your own keys.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "cursor",
+   "difficulty": 1,
+   "summary": "Onlook already works on local React code, so nothing has to move.",
+   "do": [
+    "Open the same repo in Cursor",
+    "Keep the component structure Onlook created",
+    "Commit before switching tools"
+   ],
+   "dont": [
+    "Do not run both tools on the same files at once",
+    "Do not expect visual-edit history to transfer"
+   ]
+  }
+ ],
+ "tags": [
+  "native-mobile",
+  "nextjs",
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Native mobile"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/onlook/"
+}

@@ -1,0 +1,44 @@
+{
+ "name": "Fly.io",
+ "slug": "fly-io",
+ "url": "https://fly.io",
+ "group": "hosting",
+ "sub": "platform",
+ "pitch": "Runs your apps as fast-booting machines close to users in regions worldwide, with compute billed by the second.",
+ "pros": [
+  "New Free plan (23 Nov 2026) for small projects",
+  "Pay As You Go plan with no caps",
+  "Compute billed by the second, storage on what you provision"
+ ],
+ "cons": [
+  "Partner databases and extensions are not on the Free plan",
+  "Older Launch and Scale plans are closed to new customers"
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Apps are your own code, so they can be hosted elsewhere. Exporting data from Fly volumes and databases was not checked in this pass.",
+ "sources": [
+  "https://fly.io/pricing",
+  "https://fly.io/changelog/introducing-the-free-plan/",
+  "https://fly.io/docs/about/discontinued-plans/"
+ ],
+ "checked": "2026-12-11",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://fly.io/changelog/introducing-the-free-plan/"
+ },
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/fly-io/"
+}

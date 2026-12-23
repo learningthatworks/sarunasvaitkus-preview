@@ -1,0 +1,38 @@
+{
+ "name": "Google Antigravity",
+ "slug": "antigravity",
+ "url": "https://antigravity.google/",
+ "group": "pro",
+ "sub": "editor",
+ "pitch": "Google Antigravity is a developer tool designed to facilitate innovative app building with a focus on new methodologies. It aims to streamline the development process, making it easier and more efficient for developers to create applications.",
+ "pros": [
+  "Integrates seamlessly with other Google services and tools.",
+  "Encourages innovative development practices and methodologies.",
+  "User-friendly interface that simplifies complex tasks."
+ ],
+ "cons": [
+  "Limited information on pricing and tiers.",
+  "Lacks specific details on integration capabilities.",
+  "No clear mention of database or backend service integrations."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://antigravity.google/assets/image/sitecards/sitecard-default.png",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Local IDE working on your own repo, with a choice of several model providers.",
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/antigravity/"
+}

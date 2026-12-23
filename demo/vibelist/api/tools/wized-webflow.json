@@ -1,0 +1,34 @@
+{
+ "name": "Wized",
+ "slug": "wized-webflow",
+ "url": "https://www.wized.com/",
+ "group": "builders",
+ "sub": "sites",
+ "pitch": "Wized is a visual/low-code JavaScript framework that integrates with Webflow, enabling users to transform static sites into dynamic web applications with client-side logic and API interactions. It caters to Webflow designers and no-code builders who require app-like functionalities without extensive coding.",
+ "pros": [
+  "Deep Webflow-native workflow; Rich client-side logic without custom JS; Powerful API/data binding layer for external backends; Good fit for dashboards, portals, and SaaS-like experiences; Scales like a static Webflow front end; Lower barrier for non-technical creators; Ecosystem and patterns are maturing."
+ ],
+ "cons": [
+  "Limited to Webflow environment; May require learning curve for complex logic; Dependency on Webflow's design limitations; Performance may vary with heavy data loads; Not a full-code solution for advanced developers; Potential integration issues with less common APIs; Pricing model may limit features for free users."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://cdn.prod.website-files.com/665fd2d02f31613150a72451/672505f9a9c3515e96e83da5_logo-wized-white.svg",
+ "ways_out": {
+  "code": "no",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Logic layer bound to Webflow's runtime with no standalone export.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 5,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/wized-webflow/"
+}

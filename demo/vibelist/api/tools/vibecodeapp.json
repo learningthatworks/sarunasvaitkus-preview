@@ -1,0 +1,46 @@
+{
+ "name": "VibeCode",
+ "slug": "vibecodeapp",
+ "url": "https://www.vibecodeapp.com/",
+ "group": "builders",
+ "sub": "mobile",
+ "pitch": "VibeCode is an AI-powered app development platform that allows users to create apps without extensive coding knowledge. It offers features for integrating payment systems and back-end services, making it suitable for both personal and professional app development.",
+ "pros": [
+  "AI-powered assistance for app building, reducing the need for coding expertise.",
+  "Integrates seamlessly with popular back-end services like Firebase and Supabase.",
+  "Supports both iOS and Android app development, ensuring cross-platform compatibility.",
+  "Offers the ability to download project code for further customization.",
+  "Freemium model allows users to get started at no cost."
+ ],
+ "cons": [
+  "Limited information on advanced features or enterprise capabilities.",
+  "Some users may still require coding knowledge for complex customizations.",
+  "The future release of the Android app may limit current users to iOS.",
+  "Dependence on third-party services for payment processing and authentication could complicate setup.",
+  "Potential limitations in scalability for professional-grade applications."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://www.vibecodeapp.com/icon.png?b2636c04e068e3d5",
+ "ways_out": {
+  "code": "yes",
+  "data": "no",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "Project download is advertised; data and hosting remain vendor-side.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "firebase",
+  "supabase"
+ ],
+ "labels": [
+  "Supabase",
+  "Free tier"
+ ],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/vibecodeapp/"
+}

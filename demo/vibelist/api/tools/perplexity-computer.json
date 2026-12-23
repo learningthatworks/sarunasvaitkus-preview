@@ -1,0 +1,34 @@
+{
+ "name": "Perplexity Computer",
+ "slug": "perplexity-computer",
+ "url": "https://www.perplexity.ai/products/computer",
+ "group": "agents",
+ "sub": "work",
+ "pitch": "Perplexity's general-purpose digital worker. It breaks a goal into subtasks and runs them with parallel subagents across web research, browser automation, code, documents and connected tools, including long-running and recurring workflows. It orchestrates multiple frontier models. Available to Perplexity Pro and Max subscribers on desktop, mobile, Slack and Microsoft 365.",
+ "pros": [
+  "Breaks goals into subtasks run by parallel subagents; Orchestrates several frontier models (Anthropic, Google, OpenAI); Available on desktop, mobile, Slack and Microsoft 365"
+ ],
+ "cons": [
+  "Perplexity Pro or Max subscription required; Hosted only; Workflows can't be moved to another platform"
+ ],
+ "pricing": "paid",
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "unknown",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": null,
+ "sources": [],
+ "checked": "2026-10-05",
+ "moves": [],
+ "tags": [
+  "multi-agent"
+ ],
+ "labels": [],
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/perplexity-computer/"
+}

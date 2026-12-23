@@ -1,0 +1,53 @@
+{
+ "name": "Appsmith",
+ "slug": "appsmith",
+ "url": "https://www.appsmith.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Appsmith is an open-source low-code platform designed for building custom internal tools, dashboards, and AI-powered applications. It allows users to connect to databases and APIs using a drag-and-drop interface, while also enabling JavaScript customization for more complex logic.",
+ "pros": [
+  "Drag-and-drop UI builder with 45+ responsive widgets; Built-in JavaScript IDE with autocomplete and debugging; Native integrations with 18+ databases and REST/GraphQL APIs; AI actions and LLM connectivity for custom apps; Git sync for version control and collaboration; Rapid self-hosting in ~5 minutes; Custom widget and library import for extensibility."
+ ],
+ "cons": [
+  "Requires JavaScript knowledge for advanced logic; Limited to ~45 widgets, fewer than competitors; Community edition lacks enterprise governance features; Occasional bugs in rapid updates; No native mobile app building capabilities; UI customization can feel rigid without code; Learning curve for workflows and triggers."
+ ],
+ "pricing": "free tier",
+ "open_source": true,
+ "github": "https://github.com/appsmithorg/appsmith",
+ "logo": "https://www.appsmith.com/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "Open source with Git sync for app definitions and self-hosting; your data never lives in Appsmith.",
+ "sources": [],
+ "checked": "2026-12-07",
+ "moves": [
+  {
+   "to": "retool",
+   "difficulty": 2,
+   "summary": "Possible, but it trades a self-hostable tool for a vendor-hosted one.",
+   "do": [
+    "Connect the same data sources in Retool",
+    "Rebuild apps starting with the most used ones",
+    "Re-implement queries and JS transformers"
+   ],
+   "dont": [
+    "Do not decommission your Appsmith instance until parity is proven",
+    "Do not assume self-hosting will still be an option later"
+   ]
+  }
+ ],
+ "tags": [
+  "open-source"
+ ],
+ "labels": [
+  "Open source",
+  "Your AI key",
+  "Free tier"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/appsmith/"
+}

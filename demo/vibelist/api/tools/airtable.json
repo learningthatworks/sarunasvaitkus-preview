@@ -1,0 +1,38 @@
+{
+ "name": "Airtable",
+ "slug": "airtable",
+ "url": "https://www.airtable.com/",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Nocode tool with vibe coding interface",
+ "pros": [],
+ "cons": [],
+ "pricing": null,
+ "open_source": false,
+ "github": null,
+ "logo": null,
+ "ways_out": {
+  "code": "no",
+  "data": "yes",
+  "hosting": "no",
+  "ai": "no"
+ },
+ "exit_notes": "No code to take with you; records export as CSV only and apps stay inside Airtable.",
+ "sources": [
+  "https://www.airtable.com/pricing",
+  "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [],
+ "labels": [
+  "MCP",
+  "Free tier"
+ ],
+ "label_sources": {
+  "Free tier": "https://www.airtable.com/pricing",
+  "MCP": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server"
+ },
+ "lock_in_level": 4,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/airtable/"
+}

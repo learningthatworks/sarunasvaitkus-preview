@@ -1,0 +1,52 @@
+{
+ "name": "Retool",
+ "slug": "retool",
+ "url": "https://retool.com",
+ "group": "builders",
+ "sub": "internal",
+ "pitch": "Retool is a low-code platform designed for developers to build internal web and mobile applications quickly using a drag-and-drop interface combined with JavaScript and SQL capabilities. It integrates AI features for app generation and automations, making it suitable for technical teams needing robust internal tools.",
+ "pros": [
+  "Hybrid visual + code model for real dev workflows; strong data connectivity with 50–70+ database and SaaS API connectors; deeply integrated AI for app generation and query assistance; enterprise-grade security and governance features; built-in collaboration and version control; supports mobile apps and external portals; mature ecosystem for production-scale applications."
+ ],
+ "cons": [
+  "May require some coding knowledge for full utilization; initial setup can be complex for non-technical users; pricing structure may lead to hidden costs with usage limits; not as intuitive for purely non-technical users; some features may feel overwhelming due to extensive capabilities; Git sync is not full GitOps; limited community support compared to more established platforms."
+ ],
+ "pricing": "free tier",
+ "open_source": false,
+ "github": null,
+ "logo": "https://retool.com/favicon.ico",
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "no"
+ },
+ "exit_notes": "Apps export as Retool-only JSON, but the enterprise build can be self-hosted and all data stays in your own databases.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [
+  {
+   "to": "appsmith",
+   "difficulty": 2,
+   "summary": "The closest like-for-like swap in internal tools, and Appsmith can be self-hosted.",
+   "do": [
+    "Point Appsmith at the same databases and APIs",
+    "Rebuild apps screen by screen — layouts port conceptually, not literally",
+    "Self-host Appsmith if leaving the vendor is the goal",
+    "Move JS helper code across as shared libraries"
+   ],
+   "dont": [
+    "Do not expect Retool app JSON to import",
+    "Do not migrate before recreating your resource permissions"
+   ]
+  }
+ ],
+ "tags": [
+  "workflows"
+ ],
+ "labels": [
+  "Free tier"
+ ],
+ "lock_in_level": 2,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/retool/"
+}

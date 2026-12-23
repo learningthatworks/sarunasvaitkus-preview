@@ -1,0 +1,40 @@
+{
+ "name": "OpenClaw",
+ "slug": "openclaw",
+ "url": "https://openclaw.ai/",
+ "group": "bots",
+ "sub": "assistant",
+ "pitch": "Open-source (MIT) personal agent that runs on your own Mac, Windows or Linux machine. You talk to it from WhatsApp, Telegram, Slack, iMessage and about 25 other chat channels, and it handles your inbox, calendar, browser, files and shell. It has persistent memory, supports community skills, and works with hosted or local models. The non-profit OpenClaw Foundation stewards it, and there is no paid tier.",
+ "pros": [
+  "Open source (MIT) with no paid tier; Runs on your own machine with hosted or local models; Reach it from WhatsApp, Telegram, Slack, iMessage and about 25 other channels"
+ ],
+ "cons": [
+  "You run and secure it yourself; Shell, files and inbox access mean a large blast radius if misconfigured; Community skills vary in quality"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/openclaw/openclaw",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "unknown",
+  "hosting": "yes",
+  "ai": "yes"
+ },
+ "exit_notes": "MIT-licensed with no hosted tier. State, memory and skills live on your machine, and you bring any hosted, subscription or local model.",
+ "sources": [],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "messaging",
+  "open-source",
+  "self-host"
+ ],
+ "labels": [
+  "Open source",
+  "Self-host",
+  "Messaging apps"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/openclaw/"
+}

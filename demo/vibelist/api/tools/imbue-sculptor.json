@@ -1,0 +1,45 @@
+{
+ "name": "Imbue Sculptor",
+ "slug": "imbue-sculptor",
+ "url": "https://imbue.com/product/sculptor",
+ "group": "pro",
+ "sub": "parallel",
+ "pitch": "Sculptor is Imbue's open source desktop app (MIT) for running coding agents in parallel, each in its own git worktree. It runs on your computer, not Imbue's servers, and is free. By default it runs Claude Code on your own Claude plan; support for the Pi harness, which opens other model providers, is experimental. Imbue calls Sculptor an experimental research preview.",
+ "pros": [
+  "Open source (MIT) and free",
+  "Runs locally: code stays in your own repo and Imbue does not store it",
+  "Uses your own Claude plan; Imbue does not resell tokens"
+ ],
+ "cons": [
+  "Needs a paid Claude plan; other providers only through the experimental Pi harness",
+  "Mac (Apple Silicon) and Linux only, no Windows",
+  "Experimental research preview, so expect changes"
+ ],
+ "pricing": "open source",
+ "open_source": true,
+ "github": "https://github.com/imbue-ai/sculptor",
+ "logo": null,
+ "ways_out": {
+  "code": "yes",
+  "data": "yes",
+  "hosting": "yes",
+  "ai": "n/a"
+ },
+ "exit_notes": "Open source (MIT) desktop app that runs on your machine: your code stays in your own repos and model access is your own Claude plan, so leaving means closing the app. Support for other providers through the Pi harness is experimental and is not counted in the score.",
+ "sources": [
+  "https://github.com/imbue-ai/sculptor",
+  "https://imbue.com/product/sculptor"
+ ],
+ "checked": "2026-11-02",
+ "moves": [],
+ "tags": [
+  "desktop",
+  "multi-agent",
+  "open-source"
+ ],
+ "labels": [
+  "Open source"
+ ],
+ "lock_in_level": 1,
+ "page": "https://learningthatworks.github.io/sarunasvaitkus-preview/demo/vibelist/p/imbue-sculptor/"
+}
